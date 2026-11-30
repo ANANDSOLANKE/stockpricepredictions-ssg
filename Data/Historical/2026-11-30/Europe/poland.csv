@@ -1,0 +1,901 @@
+symbol,description,exchange,sector,industry,open,high,low,Close,Change%,MarketCap,Volume,Currency
+06N,Magna Polonia S.A.,GPW,Miscellaneous,Investment Trusts/Mutual Funds,2.05,2.06,2.05,2.06,0.980392156862746,28033628.0,2487,PLN
+08N,Octava SA,GPW,Miscellaneous,Investment Trusts/Mutual Funds,0.64,0.64,0.625,0.625,-2.343750000000002,27383581.0,14005,PLN
+11B,11 Bit Studios SA,GPW,Technology Services,Packaged Software,104.0,108.5,104.0,107.4,3.269230769230775,251388685.0,10652,PLN
+1AT,ATAL S.A.,GPW,Consumer Durables,Homebuilding,61.9,62.9,61.3,62.6,1.788617886178864,2660523914.0,20200,PLN
+3RG,3R Games SA,GPW,Retail Trade,Internet Retail,0.65,0.668,0.63,0.63,-3.0769230769230793,52804623.0,7764,PLN
+4MB,4Mobility S.A.,GPW,Finance,Finance/Rental/Leasing,1.07,1.07,1.07,1.07,5.940594059405946,4992592.0,50,PLN
+4MS,4Mass SA,GPW,Consumer Non-Durables,Household/Personal Care,5.47,5.59,5.35,5.47,-0.54545454545455,132060498.0,11150,PLN
+4MS_C,4Mass SA (CROSS MARKET),GPW,Consumer Non-Durables,Household/Personal Care,5.5,5.5,5.5,5.5,-3.339191564147634,132060498.0,0,PLN
+7FT,7FIT Spolka Akcyjna,GPW,Retail Trade,Food Retail,21.6,22.2,21.6,22.0,0.0,39435000.0,92,PLN
+7LV,7LEVELS SA,GPW,Technology Services,Packaged Software,4.58,5.1,4.58,4.58,0.0,3539126.0,142,PLN
+AAPL,Apple Inc.,GPW,Electronic Technology,Telecommunications Equipment,1475.0,1475.0,1475.0,1475.0,0.4768392370572207,21310300734584.867,3,PLN
+AAPL_C,Apple Inc. (CROSS MARKET),GPW,Electronic Technology,Telecommunications Equipment,1468.0,1468.0,1468.0,1468.0,-0.027240533914470913,21310300734584.867,0,PLN
+AAT,Alta SA,GPW,Finance,Real Estate Development,1.565,1.565,1.54,1.54,-1.5974440894568633,24476358.0,309,PLN
+ABE,AB S.A.,GPW,Distribution Services,Electronics Distributors,128.6,130.0,125.8,128.0,-0.46656298600310603,2076015117.9999998,7964,PLN
+ABK,Abak S.A.,GPW,Commercial Services,Miscellaneous Commercial Services,4.78,4.8,4.74,4.8,0.0,12934849.0,64,PLN
+ABS,Asseco Business Solutions SA,GPW,Technology Services,Packaged Software,85.8,85.8,83.0,83.6,3.722084367245658,2693506063.0,827,PLN
+ACG,AC Spolka Akcyjna,GPW,Producer Manufacturing,Auto Parts: OEM,20.3,20.7,19.8,20.7,1.9704433497536877,168057253.0,3642,PLN
+ACP,Asseco Poland S.A.,GPW,Technology Services,Packaged Software,238.2,239.4,229.4,234.6,0.29927319367250477,19413770874.0,693978,PLN
+ACT,Action S.A.,GPW,Distribution Services,Electronics Distributors,62.4,65.8,62.3,65.0,4.333868378812204,795489087.0,75497,PLN
+ADS,adidas AG,GPW,Consumer Non-Durables,Apparel/Footwear,756.0,756.0,756.0,756.0,0.0,134126948373.94577,0,PLN
+ADV,Adiuvo Investment S.A.,GPW,Health Technology,Biotechnology,0.532,0.55,0.53,0.55,3.7735849056603805,6982403.0,18155,PLN
+ADX,Adatex S.A.,GPW,Commercial Services,Miscellaneous Commercial Services,1.18,1.22,1.18,1.22,2.521008403361347,76305503.0,424,PLN
+AFC,AKCEPT Finance SA,GPW,Finance,Finance/Rental/Leasing,0.2,0.2,0.2,0.2,-9.090909090909086,1100000.0,6000,PLN
+AGL,Agroliga Group Plc.,GPW,Process Industries,Agricultural Commodities/Milling,25.9,25.9,23.1,25.9,-3.3582089552238883,41213041.0,137,PLN
+AGO,Agora SA,GPW,Consumer Services,Movies/Entertainment,12.0,12.2,11.55,12.0,0.0,558970001.0,40310,PLN
+AGP,AGROMEP Spolka Akcyjna,GPW,Producer Manufacturing,Trucks/Construction/Farm Machinery,3.04,3.04,3.04,3.04,-1.9354838709677438,7850623.0,3,PLN
+AGT,Agroton Public Ltd,GPW,Process Industries,Agricultural Commodities/Milling,3.3,3.31,3.3,3.31,-0.301204819277102,71944399.0,2014,PLN
+AIN,ABS Investment Alternatywna Spolka Inwestycyjna Spolka Akcyjna,GPW,Miscellaneous,Investment Trusts/Mutual Funds,1.05,1.05,0.93,0.93,-11.428571428571429,8400000.0,9552,PLN
+AIT,Aiton Caldwell SA,GPW,Technology Services,Information Technology Services,0.21,0.21,0.2,0.2,-4.761904761904753,2611981.0,48750,PLN
+ALE,Allegro.eu S.A.,GPW,Retail Trade,Apparel/Footwear Retail,66.65,67.8,66.65,67.8,2.031602708803603,66443840265.00001,11572075,PLN
+ALE_C,Allegro.eu S.A. (CROSS MARKET),GPW,Retail Trade,Apparel/Footwear Retail,67.1,67.1,67.1,67.1,0.44910179640718134,66443840265.00001,202161,PLN
+ALG,All in! Games SA,GPW,Miscellaneous,Investment Trusts/Mutual Funds,0.596,0.596,0.568,0.57,-4.682274247491644,47671853.0,1400,PLN
+ALI,Altus SA,GPW,Finance,Investment Managers,3.9,3.95,3.82,3.9,0.2570694087403544,159178787.0,1535,PLN
+ALL,Ailleron SA,GPW,Technology Services,Packaged Software,18.02,18.2,17.64,18.0,0.5586592178771029,222118832.0,49278,PLN
+ALR,Alior Bank SA,GPW,Finance,Regional Banks,138.35,140.8,137.0,137.0,-0.8324285197249407,18036032313.0,766605,PLN
+ALR_C,Alior Bank SA (CROSS MARKET),GPW,Finance,Regional Banks,138.15,138.15,138.15,138.15,0.4727272727272768,18036032313.0,0,PLN
+ALV,Allianz SE,GPW,Finance,Multi-Line Insurance,1980.0,1980.0,1980.0,1980.0,0.0,771699407043.8484,0,PLN
+AMB,Ambra S.A.,GPW,Consumer Non-Durables,Beverages: Alcoholic,17.32,17.5,17.2,17.26,-0.3464203233256277,436579067.0,6307,PLN
+AMC,Amica Spolka Akcyjna,GPW,Consumer Durables,Electronics/Appliances,43.05,43.1,41.65,41.9,-2.5581395348837246,328009855.0,17948,PLN
+AMD,"Advanced Micro Devices, Inc.",GPW,Electronic Technology,Semiconductors,1775.8,1777.2,1775.8,1777.2,8.115342499087486,2847781873137.014,18,PLN
+AME,ADVANCED MEDICAL EQUIPMENT SPOLKA AKCYJNA,GPW,Distribution Services,Medical Distributors,1.98,2.0,1.95,1.98,-1.0000000000000009,52956238.0,265,PLN
+AMZN,"Amazon.com, Inc.",GPW,Retail Trade,Internet Retail,1061.0,1066.6,1050.0,1059.0,8.061224489795919,11238586905251.533,191,PLN
+AMZN_C,"Amazon.com, Inc. (CROSS MARKET)",GPW,Retail Trade,Internet Retail,980.0,980.0,980.0,980.0,0.0,11238586905251.533,0,PLN
+ANR,Answear.com SA,GPW,Retail Trade,Internet Retail,22.9,23.6,22.9,23.5,2.620087336244548,436614930.0,11297,PLN
+AOL,Analizy Online S.A.,GPW,Finance,Finance/Rental/Leasing,29.6,29.6,29.6,29.6,4.964539007092206,34519113.0,5,PLN
+APA,APANET SA Class D,GPW,Producer Manufacturing,Electrical Products,0.8,0.8,0.8,0.8,0.0,2600000.0,75,PLN
+APE,APS Energia SA,GPW,Producer Manufacturing,Electrical Products,3.99,4.08,3.8,4.02,0.24937655860348598,113023835.0,14788,PLN
+APL,LC Spolka Akcyjna,GPW,Distribution Services,Wholesale Distributors,1.07,1.08,1.07,1.08,1.8867924528301903,3478920.0,5764,PLN
+APN,Aplisens S.A.,GPW,Electronic Technology,Electronic Equipment/Instruments,18.0,18.45,18.0,18.45,2.499999999999996,200432047.0,956,PLN
+APR,Auto Partner SA,GPW,Distribution Services,Wholesale Distributors,27.55,28.05,27.45,28.05,2.3722627737226354,3578987816.0,353816,PLN
+APR_C,Auto Partner SA (CROSS MARKET),GPW,Distribution Services,Wholesale Distributors,27.4,27.4,27.4,27.4,1.2939001848428757,3578987816.0,0,PLN
+APS,Automatyka-Pomiary-Sterowanie SA,GPW,Producer Manufacturing,Electrical Products,4.76,4.78,4.76,4.78,0.0,25318888.0,437,PLN
+APT,Apator S.A.,GPW,Electronic Technology,Electronic Equipment/Instruments,22.2,23.2,22.05,22.6,2.4943310657596403,638642357.0,14643,PLN
+APT_C,Apator S.A. (CROSS MARKET),GPW,Electronic Technology,Electronic Equipment/Instruments,22.05,22.05,22.05,22.05,4.750593824228028,638642357.0,0,PLN
+AQA,AQUA Spolka Akcyjna,GPW,Industrial Services,Engineering & Construction,5.6,5.6,5.05,5.25,-6.249999999999994,4802280.0,136,PLN
+AQU,AQUA S.A.,GPW,Utilities,Water Utilities,11.7,12.0,11.7,12.0,2.56410256410257,151947847.0,247,PLN
+ARG,Art Games Studio SA,GPW,Technology Services,Packaged Software,1.21,1.26,1.12,1.26,7.6923076923077,6984899.0,34580,PLN
+ARH,Archicom SA,GPW,Finance,Real Estate Development,52.2,54.4,51.6,54.4,4.214559386973172,3053493550.0,714,PLN
+ARI,Agencja Rozwoju Innowacji SA,GPW,Commercial Services,Miscellaneous Commercial Services,0.384,0.4,0.384,0.4,6.951871657754016,10205795.0,3023,PLN
+ARL,Arlen SA,GPW,Consumer Non-Durables,Apparel/Footwear,22.55,22.7,22.4,22.5,0.0,497992487.0,4419,PLN
+ART,Artifex Mundi SA,GPW,Technology Services,Packaged Software,18.9,19.72,18.9,19.2,3.6717062634989186,223911595.0,16377,PLN
+ASB,ASBISc Enterprises Plc,GPW,Distribution Services,Electronics Distributors,152.0,154.9,151.0,154.7,4.175084175084168,8241750000.0,316686,PLN
+ASB_C,ASBISc Enterprises Plc (CROSS MARKET),GPW,Distribution Services,Electronics Distributors,148.5,148.5,148.5,148.5,2.5552486187845225,8241750000.0,0,PLN
+ASE,Asseco South Eastern Europe S.A.,GPW,Technology Services,Information Technology Services,70.4,71.1,68.8,68.8,-2.2727272727272845,3653355475.0,5942,PLN
+ASM,ASM Group SA,GPW,Commercial Services,Advertising/Marketing Services,0.0752,0.0796,0.0722,0.0722,-7.197943444730069,7580717.0,841704,PLN
+ASML,ASML Holding NV,GPW,Electronic Technology,Semiconductors,5459.0,5542.0,5459.0,5542.0,4.270931326434619,2046122877984.9187,22,PLN
+ASR,Astro S.A.,GPW,Consumer Services,Movies/Entertainment,0.07,0.07,0.07,0.07,0.0,4443232.0,0,PLN
+AST,ASTARTA HOLDING PLC,GPW,Process Industries,Agricultural Commodities/Milling,26.7,26.7,26.0,26.6,-0.37453183520598454,649079754.0,13388,PLN
+AST_C,ASTARTA HOLDING PLC (CROSS MARKET),GPW,Process Industries,Agricultural Commodities/Milling,26.7,26.7,26.7,26.7,-0.743494423791819,649079754.0,0,PLN
+ATA,ATC Cargo S.A.,GPW,Transportation,Other Transportation,10.9,10.9,10.8,10.8,-0.9174311926605472,72277201.0,307,PLN
+ATC,Arctic Paper S.A.,GPW,Process Industries,Pulp & Paper,5.05,5.18,4.975,5.0,-1.9607843137254832,353367675.0,31979,PLN
+ATD,Atende SA,GPW,Technology Services,Information Technology Services,4.15,4.34,4.14,4.2,1.2048192771084292,150824888.0,32317,PLN
+ATG,ATM Grupa S.A.,GPW,Consumer Services,Movies/Entertainment,3.45,3.5,3.43,3.49,2.0467836257310026,288306017.0,10096,PLN
+ATJ,Atomic Jelly SA Class A,GPW,Technology Services,Packaged Software,0.46,0.46,0.46,0.46,0.0,10907152.0,0,PLN
+ATP,Atlanta Poland SA,GPW,Distribution Services,Food Distributors,18.3,18.7,18.1,18.15,-0.8196721311475527,111481833.0,2729,PLN
+ATR,Atrem S.A.,GPW,Industrial Services,Engineering & Construction,49.4,50.9,49.1,50.9,3.9836567926455477,451812359.0,12137,PLN
+ATS,ATLANTIS SE,GPW,Finance,Finance/Rental/Leasing,1.04,1.04,1.04,1.04,0.0,7280000.0,1799,PLN
+ATT,Grupa Azoty Spolka Akcyjna,GPW,Process Industries,Chemicals: Agricultural,14.6,14.79,13.71,13.74,-5.2413793103448265,1438334576.0,428231,PLN
+ATT_C,Grupa Azoty Spolka Akcyjna (CROSS MARKET),GPW,Process Industries,Chemicals: Agricultural,14.5,14.5,14.5,14.5,0.7644197359277236,1438334576.0,0,PLN
+AUX,AUXILIA SA,GPW,Commercial Services,Miscellaneous Commercial Services,1.11,1.11,1.11,1.11,0.0,5027648.0,10,PLN
+AVE,Advertigo SA,GPW,Commercial Services,Commercial Printing/Forms,0.228,0.228,0.228,0.228,5.555555555555561,5734800.0,800,PLN
+AWM,Airway Medix SA,GPW,Health Technology,Medical Specialties,0.211,0.222,0.211,0.2195,1.6203703703703716,24863856.0,91238,PLN
+AXN,AXIA SA,GPW,Producer Manufacturing,Auto Parts: OEM,0.35,0.374,0.33,0.374,0.5376344086021511,12052801.0,29233,PLN
+AZC,Aztec International S.A.,GPW,Producer Manufacturing,Metal Fabrication,1.12,1.22,1.1,1.22,-1.6129032258064528,4234187.0,1012,PLN
+BAC,B-ACT SA,GPW,Industrial Services,Engineering & Construction,2.84,2.89,2.8,2.89,1.7605633802816996,27810698.0,371,PLN
+BAY,Bayer AG,GPW,Health Technology,Pharmaceuticals: Major,235.4,235.4,235.4,235.4,0.0,232196069581.73087,0,PLN
+BBD,BBI Development SA,GPW,Miscellaneous,Investment Trusts/Mutual Funds,5.48,5.56,5.28,5.44,-0.7299270072992706,55240657.0,6168,PLN
+BBT,BoomBit SA Class B,GPW,Technology Services,Packaged Software,5.26,5.26,5.08,5.16,-1.9011406844106398,72588566.0,2192,PLN
+BCM,Betacom S.A.,GPW,Technology Services,Packaged Software,5.04,5.04,4.81,4.81,-2.8282828282828394,19997999.0,1075,PLN
+BCS,Big Cheese Studio S.A,GPW,Technology Services,Packaged Software,2.715,2.725,2.71,2.71,0.0,11205851.0,671,PLN
+BCX,Bioceltix SA,GPW,Health Technology,Pharmaceuticals: Major,68.4,70.4,61.6,63.5,-4.078549848942602,366235118.0,25583,PLN
+BDF,Bumech Defense Partners Spolka Akcyjna,GPW,Commercial Services,Miscellaneous Commercial Services,4.96,4.96,3.86,3.96,-18.518518518518526,87480002.0,714910,PLN
+BDF_C,Bumech Defense Partners Spolka Akcyjna (CROSS MARKET),GPW,Commercial Services,Miscellaneous Commercial Services,4.86,4.86,4.86,4.86,35.0,87480002.0,0,PLN
+BDX,Budimex SA,GPW,Industrial Services,Engineering & Construction,770.0,787.0,756.4,763.6,-0.5211047420531527,19596902572.0,145726,PLN
+BDX_C,Budimex SA (CROSS MARKET),GPW,Industrial Services,Engineering & Construction,767.6,767.6,767.6,767.6,-0.44098573281452363,19596902572.0,0,PLN
+BEE,BeeIN SA,GPW,Distribution Services,Electronics Distributors,24.2,25.6,24.0,25.6,4.918032786885258,28303999.0,510,PLN
+BFM,BEST FASHION MEDIA SA,GPW,Communications,Wireless Telecommunications,0.61,0.64,0.61,0.64,4.9180327868852505,6632669.0,248,PLN
+BFT,Benefit Systems S.A.,GPW,Consumer Services,Movies/Entertainment,6630.0,6850.0,6585.0,6845.0,3.3207547169811322,21869403780.0,11782,PLN
+BFT_C,Benefit Systems S.A. (CROSS MARKET),GPW,Consumer Services,Movies/Entertainment,6845.0,6845.0,6845.0,6845.0,3.0097817908201656,21869403780.0,1523,PLN
+BGD,Biogened SA,GPW,Health Technology,Pharmaceuticals: Major,18.3,18.3,18.3,18.3,0.0,44950638.0,0,PLN
+BHW,Bank Handlowy w Warszawie S.A.,GPW,Finance,Regional Banks,123.0,124.6,121.8,122.8,-0.1626016260162625,16071131653.0,81346,PLN
+BHX,Binary Helix SA,GPW,Technology Services,Information Technology Services,3.72,3.72,3.6,3.6,-7.2164948453608195,37533152.0,861,PLN
+BIG,Baseig Spolka Akcyjna,GPW,Technology Services,Packaged Software,6.3,7.1,5.5,6.75,3.8461538461538463,,9138,PLN
+BIO,BIOTON S.A.,GPW,Health Technology,Pharmaceuticals: Major,3.47,3.69,3.45,3.53,2.467343976777938,295802178.0,86181,PLN
+BIP,Bio Planet S.A.,GPW,Consumer Non-Durables,Food: Major Diversified,19.0,20.0,19.0,19.2,0.7874015748031421,57575344.0,5915,PLN
+BKD,Baked Games SA,GPW,Technology Services,Packaged Software,2.04,2.06,2.0,2.06,0.980392156862746,5075214.0,244,PLN
+BLO,Bloober Team spolka akcyjna,GPW,Technology Services,Packaged Software,20.25,20.25,19.4,19.6,-1.9999999999999927,386102180.0,10555,PLN
+BLT,Balticon SA,GPW,Producer Manufacturing,Trucks/Construction/Farm Machinery,18.4,18.4,16.6,17.8,-4.3010752688172085,57753002.0,216,PLN
+BMC,Bumech S.A.,GPW,Producer Manufacturing,Trucks/Construction/Farm Machinery,7.57,7.7,6.7,6.82,-8.456375838926173,111749997.0,252916,PLN
+BMW,Bayerische Motoren Werke AG,GPW,Consumer Durables,Motor Vehicles,250.7,250.7,250.7,250.7,0.0,158775475463.4422,0,PLN
+BMX,Biomaxima SA,GPW,Health Technology,Medical Specialties,7.96,8.2,7.88,8.14,1.2437810945273808,33712669.0,7741,PLN
+BNP,BNP Paribas Bank Polska Spolka Akcyjna,GPW,Finance,Regional Banks,174.0,176.0,169.8,171.6,-1.3793103448275894,25743177338.0,12638,PLN
+BOEG,Boeing Company,GPW,Electronic Technology,Aerospace & Defense,679.8,679.8,679.8,679.8,0.0,542042266613.49695,0,PLN
+BOS,Bank Ochrony Srodowiska S.A.,GPW,Finance,Regional Banks,10.36,10.36,10.16,10.34,-0.19305019305018895,962546499.0,10296,PLN
+BOW,Bowim S.A.,GPW,Distribution Services,Wholesale Distributors,6.9,7.18,6.9,7.1,4.411764705882351,116034640.0,16824,PLN
+BPC,Black Pearl SA,GPW,Finance,Investment Banks/Brokers,0.21,0.23,0.208,0.23,2.678571428571431,54955713.0,25973,PLN
+BPHFIZBI4,Rockbridge Fundusz Inwestycyjny Zamkniety Bezpieczna Inwestycja 4,GPW,Miscellaneous,Investment Trusts/Mutual Funds,153.0,153.0,153.0,153.0,0.0,,0,PLN
+BPHFIZBI5,Rockbridge Fundusz Inwestycyjny Zamkniety Bezpieczna Inwestycja 5,GPW,Miscellaneous,Investment Trusts/Mutual Funds,151.25,151.25,151.25,151.25,0.0,,0,PLN
+BPHFIZMLI,BPH Fundusz Inwestycyjny Zamkniety Multi Inwestycja Units,GPW,Miscellaneous,Investment Trusts/Mutual Funds,123.99,123.99,123.99,123.99,0.0,,0,PLN
+BPN,Black Point SA,GPW,Electronic Technology,Computer Peripherals,0.316,0.316,0.316,0.316,5.333333333333338,3600000.0,517,PLN
+BRKB,Berkshire Hathaway Inc. Class B,GPW,Finance,Property/Casualty Insurance,2376.0,2376.0,2376.0,2376.0,0.0,5049778845901.841,0,PLN
+BRO,Browar Czarnkow SA,GPW,Consumer Non-Durables,Beverages: Alcoholic,0.05,0.05,0.05,0.05,0.0,5738504.0,48199,PLN
+BRP,Black Rose Projects SA,GPW,Technology Services,Packaged Software,0.32,0.32,0.32,0.32,0.0,694342.0,0,PLN
+BRS,Boryszew S.A.,GPW,Non-Energy Minerals,Other Metals/Minerals,4.88,4.88,4.705,4.74,-2.3686920700309,996270288.0,74425,PLN
+BSA,BRAS S.A.,GPW,Commercial Services,Miscellaneous Commercial Services,0.1795,0.183,0.1705,0.1815,1.1142061281337057,23923184.0,18508,PLN
+BSH,Bridge Solutions Hub S.A.,GPW,Technology Services,Information Technology Services,18.9,19.1,18.2,18.4,-1.0752688172043163,29695440.0,353,PLN
+BSN,Brainscan SA,GPW,Technology Services,Information Technology Services,5.2,5.4,5.2,5.4,2.857142857142864,6767444.0,12,PLN
+BST,BEST S.A.,GPW,Commercial Services,Miscellaneous Commercial Services,30.0,30.0,29.5,29.9,-0.3333333333333381,859811554.0,1931,PLN
+BTC,BTC Studios SA,GPW,Technology Services,Data Processing Services,0.28,0.28,0.28,0.28,0.0,9130902.0,1000,PLN
+BTC_C,BTC Studios SA (CROSS MARKET),GPW,Technology Services,Data Processing Services,0.28,0.28,0.28,0.28,-3.4482758620689493,9130902.0,0,PLN
+BTF,BTCS S.A.,GPW,Electronic Technology,Telecommunications Equipment,3.2,3.2,2.92,3.0,-6.250000000000005,122989443.0,3149,PLN
+BTK,BizTech Konsulting SA,GPW,Technology Services,Information Technology Services,0.17,0.178,0.17,0.17,3.658536585365857,4154667.0,8633,PLN
+CAP,Capitea Spolka Akcyjna,GPW,Commercial Services,Miscellaneous Commercial Services,0.42,0.424,0.41,0.418,-0.47619047619047666,41999999.0,90289,PLN
+CAR,Inter Cars S.A.,GPW,Producer Manufacturing,Auto Parts: OEM,1038.0,1064.0,1012.0,1058.0,2.321083172147002,14649814783.0,9214,PLN
+CARL,Carlsberg AS Class B,GPW,Consumer Non-Durables,Beverages: Alcoholic,607.4,607.4,607.4,607.4,0.0,79608549169.67854,0,PLN
+CAR_C,Inter Cars S.A. (CROSS MARKET),GPW,Producer Manufacturing,Auto Parts: OEM,1030.0,1030.0,1030.0,1030.0,-1.1516314779270633,14649814783.0,3504,PLN
+CAV,Cavatina Holding SA,GPW,Finance,Real Estate Development,12.55,12.75,12.5,12.75,0.7905138339920921,321639308.0,829,PLN
+CBD,Cannabis Poland SA,GPW,Health Technology,Pharmaceuticals: Other,0.159,0.159,0.155,0.159,0.0,11823435.0,317251,PLN
+CBF,cyber_Folks SA,GPW,Communications,Specialty Telecommunications,212.0,215.0,211.0,214.4,0.8466603951081897,3922377415.0,21650,PLN
+CBF_C,cyber_Folks SA (CROSS MARKET),GPW,Communications,Specialty Telecommunications,212.6,212.6,212.6,212.6,-0.1877934272300496,3922377415.0,0,PLN
+CCE,Clean & Carbon Energy SA,GPW,Energy Minerals,Coal,0.234,0.234,0.234,0.234,-0.8474576271186331,8090080.0,2000,PLN
+CCR,Constance Care SA,GPW,Health Services,Hospital/Nursing Management,4.88,4.88,4.88,4.88,0.0,3833826.0,3,PLN
+CCS,Cyfrowe Centrum Serwisowe SA,GPW,Distribution Services,Electronics Distributors,0.446,0.446,0.446,0.446,0.0,7087386.0,0,PLN
+CDL,CDRL S.A.,GPW,Retail Trade,Apparel/Footwear Retail,8.25,8.3,8.0,8.0,-2.439024390243894,48958099.0,2426,PLN
+CDR,CD PROJEKT RED Spolka Akcyjna,GPW,Technology Services,Packaged Software,276.9,278.7,274.1,278.2,0.6876583423814612,27605271920.0,320755,PLN
+CDR_C,CD PROJEKT RED Spolka Akcyjna (CROSS MARKET),GPW,Technology Services,Packaged Software,276.3,276.3,276.3,276.3,-0.468299711815566,27605271920.0,0,PLN
+CEN,Centoro S.A.,GPW,Technology Services,Packaged Software,4.0,4.1,4.0,4.1,0.49019607843136215,,790,PLN
+CEZ,CEZ as,GPW,Utilities,Electric Utilities,246.0,257.2,246.0,246.4,0.6535947712418277,131586612267.41974,143,PLN
+CFG,Creativeforge Games SA,GPW,Technology Services,Packaged Software,1.35,1.35,1.32,1.32,3.9370078740157513,3387090.0,290,PLN
+CFI,CFI HOLDING S.A.,GPW,Consumer Services,Hotels/Resorts/Cruise lines,0.118,0.118,0.118,0.118,-7.812500000000007,352112017.0,5900,PLN
+CFS,Centrum Finansowe SA,GPW,Commercial Services,Miscellaneous Commercial Services,4.96,4.96,4.72,4.96,5.084745762711869,47765650.0,14,PLN
+CHP,Cherrypick Games SA,GPW,Technology Services,Packaged Software,0.42,0.42,0.42,0.42,0.0,570906.0,0,PLN
+CIG,CI Games S.A.,GPW,Technology Services,Packaged Software,2.485,2.55,2.45,2.52,2.647657841140527,537215051.0,821192,PLN
+CIG_C,CI Games S.A. (CROSS MARKET),GPW,Technology Services,Packaged Software,2.455,2.455,2.455,2.455,1.446280991735543,537215051.0,0,PLN
+CLA,CONSOLE LABS Spolka Akcyjna,GPW,Technology Services,Packaged Software,7.35,7.4,7.35,7.4,6.4748201438848945,6950000.0,125,PLN
+CLC,Columbus Energy SA,GPW,Utilities,Alternative Power Generation,2.485,2.5,2.33,2.395,-4.771371769383702,172965723.0,50025,PLN
+CLD,Cloud Technologies SA,GPW,Technology Services,Information Technology Services,111.0,115.5,110.5,115.5,4.524886877828054,521062315.0,5819,PLN
+CLE,Coal Energy S.A.,GPW,Energy Minerals,Coal,1.387,1.487,1.36,1.47,5.984138428262434,67077134.0,68880,PLN
+CLN,Celon Pharma SA,GPW,Health Technology,Pharmaceuticals: Major,15.76,15.96,15.02,15.02,-4.086845466155815,844254066.0,18391,PLN
+CMC,COMECO S.A. Class D,GPW,Process Industries,Chemicals: Agricultural,0.168,0.168,0.168,0.168,0.0,2049599.9999999998,0,PLN
+CMI,CM International SA Class BC,GPW,Producer Manufacturing,Industrial Machinery,2.8,2.84,2.8,2.84,1.42857142857143,3368400.0,330,PLN
+CMP,Comp S.A.,GPW,Technology Services,Information Technology Services,98.0,98.9,93.9,97.6,0.2053388090348959,1712794543.0,10048,PLN
+COG,Cognor Holding SA,GPW,Miscellaneous,Miscellaneous,4.18,4.224,4.08,4.144,-1.2392755004766352,971041088.0,330014,PLN
+COG_C,Cognor Holding SA (CROSS MARKET),GPW,Miscellaneous,Miscellaneous,4.196,4.196,4.196,4.196,1.401643305944897,971041088.0,0,PLN
+COLA,Coca-Cola Company,GPW,Consumer Non-Durables,Beverages: Non-Alcoholic,399.75,399.75,395.4,395.4,-0.5908233815210616,1713723087300.6135,11,PLN
+COS,Cosma S.A.,GPW,Distribution Services,Medical Distributors,0.382,0.382,0.374,0.374,-8.780487804878044,63663072.0,16018,PLN
+CPD,CPD S.A.,GPW,Finance,Real Estate Development,0.475,0.5,0.473,0.49,-2.0000000000000018,7955950.0,39940,PLN
+CPI,CPI Europe AG,GPW,Finance,Real Estate Development,73.6,73.6,73.6,73.6,3.661971830985907,9623896642.13186,7,PLN
+CPL,Comperia.pl S.A.,GPW,Technology Services,Packaged Software,9.0,9.35,9.0,9.0,-4.255319148936174,33271742.000000004,250,PLN
+CPR,Compremum S.A.,GPW,Producer Manufacturing,Building Products,1.12,1.12,1.045,1.055,-7.860262008733631,51338100.0,226065,PLN
+CPS,Cyfrowy Polsat SA,GPW,Consumer Services,Cable/Satellite TV,13.39,13.48,12.935,13.07,-1.7662532882375004,8509159997.999999,1886014,PLN
+CRB,Carbon Studio S.A.,GPW,Technology Services,Packaged Software,1.76,1.94,1.76,1.94,3.1914893617021307,3973474.0,1919,PLN
+CRC,CARPATHIA CAPITAL S.A.,GPW,Finance,Investment Managers,1.29,1.29,1.22,1.22,-6.153846153846159,5463592.0,110,PLN
+CRI,Creotech Instruments SA,GPW,Electronic Technology,Telecommunications Equipment,696.0,712.0,666.0,670.0,-1.4705882352941175,2382955856.0,21399,PLN
+CRI_C,Creotech Instruments SA (CROSS MARKET),GPW,Electronic Technology,Telecommunications Equipment,680.0,680.0,680.0,680.0,6.084243369734789,2382955856.0,0,PLN
+CRJ,Creepy Jar S.A.,GPW,Technology Services,Packaged Software,358.0,374.0,353.0,353.0,0.2840909090909091,252772945.0,4606,PLN
+CRM,PZ Cormay S.A.,GPW,Health Technology,Medical Specialties,0.457,0.458,0.435,0.445,-1.111111111111112,37892253.0,12012,PLN
+CRQ,CREOTECH QUANTUM S.A,GPW,Electronic Technology,Computer Processing Hardware,163.9,168.8,155.75,156.8,0.41626641050272534,500358784.05,26083,PLN
+CRQ_C,CREOTECH QUANTUM S.A (CROSS MARKET),GPW,Electronic Technology,Computer Processing Hardware,156.15,156.15,156.15,156.15,5.506756756756761,500358784.05,0,PLN
+CSR,Caspar Asset Management SA,GPW,Finance,Investment Managers,9.3,9.3,8.85,9.3,0.0,91715347.0,921,PLN
+CTF,Centurion Finance ASI SA,GPW,Technology Services,Packaged Software,0.084,0.089,0.082,0.088,5.389221556886215,10604500.0,412644,PLN
+CTS,City Service SE,GPW,Commercial Services,Miscellaneous Commercial Services,6.25,6.25,6.25,6.25,0.0,197562504.0,0,PLN
+CTX,Captor Therapeutics SA,GPW,Health Technology,Pharmaceuticals: Major,45.0,46.75,44.25,44.7,1.0169491525423793,281533143.0,6236,PLN
+CWA,Consoleway SA,GPW,Technology Services,Packaged Software,2.5,2.6,2.46,2.6,-0.7633587786259549,3039200.0,1158,PLN
+CZT,Czerwona Torebka SA,GPW,Finance,Real Estate Development,0.72,0.72,0.72,0.72,0.0,45279093.0,0,PLN
+DAD,Dadelo SA,GPW,Retail Trade,Specialty Stores,75.7,78.4,74.5,77.7,2.7777777777777892,891590525.0,7337,PLN
+DAT,DataWalk Spolka Akcyjna,GPW,Technology Services,Packaged Software,90.6,90.6,83.0,85.0,-3.4090909090909087,627702942.0,19932,PLN
+DAT_C,DataWalk Spolka Akcyjna (CROSS MARKET),GPW,Technology Services,Packaged Software,88.0,88.0,88.0,88.0,2.5641025641025674,627702942.0,0,PLN
+DBC,Firma Oponiarska Debica S.A.,GPW,Consumer Durables,Automotive Aftermarket,88.8,88.8,88.0,88.0,-1.1235955056179776,1228444717.0,475,PLN
+DBE,DB Energy SA,GPW,Commercial Services,Miscellaneous Commercial Services,6.24,6.32,6.14,6.32,0.0,21971228.0,100,PLN
+DCR,Decora S.A.,GPW,Non-Energy Minerals,Forest Products,66.2,66.8,64.8,65.2,0.6172839506172928,683449768.0,2985,PLN
+DDI,Draw Distance SA,GPW,Technology Services,Packaged Software,0.055,0.055,0.055,0.055,0.0,721160.0,39518,PLN
+DEK,Dekpol SA,GPW,Industrial Services,Engineering & Construction,50.4,51.0,49.7,50.6,0.39682539682540247,421472474.0,2097,PLN
+DEL,Delko Spolka Akcyjna,GPW,Distribution Services,Wholesale Distributors,6.34,6.37,6.26,6.29,0.3189792663476948,74989200.0,11897,PLN
+DEL_C,Delko Spolka Akcyjna (CROSS MARKET),GPW,Distribution Services,Wholesale Distributors,6.27,6.27,6.27,6.27,-1.8779342723004713,74989200.0,0,PLN
+DFH,Defence.Hub S.A.,GPW,Technology Services,Packaged Software,0.646,0.67,0.55,0.588,1.3793103448275876,51619999.0,428271,PLN
+DGA,DGA Spolka Akcyjna,GPW,Commercial Services,Miscellaneous Commercial Services,21.5,21.9,21.5,21.9,0.0,22191576.0,156,PLN
+DGE,DRAGO entertainment S.A.,GPW,Technology Services,Packaged Software,17.95,18.85,17.5,18.3,-3.1746031746031633,20518879.0,466,PLN
+DIA,Diagnostyka S.A.,GPW,Health Services,Medical/Nursing Services,143.1,143.9,135.0,139.1,-2.6592022393282093,4823803679.0,180168,PLN
+DIG,Digital Network S.A,GPW,Consumer Services,Broadcasting,291.2,299.2,290.0,291.0,2.681721947777002,1273209559.0,19772,PLN
+DIG_C,Digital Network S.A (CROSS MARKET),GPW,Consumer Services,Broadcasting,283.4,283.4,283.4,283.4,0.8540925266903834,1273209559.0,0,PLN
+DIV,DI VOLIO S.A.,GPW,Finance,Investment Banks/Brokers,3.14,3.14,3.14,3.14,0.0,74812373.0,0,PLN
+DKR,Dektra S.A.,GPW,Distribution Services,Wholesale Distributors,5.1,5.1,5.1,5.1,4.294478527607361,5398560.0,1005,PLN
+DMG,Dr. Miele Cosmed Group S.A.,GPW,Consumer Non-Durables,Household/Personal Care,1.63,1.65,1.63,1.645,0.0,143672071.0,1596,PLN
+DNP,Dino Polska SA,GPW,Retail Trade,Food Retail,37.5,37.67,36.98,37.07,-0.8293204922418467,36647353960.0,3476366,PLN
+DNP_C,Dino Polska SA (CROSS MARKET),GPW,Retail Trade,Food Retail,37.38,37.38,37.38,37.38,-0.4527296937416634,36647353960.0,0,PLN
+DNS,DANKS Europejskie Centrum Doradztwa Podatkowego S.A.,GPW,Commercial Services,Miscellaneous Commercial Services,0.86,0.86,0.86,0.86,0.0,16400403.0,0,PLN
+DOM,Dom Development S.A.,GPW,Finance,Real Estate Development,243.0,243.0,240.0,240.5,-1.02880658436214,6269016512.0,6592,PLN
+DPG,Dark Point Games SA,GPW,Technology Services,Packaged Software,8.4,8.4,8.25,8.3,0.0,12608953.0,3805,PLN
+DRF,Dr. Finance SA,GPW,Finance,Finance/Rental/Leasing,0.99,1.095,0.99,1.095,0.0,4095141.0,527,PLN
+DRG,Drageus Games S.A.,GPW,Technology Services,Packaged Software,0.95,0.95,0.95,0.95,0.0,1995000.0,0,PLN
+DRZ,Do Rzeczy S.A.,GPW,Consumer Services,Publishing: Newspapers,19.0,19.0,19.0,19.0,2.4258760107816673,,88,PLN
+DTR,Digitree Group S.A.,GPW,Commercial Services,Advertising/Marketing Services,6.85,7.4,6.85,7.2,5.109489051094899,22041924.0,1886,PLN
+DTX,Ditix S.A,GPW,Finance,Investment Managers,0.165,0.17,0.157,0.17,0.0,3176960.0,21602,PLN
+DUA,Duality SA,GPW,Technology Services,Packaged Software,0.394,0.447,0.38,0.405,2.791878172588835,1576000.0,6014,PLN
+DVL,Develia S.A.,GPW,Finance,Real Estate Development,8.57,8.66,8.37,8.38,-2.2170361726954435,4053646209.0,131348,PLN
+DVL_C,Develia S.A. (CROSS MARKET),GPW,Finance,Real Estate Development,8.57,8.57,8.57,8.57,1.660735468564657,4053646209.0,0,PLN
+EAH,Esotiq & Henderson S.A.,GPW,Consumer Non-Durables,Apparel/Footwear,30.6,30.7,30.0,30.0,-0.6622516556291367,56098916.0,1535,PLN
+EAIFIZ,EQUES Aktywnego Inwestowania Fundusz Inwestycyjny Zamkniety Units,GPW,,,2230.0,2230.0,2230.0,2230.0,0.0,,0,PLN
+EAMFIZ,EQUES Akumulacji Majatku Fundusz Inwestycyjny Zamkniety Units,GPW,,,1530.0,1530.0,1530.0,1530.0,0.0,,0,PLN
+EASPFIZ,EQUES Akcji Sektora Prywatnego Fundusz Inwestycyjny Zamkniety Units,GPW,,,3240.0,3240.0,3240.0,3240.0,0.0,,0,PLN
+EAT,AmRest Holdings SE,GPW,Consumer Services,Restaurants,8.3,8.47,8.26,8.4,1.6949152542372952,1786858893.0,27636,PLN
+EBP,Erste Bank Polska S.A.,GPW,Finance,Regional Banks,768.0,775.4,744.6,744.6,-2.0263157894736814,77663880005.0,305746,PLN
+EBP_C,Erste Bank Polska S.A. (CROSS MARKET),GPW,Finance,Regional Banks,760.0,760.0,760.0,760.0,1.876675603217158,77663880005.0,0,PLN
+EBX,Ekobox SA,GPW,Utilities,Electric Utilities,1.05,1.1,1.01,1.1,4.265402843601911,46557149.0,17133,PLN
+ECB,ECB Spolka Akcyjna,GPW,Utilities,Electric Utilities,18.5,18.76,17.96,18.38,-0.648648648648654,58260199.0,2530,PLN
+ECC,ECC Games SA,GPW,Technology Services,Packaged Software,0.166,0.17,0.165,0.17,-3.9548022598869936,4254150.0,8300,PLN
+ECH,Echo Investment S.A.,GPW,Finance,Real Estate Development,5.54,5.59,5.5,5.56,1.4598540145985253,2261544399.0,80098,PLN
+ECK,Eurosnack S.A.,GPW,Consumer Non-Durables,Food: Specialty/Candy,2.21,2.22,2.12,2.12,-3.636363636363639,83025891.0,48648,PLN
+ECL,ECL S.A.,GPW,Communications,Specialty Telecommunications,3.74,3.74,3.3,3.48,-8.421052631578943,5286940.0,12167,PLN
+ECT,Eco5tech SA,GPW,Industrial Services,Engineering & Construction,0.53,0.54,0.53,0.54,1.8867924528301903,5724000.0,104,PLN
+EDI,ED invest S.A.,GPW,Consumer Durables,Homebuilding,6.98,7.0,6.6,7.0,0.28653295128939216,69299480.0,7448,PLN
+EDL,EDITEL Polska S.A.,GPW,Technology Services,Packaged Software,5.95,5.95,5.95,5.95,1.7094017094017186,17266666.0,1,PLN
+EEE,Ekipa Holding Spolka Akcyjna,GPW,Commercial Services,Miscellaneous Commercial Services,0.7,0.7,0.666,0.666,-4.310344827586196,28401644.0,14344,PLN
+EEE_C,Ekipa Holding Spolka Akcyjna (CROSS MARKET),GPW,Commercial Services,Miscellaneous Commercial Services,0.696,0.696,0.696,0.696,-0.571428571428572,28401644.0,0,PLN
+EEX,EKO EXPORT S. A.,GPW,Process Industries,Chemicals: Specialty,1.63,1.63,1.63,1.63,0.0,21433786.0,0,PLN
+EFK,Korporacja Gospodarcza efekt S.A.,GPW,Consumer Services,Hotels/Resorts/Cruise lines,6.4,6.55,6.4,6.55,2.3437499999999916,31970881.0,557,PLN
+EGH,Ekopol Gornoslaski Holding S.A.,GPW,Distribution Services,Wholesale Distributors,5.35,5.35,5.35,5.35,0.0,13447359.0,0,PLN
+EGO,European Defence Group S.A,GPW,Finance,Real Estate Development,1.14,1.14,1.096,1.138,0.0,114367221.0,24884,PLN
+EGY,ENERGY S.A.,GPW,Finance,Financial Conglomerates,0.238,0.244,0.233,0.242,2.5423728813559343,16655579.0,29780,PLN
+EHG,Eurohold Bulgaria AD,GPW,Utilities,Electric Utilities,16.5,16.5,16.4,16.5,0.0,9595491647.716156,690,PLN
+EKP,Elkop Estonia SE,GPW,Finance,Real Estate Development,2.06,2.22,2.05,2.07,-5.045871559633042,17220779.0,852,PLN
+EKS,e-Kiosk S.A.,GPW,Technology Services,Internet Software/Services,0.444,0.444,0.444,0.444,0.0,8031960.0,0,PLN
+ELQ,ELQ Spolka Akcyjna,GPW,Producer Manufacturing,Electrical Products,1.32,1.415,1.32,1.4,0.0,139999998.0,1366,PLN
+ELT,ELEKTROTIM S.A.,GPW,Industrial Services,Engineering & Construction,57.5,58.6,56.0,58.0,1.0452961672473893,573024697.0,12800,PLN
+ELT_C,ELEKTROTIM S.A. (CROSS MARKET),GPW,Industrial Services,Engineering & Construction,57.4,57.4,57.4,57.4,3.7974683544303827,573024697.0,0,PLN
+EMP,Emplocity SA,GPW,Technology Services,Packaged Software,0.428,0.434,0.346,0.36,-15.887850467289722,6790576.0,102857,PLN
+EMS,Enimso Europe SA,GPW,Utilities,Electric Utilities,0.32,0.32,0.32,0.32,0.3134796238244517,12216477.0,5768,PLN
+ENA,Enea SA,GPW,Utilities,Electric Utilities,20.58,21.08,20.58,20.9,1.5549076773566584,10901865567.0,708336,PLN
+ENE,Centrum Medyczne ENEL-MED S.A.,GPW,Finance,Life/Health Insurance,19.1,19.1,19.1,19.1,0.0,540153343.0,139,PLN
+ENI,Energoinstal SA,GPW,Producer Manufacturing,Industrial Machinery,1.365,1.365,1.33,1.33,-1.4814814814814827,24300000.0,5664,PLN
+ENP,Energoaparatura SA,GPW,Industrial Services,Engineering & Construction,2.96,2.96,2.96,2.96,0.0,58243102.0,86,PLN
+ENT,Enter Air SA,GPW,Transportation,Airlines,48.5,48.5,46.4,47.4,-2.268041237113405,850871912.0,49506,PLN
+EQU,Equnico SE,GPW,Industrial Services,Engineering & Construction,1.415,1.415,1.36,1.415,0.0,446423549.0,23433,PLN
+ERB,ERBUD S.A.,GPW,Industrial Services,Engineering & Construction,22.95,23.3,22.55,23.0,0.4366812227074298,269529228.0,1708,PLN
+ERG,ERG S.A.,GPW,Process Industries,Containers/Packaging,46.0,46.0,46.0,46.0,0.0,34234167.0,6,PLN
+ESAASFIZ,Legg Mason Akcji Skoncentrowany Fundusz Inwestycyjny Zamkniety Units,GPW,Miscellaneous,Investment Trusts/Mutual Funds,1850.0,1850.0,1850.0,1850.0,0.0,,0,PLN
+EST,ENEFI Asset Management Plc,GPW,Utilities,Electric Utilities,2.46,2.46,2.46,2.46,0.0,24275578.515627813,0,PLN
+ETCGLDRMAU,Royal Mint Responsibly Sourced Physical Gold ETC,GPW,Miscellaneous,Investment Trusts/Mutual Funds,147.1,148.0,146.06,147.8,1.0943912448700566,,2287,PLN
+ETFAIFS,iShares AI Infrastructure UCITS ETF Accum USD,GPW,Miscellaneous,Investment Trusts/Mutual Funds,38.95,39.26,38.95,39.2,6.319500949281273,,1053,PLN
+ETFBCASH,BETA ETF WIGtech Portfelowy Fundusz Inwestycyjny Zamkniety Series A B Units,GPW,Miscellaneous,Investment Trusts/Mutual Funds,147.88,147.94,147.76,147.94,0.12181916621548919,,11471,PLN
+ETFBDIVPL,Beta ETF Dividend Plus Portfolio FIZ ETF,GPW,,,293.75,293.75,290.0,290.0,0.0,,3627,PLN
+ETFBDIVPL_C,Beta ETF Dividend Plus Portfolio FIZ ETF (CROSS MARKET),GPW,,,290.0,290.0,290.0,290.0,1.0452961672473868,,0,PLN
+ETFBM40LV,Beta Etf Mwig40Trlv Port Fund Inwestycyjnego Zamknietego,GPW,Miscellaneous,Investment Trusts/Mutual Funds,364.85,366.4,360.05,360.7,0.8668903803131894,,207,PLN
+ETFBM40ST,Beta ETF mWIG40TRsh Portfelowy Fundusz Inwestycyjny Zamkniety,GPW,Miscellaneous,Investment Trusts/Mutual Funds,168.36,168.82,168.36,168.74,-1.3216374269005795,,43,PLN
+ETFBM40TR,BETA ETF WIG40TR PORTFELOWY FUNDUSZ INWESTYCYJNY ZAMKNIETY A,GPW,Miscellaneous,Investment Trusts/Mutual Funds,174.18,174.18,172.78,173.5,0.6263774504117925,,11532,PLN
+ETFBNDXPL,Beta ETF Nasdaq-100 PLN-Hedged Portfelowy Fundusz Inwestycyjny Zamkniety Series A Units,GPW,Miscellaneous,Investment Trusts/Mutual Funds,254.9,254.9,252.35,253.5,1.6847172081829076,,8153,PLN
+ETFBNQ2ST,Beta ETF Nasdaq-100 2x Short Portfelowy Fundusz Inwestycyjny Zamkniety Units,GPW,Miscellaneous,Investment Trusts/Mutual Funds,83.32,84.87,83.09,83.96,-3.2718894009216632,,41341,PLN
+ETFBNQ3LV,Beta Etf Nasdaq-100 3X Leveraged Pcif,GPW,Miscellaneous,Investment Trusts/Mutual Funds,1216.2,1219.0,1184.2,1202.0,5.198669700682662,,3296,PLN
+ETFBNQ3LV_C,Beta Etf Nasdaq-100 3X Leveraged Pcif (CROSS MARKET),GPW,Miscellaneous,Investment Trusts/Mutual Funds,1142.6,1142.6,1142.6,1142.6,2.99260861727058,,0,PLN
+ETFBS80TR,Beta ETF sWIG80TR Portfelowy Fundusz Inwestycyjny Zamkniety Units,GPW,Miscellaneous,Investment Trusts/Mutual Funds,459.55,460.8,456.05,458.1,0.6481379764912767,,1849,PLN
+ETFBS80TR_C,Beta ETF sWIG80TR Portfelowy Fundusz Inwestycyjny Zamkniety Units (CROSS MARKET),GPW,Miscellaneous,Investment Trusts/Mutual Funds,455.15,455.15,455.15,455.15,1.3132999443516922,,0,PLN
+ETFBSPXPL,Beta ETF S&P 500 PLN-Hedged Portfelowy Fundusz Inwestycyjny Zamkniety Units,GPW,Miscellaneous,Investment Trusts/Mutual Funds,126.82,126.82,125.7,126.26,0.9756877799104277,,9317,PLN
+ETFBTBSP,Beta ETF TBSP Portfelowy Fundusz Inwestycyjny Zamkniety Series B Units,GPW,Miscellaneous,Investment Trusts/Mutual Funds,229.3,230.0,229.3,229.7,0.24001745581496092,,1937,PLN
+ETFBTCPL,Beta ETF Bitcoin Portfolio FIZ,GPW,,,45.24,45.25,43.69,44.0,-2.091677792612367,,60674,PLN
+ETFBTCPL_C,Beta ETF Bitcoin Portfolio FIZ (CROSS MARKET),GPW,,,44.94,44.94,44.94,44.94,-0.904079382579942,,0,PLN
+ETFBW20LV,Beta ETF WIG20TRlev Portfelowy,GPW,Miscellaneous,Investment Trusts/Mutual Funds,123.0,123.42,120.24,120.44,0.6686726847208267,,9151,PLN
+ETFBW20ST,BETA ETF WIG20short Portfelowy Fundusz Inwestycyjny Zamkniety Series -AB- Shares,GPW,Miscellaneous,Investment Trusts/Mutual Funds,161.68,162.88,159.54,162.88,-0.12263919548688804,,3500,PLN
+ETFBW20TR,Beta ETF WIG20TR,GPW,Miscellaneous,Investment Trusts/Mutual Funds,86.2,86.23,85.08,85.22,0.4242281404666503,,23280,PLN
+ETFBW20TR_C,Beta ETF WIG20TR (CROSS MARKET),GPW,Miscellaneous,Investment Trusts/Mutual Funds,84.86,84.86,84.86,84.86,1.1683357176919458,,0,PLN
+ETFEUNM,iShares MSCI EM UCITS ETF USD (Acc),GPW,Miscellaneous,Investment Trusts/Mutual Funds,238.2,239.1,227.0,234.45,3.509933774834432,,240,PLN
+ETFHANARMY,HANetf ICAV - Future of European Defence Screened UCITS ETF AccumEUR,GPW,Miscellaneous,Investment Trusts/Mutual Funds,43.955,43.955,43.055,43.375,0.0,,2502,PLN
+ETFHANCPPR,HANetf ICAV - Sprott Pure Play Copper Miners UCITS ETF AccumUSD,GPW,Miscellaneous,Investment Trusts/Mutual Funds,70.53,70.53,70.53,70.53,2.6936517181129793,,33,PLN
+ETFHANDRON,Defiance Drone UCITS ETF USD,GPW,Miscellaneous,Investment Trusts/Mutual Funds,15.042,15.224,14.85,15.042,2.4659400544959134,,403,PLN
+ETFHANESGO,HANetf ICAV - Gold Miners Screened UCITS ETF Accum USD,GPW,Miscellaneous,Investment Trusts/Mutual Funds,71.33,71.33,70.36,70.88,1.6929698708751686,,104,PLN
+ETFHANGR8,HANetf ICAV - Making Europe Great Again UCITS ETF,GPW,Miscellaneous,Investment Trusts/Mutual Funds,44.415,44.415,44.415,44.415,0.0,,0,PLN
+ETFHANMMLP,Alerian Midstream Energy Dividend UCITS ETF,GPW,Miscellaneous,Investment Trusts/Mutual Funds,83.33,84.48,83.33,84.48,2.4869586315661736,,232,PLN
+ETFHANUKRN,HANetf ICAV - Defiance Ukraine Reconstruction UCITS ETF Accum ETF EUR,GPW,Miscellaneous,Investment Trusts/Mutual Funds,35.0,35.0,34.25,34.25,1.6018985464253905,,39,PLN
+ETFHANURNM,Sprott Uranium Miners UCITS ETF,GPW,Miscellaneous,Investment Trusts/Mutual Funds,39.2,39.465,38.65,38.7,0.129366106080218,,4843,PLN
+ETFHANYMAG,YieldMax Big Tech Option Income UCITS ETF USD,GPW,Miscellaneous,Investment Trusts/Mutual Funds,147.7,147.7,147.7,147.7,2.5694444444444366,,4,PLN
+ETFISIJPA,iShares Core MSCI Japan IMI UCITS ETF,GPW,Miscellaneous,Investment Trusts/Mutual Funds,317.9,320.45,317.9,320.45,2.216905901116424,,10,PLN
+ETFIWDA,iShares Core MSCI World UCITS ETF,GPW,Miscellaneous,Investment Trusts/Mutual Funds,575.0,586.1,571.2,585.8,1.9491820396797654,,1056,PLN
+ETFIWDA_C,iShares Core MSCI World UCITS ETF (CROSS MARKET),GPW,Miscellaneous,Investment Trusts/Mutual Funds,574.6,574.6,574.6,574.6,0.8070175438596531,,0,PLN
+ETFNATO,Future of Defence UCITS ETF Accum USD,GPW,Miscellaneous,Investment Trusts/Mutual Funds,81.92,82.76,81.85,82.39,2.2208436724565837,,2203,PLN
+ETFNATO_C,Future of Defence UCITS ETF Accum USD (CROSS MARKET),GPW,Miscellaneous,Investment Trusts/Mutual Funds,80.6,80.6,80.6,80.6,1.2690036436738168,,0,PLN
+ETFPZUCASH,PZU ETF Floating-Rate Treasury Bonds Portfolio Closed-End Investment Fund ETF Units -A,GPW,Miscellaneous,Investment Trusts/Mutual Funds,101.4,101.44,101.28,101.44,0.09867771857114103,,5443,PLN
+ETFPZUGOLD,PZU ETF Gold Portfolio FIZ Units,GPW,Miscellaneous,Investment Trusts/Mutual Funds,77.01,77.07,75.72,76.43,0.3281701233919664,,18530,PLN
+ETFPZULONGDUR,PZU ETF Long-Term Treasury Bonds Portfolio Closed-End Investment Fund Units A,GPW,,,100.0,100.42,100.0,100.18,0.3304957436154357,,756,PLN
+ETFPZUW20M40,PZU ETF WIG20 TR + mWIG40 TR Portfelowy FIZ Units,GPW,Miscellaneous,Investment Trusts/Mutual Funds,131.56,131.92,130.76,131.16,0.6909258406264438,,9253,PLN
+ETFPZUW20M40_C,PZU ETF WIG20 TR + mWIG40 TR Portfelowy FIZ Units (CROSS MARKET),GPW,Miscellaneous,Investment Trusts/Mutual Funds,130.26,130.26,130.26,130.26,1.1335403726707916,,0,PLN
+ETFPZUWORLD,PZU ETF MSCI World Portfelowy FIZ Units,GPW,Miscellaneous,Investment Trusts/Mutual Funds,103.0,103.0,102.16,102.44,0.9261083743842342,,9646,PLN
+ETFSLVR,Global X Silver Miners UCITS ETF AccumUSD,GPW,Miscellaneous,Investment Trusts/Mutual Funds,133.02,136.06,133.02,134.38,2.267884322678835,,244,PLN
+ETFSP500,Amundi Core S&P 500 Swap UCITS ETF EUR Dist,GPW,Miscellaneous,Investment Trusts/Mutual Funds,310.9,312.65,310.5,311.7,1.2506090628552755,,8248,PLN
+ETFV60A,Vanguard LifeStrategy 60% Equity UCITS ETF AccumEUR,GPW,Miscellaneous,Investment Trusts/Mutual Funds,165.0,166.68,165.0,166.68,1.0181818181818223,,149,PLN
+ETL,Eurotel S.A.,GPW,Distribution Services,Electronics Distributors,31.8,32.0,29.6,31.35,0.0,102439794.0,4986,PLN
+ETL_C,Eurotel S.A. (CROSS MARKET),GPW,Distribution Services,Electronics Distributors,31.35,31.35,31.35,31.35,-0.4761904761904716,102439794.0,0,PLN
+ETNHAN2LBT,2x Long Bitcoin ETP,GPW,Miscellaneous,Investment Trusts/Mutual Funds,36.115,36.115,35.815,35.815,-0.5138888888888953,,814,PLN
+ETNHAN2LET,HanETF Multi -Asset Etc Issuer -2x Long Ether ETP,GPW,Miscellaneous,Investment Trusts/Mutual Funds,44.725,44.725,44.725,44.725,-6.667362270450751,,1,PLN
+ETNHAN2SBT,2x Short Bitcoin ETP,GPW,Miscellaneous,Investment Trusts/Mutual Funds,169.26,169.26,169.26,169.26,0.0,,0,PLN
+ETNVCOIN50,Virtune Coinbase 50 Index ETP,GPW,Miscellaneous,Investment Trusts/Mutual Funds,4.552,4.553,4.49,4.4985,-1.3053971039929768,,2975,PLN
+ETNVIRALT,Virtune Crypto Altcoin Index ETP,GPW,Miscellaneous,Investment Trusts/Mutual Funds,2.6515,2.6975,2.644,2.6935,1.6606906963577879,,4020,PLN
+ETNVIRALT_C,Virtune Crypto Altcoin Index ETP (CROSS MARKET),GPW,Miscellaneous,Investment Trusts/Mutual Funds,2.6495,2.6495,2.6495,2.6495,-2.466408982146134,,0,PLN
+ETNVIRBTCP,Virtune Bitcoin Prime ETP,GPW,Miscellaneous,Investment Trusts/Mutual Funds,24.44,24.81,23.95,24.115,-3.4820892535521355,,23399,PLN
+ETNVIRBTCP_C,Virtune Bitcoin Prime ETP (CROSS MARKET),GPW,Miscellaneous,Investment Trusts/Mutual Funds,24.985,24.985,24.985,24.985,1.2563323201621022,,0,PLN
+ETNVIRETH,Virtune Staked Ethereum ETP,GPW,,,16.206,16.292,15.82,15.876,-2.301538461538465,,3473,PLN
+ETNVIRHYPE,Virtune Hyperliquid ETP,GPW,Miscellaneous,Investment Trusts/Mutual Funds,27.095,27.095,26.27,26.27,-0.24681982153028775,,9,PLN
+ETNVIRLINK,Virtune Chainlink ETP,GPW,,,3.6035,3.6125,3.54,3.54,-6.842105263157889,,1771,PLN
+ETNVIRSOL,Virtune Staked Solana ETP,GPW,Miscellaneous,Investment Trusts/Mutual Funds,3.121,3.1255,3.0455,3.0765,-1.4416146083613766,,15646,PLN
+ETNVIRXRP,Virtune XRP ETP,GPW,Miscellaneous,Investment Trusts/Mutual Funds,3.763,3.763,3.661,3.6975,1.0522000546597425,,8431,PLN
+ETX,Euro-Tax.pl S.A.,GPW,Commercial Services,Miscellaneous Commercial Services,2.86,2.92,2.78,2.78,-0.714285714285715,14000000.0,3287,PLN
+EUR,Eurocash S.A.,GPW,Distribution Services,Food Distributors,4.8,4.844,4.74,4.76,-0.4184100418410139,665200462.0,130908,PLN
+EUV,EUVIC S.A.,GPW,Technology Services,Information Technology Services,21.0,21.2,20.6,21.0,0.0,867754280.0,164,PLN
+EXA,Examobile SA,GPW,Technology Services,Packaged Software,3.0,3.0,2.98,3.0,0.0,6765000.0,379,PLN
+EXC,EXCELLENCE S.A,GPW,Consumer Non-Durables,Food: Specialty/Candy,0.336,0.356,0.334,0.342,0.0,60783660.0,459816,PLN
+EXM,e-Xim IT Spolka Akcyjna,GPW,Technology Services,Information Technology Services,110.0,110.0,110.0,110.0,-0.9009009009009009,14870448.0,9,PLN
+EXXN,Exxonmobil Holdings Corporation,GPW,Energy Minerals,Integrated Oil,646.2,646.2,646.2,646.2,0.0,2672432785664.6216,0,PLN
+FAB,Fabrity Holding S.A.,GPW,Commercial Services,Advertising/Marketing Services,26.3,26.9,26.1,26.6,-1.115241635687722,70290210.0,4688,PLN
+FAR,Farm Innovations SA,GPW,Technology Services,Information Technology Services,30.0,30.0,29.0,30.0,-0.6622516556291367,,41,PLN
+FEE,FEERUM S.A.,GPW,Producer Manufacturing,Trucks/Construction/Farm Machinery,14.95,14.95,14.7,14.7,-1.6722408026755853,142591845.0,15,PLN
+FHB,FoodHub SA,GPW,Consumer Non-Durables,Food: Major Diversified,2.17,2.17,2.17,2.17,0.46296296296295303,100980111.0,99,PLN
+FHD,Fundusz Hipoteczny DOM SA,GPW,Finance,Finance/Rental/Leasing,3.1,3.1,3.1,3.1,0.0,49599998.0,0,PLN
+FIB,FIBO SA,GPW,Consumer Services,Cable/Satellite TV,9.1,9.1,9.1,9.1,0.0,51121273.0,0,PLN
+FON,FON SE,GPW,Finance,Real Estate Development,1.6,1.6,1.6,1.6,0.0,8000000.0,3,PLN
+FOR,Forever Entertainment SA,GPW,Technology Services,Packaged Software,1.83,1.84,1.77,1.835,0.8241758241758188,50386836.0,5848,PLN
+FOX,Space Fox Games SA Class A,GPW,Technology Services,Packaged Software,0.825,0.825,0.825,0.825,0.0,5052000.0,0,PLN
+FPO,Forposta SA,GPW,Transportation,Air Freight/Couriers,2.4,2.4,2.4,2.4,0.0,7909071.0,0,PLN
+FRB,Forbuild SA Class C,GPW,Industrial Services,Engineering & Construction,4.2,4.2,4.2,4.2,0.0,50399998.0,10,PLN
+FRM,FREEMIND S.A.,GPW,Technology Services,Packaged Software,7.7,7.7,7.7,7.7,0.0,8523900.0,12,PLN
+FRO,FERRO S.A.,GPW,Producer Manufacturing,Building Products,28.1,28.5,28.0,28.2,0.7142857142857117,594794388.0,4466,PLN
+FRW,Frozen Way S.A.,GPW,Technology Services,Packaged Software,26.4,26.4,25.2,25.9,-2.6315789473684315,28027757.0,185,PLN
+FSG,Fabryki Sprzetu i Narzedzi Gorniczych FASING SA,GPW,Consumer Durables,Tools & Hardware,13.7,13.7,13.6,13.6,-1.4492753623188481,42880037.0,326,PLN
+FTE,Grupa Forte Spolka Akcyjna,GPW,Producer Manufacturing,Office Equipment/Supplies,11.95,11.95,11.45,11.65,-2.1008403361344534,284776119.0,2410,PLN
+FVE,Foto Volt Eko Energia SA,GPW,Finance,Investment Managers,0.22,0.255,0.22,0.255,0.0,5643372.0,127,PLN
+GAL,Galvo SA,GPW,Producer Manufacturing,Metal Fabrication,4.04,4.08,3.82,3.92,-2.0000000000000018,16000000.0,1257,PLN
+GAR,Garin AI SA,GPW,Consumer Durables,Motor Vehicles,1.29,1.43,1.29,1.43,0.0,30602001.0,185,PLN
+GDS,G-DEVS Spolka Akcyjna,GPW,Technology Services,Packaged Software,2.1,2.38,2.1,2.24,0.9009009009009016,2339880.0,4518,PLN
+GEN,Genomed S.A.,GPW,Health Services,Medical/Nursing Services,36.4,36.4,36.0,36.0,-2.173913043478253,48623875.0,63,PLN
+GHT,Gamehunters SA,GPW,Technology Services,Packaged Software,4.0,4.0,4.0,4.0,0.0,4120000.0,0,PLN
+GIF,Gaming Factory SA,GPW,Technology Services,Packaged Software,3.06,3.08,2.8,3.01,-1.633986928104584,18769123.0,9890,PLN
+GKI,Grupa Kapitalowa IMMOBILE S.A.,GPW,Industrial Services,Engineering & Construction,4.25,4.28,4.15,4.26,2.65060240963854,311037935.0,11975,PLN
+GKS,GKS GieKSa Katowice SA,GPW,Consumer Services,Movies/Entertainment,0.146,0.146,0.146,0.146,0.0,14851665.0,0,PLN
+GME,Gremi Media SA,GPW,Consumer Services,Publishing: Newspapers,43.0,43.0,43.0,43.0,0.0,76973956.0,0,PLN
+GMT,Genomtec SA,GPW,Health Technology,Medical Specialties,2.2,2.22,2.13,2.18,-0.9090909090909097,37542196.0,43109,PLN
+GMV,Gamivo SA,GPW,Retail Trade,Internet Retail,14.2,14.9,14.2,14.8,4.225352112676067,24828019.0,391,PLN
+GMZ,Grupa Modne Zakupy S.A.,GPW,Health Technology,Medical Specialties,0.19,0.209,0.18,0.209,14.835164835164832,23627246.0,15318,PLN
+GNS,Niewiadow Polish Military Group Joint Stock Company,GPW,Technology Services,Packaged Software,14.4,14.55,13.9,14.55,1.393728222996523,2228251400.0,143629,PLN
+GNS_C,Niewiadow Polish Military Group Joint Stock Company (CROSS MARKET),GPW,Technology Services,Packaged Software,14.35,14.35,14.35,14.35,-1.3745704467354025,2228251400.0,0,PLN
+GOB,Gobarto SA,GPW,Consumer Non-Durables,Food: Meat/Fish/Dairy,20.5,20.5,20.5,20.5,7.611548556430442,529594324.0,10,PLN
+GOGL,Alphabet Inc. Class A,GPW,Technology Services,Internet Software/Services,1153.6,1186.0,1137.6,1186.0,5.892857142857142,13688785260846.627,61,PLN
+GOL,Golab SA,GPW,Distribution Services,Wholesale Distributors,0.7,0.7,0.7,0.7,0.0,7526400.0,0,PLN
+GOP,Games Operators SA,GPW,Technology Services,Packaged Software,10.8,10.85,10.15,10.45,-2.3364485981308416,58842080.0,1317,PLN
+GPP,Grupa Pracuj spolka akcyjna,GPW,Commercial Services,Personnel Services,51.7,54.0,51.7,52.9,3.3203124999999916,3527587162.0,15508,PLN
+GPW,Gielda Papierow Wartosciowych w Warszawie S.A.,GPW,Finance,Investment Banks/Brokers,99.35,102.2,99.3,102.2,3.9145907473309696,4127943897.0,166647,PLN
+GRC,Group Recykl SA,GPW,Process Industries,Chemicals: Specialty,56.2,56.2,55.0,55.0,-2.482269503546097,96305711.0,3,PLN
+GRL,Green Lanes SA,GPW,Finance,Financial Conglomerates,10.5,10.5,9.45,10.0,-7.407407407407414,41517555.0,1275,PLN
+GRM,GREMPCO S.A,GPW,Finance,Investment Managers,1.38,1.38,1.1,1.1,-20.863309352517973,34211098.0,14870,PLN
+GRN,Grodno SA,GPW,Distribution Services,Wholesale Distributors,14.15,14.2,13.85,14.0,-1.0600706713780943,217653337.0,11078,PLN
+GRX,GreenX Metals Limited,GPW,Energy Minerals,Coal,2.266,2.32,2.24,2.25,0.8064516129032164,666225955.177914,317437,PLN
+GRZ,Green Zebras SA,GPW,Health Technology,Pharmaceuticals: Other,9.6,9.6,9.6,9.6,6.6666666666666625,14920362.0,2,PLN
+GTC,Globe Trade Centre S.A.,GPW,Finance,Real Estate Development,2.25,2.32,2.2,2.2,-5.172413793103434,1332271856.0,17089,PLN
+GTF,Go24.pl SA,GPW,Finance,Investment Managers,18.0,18.0,18.0,18.0,0.0,8970948.0,0,PLN
+GTN,Getin Holding S.A.,GPW,Finance,Regional Banks,0.2105,0.222,0.2105,0.218,1.1600928074245949,40894863.0,159578,PLN
+GTS,Geotrans SA,GPW,Industrial Services,Environmental Services,2.82,2.82,2.65,2.7,-4.255319148936159,13945464.0,30525,PLN
+GVT,Grupa Virtus S.A.,GPW,Technology Services,Packaged Software,0.94,0.94,0.903,0.918,-3.3684210526315708,79418099.0,57095,PLN
+GX1,genXone SA,GPW,Health Technology,Biotechnology,4.12,4.29,4.1,4.1,-5.74712643678161,14375967.0,39,PLN
+HANM,H&M Hennes & Mauritz AB Class B,GPW,Retail Trade,Apparel/Footwear Retail,73.64,73.64,73.64,73.64,0.0,116246971349.56238,0,PLN
+HDR,Przedsiebiorstwo Hydrauliki Silowej HYDROTOR SA,GPW,Producer Manufacturing,Trucks/Construction/Farm Machinery,7.56,7.56,7.42,7.54,0.5333333333333339,17987249.0,324,PLN
+HEL,Helio SA,GPW,Consumer Non-Durables,Food: Specialty/Candy,39.9,40.2,39.9,40.2,0.5000000000000071,200000000.0,661,PLN
+HER,Highlander Enterprise S.A.,GPW,Producer Manufacturing,Electrical Products,0.898,0.898,0.88,0.88,-2.222222222222224,8426295.0,6582,PLN
+HOOD,"Robinhood Markets, Inc. Class A",GPW,Finance,Investment Banks/Brokers,360.85,360.85,360.85,360.85,0.0,250148724298.5685,0,PLN
+HOR,Hortico SA,GPW,Distribution Services,Wholesale Distributors,6.1,6.15,6.0,6.0,-1.6393442622950762,78796135.0,9455,PLN
+HPE,hiPower Energy spoyka akcyjna,GPW,Retail Trade,Internet Retail,0.288,0.288,0.27,0.27,-8.783783783783774,95071655.0,1826,PLN
+HPM,HIPROMINE S.A.,GPW,Process Industries,Agricultural Commodities/Milling,31.4,32.8,31.4,32.8,-0.6060606060606146,44624611.0,5,PLN
+HPS,Hydrapres S.A.,GPW,Producer Manufacturing,Industrial Machinery,0.484,0.484,0.484,0.484,-0.41152263374485637,25726407.0,54,PLN
+HRC,Grupa HRC Spolka Akcyjna,GPW,Commercial Services,Miscellaneous Commercial Services,0.92,0.92,0.92,0.92,-6.122448979591831,8330000.0,100,PLN
+HRP,Harper Hygienics S.A.,GPW,Process Industries,Textiles,5.2,5.2,5.1,5.1,-0.390625000000009,32599040.000000004,2502,PLN
+HRS,Herkules SA,GPW,Producer Manufacturing,Trucks/Construction/Farm Machinery,1.62,1.625,1.58,1.625,-0.3067484662576622,55614143.0,14252,PLN
+HRS_C,Herkules SA (CROSS MARKET),GPW,Producer Manufacturing,Trucks/Construction/Farm Machinery,1.63,1.63,1.63,1.63,1.2422360248447077,55614143.0,0,PLN
+HRT,Hurtimex Spolka Akcyjna,GPW,Retail Trade,Apparel/Footwear Retail,0.069,0.069,0.069,0.069,0.0,2261059.0,0,PLN
+HUB,Hub.Tech SA,GPW,Process Industries,Chemicals: Specialty,0.236,0.24,0.236,0.238,-0.4184100418410046,159530146.0,52310,PLN
+HUG,"Huuuge, Inc.",GPW,Technology Services,Packaged Software,24.8,25.1,24.8,24.85,0.0,624495751.0,20912,PLN
+HYP,HYPE Spolka Akcyjna,GPW,Consumer Durables,Recreational Products,1.3598,1.4,1.28,1.3898,6.907692307692298,16222700.0,32435,PLN
+IBC,IBC Polska F&P SA,GPW,Producer Manufacturing,Building Products,6.8,6.88,6.5,6.84,0.5882352941176475,20483260.0,58,PLN
+ICD,Intercapital Property Development REIT,GPW,Finance,Real Estate Investment Trusts,0.925,0.925,0.925,0.925,0.0,38486745.266912065,12,PLN
+ICE,MediNice SA,GPW,Health Technology,Medical Specialties,47.95,50.2,46.75,47.8,1.5940488841657812,491749570.0,30586,PLN
+ICE_C,MediNice SA (CROSS MARKET),GPW,Health Technology,Medical Specialties,47.05,47.05,47.05,47.05,1.8398268398268276,491749570.0,0,PLN
+ICG,ICE CODE GAMES SA,GPW,Technology Services,Packaged Software,0.061,0.063,0.05,0.054,-11.475409836065573,10855725.0,2013235,PLN
+IDH,IDH DEVELOPMENT S.A.,GPW,Technology Services,Internet Software/Services,2.3,2.32,2.3,2.32,0.8695652173913052,53606724.0,110,PLN
+IDM,IDM S.A.,GPW,Finance,Investment Banks/Brokers,0.43,0.44,0.43,0.44,0.0,19986068.0,9392,PLN
+IFA,GENERATIONIS.AI S.A.,GPW,Technology Services,Information Technology Services,1.56,1.56,1.53,1.53,-1.2903225806451624,2906250.0,675,PLN
+IFC,Investment Friends Capital SE,GPW,Finance,Finance/Rental/Leasing,2.3,2.42,2.3,2.3,-0.8620689655172422,3712000.0,18252,PLN
+IFI,IFIRMA S.A.,GPW,Technology Services,Information Technology Services,17.7,18.5,17.7,17.8,0.5649717514124375,113280007.0,12383,PLN
+IFL,Internetowy Fundusz Leasingowy S.A.,GPW,Finance,Finance/Rental/Leasing,1.56,1.56,1.56,1.56,0.0,,10,PLN
+IFR,Investment Friends SE,GPW,Producer Manufacturing,Building Products,0.113,0.119,0.102,0.11,-8.33333333333333,6000000.0,254017,PLN
+IGT,Igoria Trade SA,GPW,Technology Services,Packaged Software,0.254,0.266,0.246,0.246,-7.8651685393258495,7476000.0,2035,PLN
+IMC,IMC S.A.,GPW,Process Industries,Agricultural Commodities/Milling,19.3,19.3,19.2,19.3,0.0,685158955.0,2627,PLN
+IMG,TRUSTBTC S.A.,GPW,Technology Services,Packaged Software,0.62,0.62,0.62,0.62,0.0,5647425.0,6002,PLN
+IMP,IMPERIO Alternatywna Spolka Inwestycyjna Spolka Akcyjna,GPW,Finance,Investment Managers,2.2,2.4,2.2,2.22,0.9090909090909097,17229271.0,23885,PLN
+IMS,IMS SA,GPW,Commercial Services,Advertising/Marketing Services,3.33,3.33,3.12,3.17,-5.934718100890213,116160815.0,53860,PLN
+INC,INC SA,GPW,Commercial Services,Miscellaneous Commercial Services,1.165,1.165,1.15,1.155,0.873362445414848,17026718.0,11885,PLN
+ING,ING Bank Slaski S.A.,GPW,Finance,Regional Banks,457.0,461.6,449.4,453.6,0.08826125330980453,58961324354.0,10867,PLN
+INK,Instal Krakow S.A.,GPW,Industrial Services,Engineering & Construction,33.8,34.0,33.1,33.5,-0.8875739644970331,246249896.0,2383,PLN
+INL,Introl S.A.,GPW,Industrial Services,Engineering & Construction,8.06,8.1,7.92,7.92,0.2531645569620199,203061742.0,1635,PLN
+INM,InventionMed SA,GPW,Technology Services,Packaged Software,0.1045,0.1075,0.101,0.1065,1.913875598086126,21191258.0,185129,PLN
+INP,INPRO SA,GPW,Consumer Durables,Homebuilding,6.55,6.85,6.2,6.85,7.031249999999989,256256010.0,15377,PLN
+INS,Indos SA,GPW,Commercial Services,Miscellaneous Commercial Services,3.14,3.14,3.1,3.1,-0.6410256410256416,22234867.0,163,PLN
+INT,Internity S.A.,GPW,Distribution Services,Wholesale Distributors,9.8,10.1,9.8,10.1,3.061224489795907,77168562.0,931,PLN
+INTL,Intel Corporation,GPW,Electronic Technology,Semiconductors,246.75,246.75,237.6,238.0,4.157549234135667,1247775084294.4785,342,PLN
+INVCEEFIZ,Investor Bulgaria i Rumunia Fundusz Inwestycyjny Zamkniety Units,GPW,Miscellaneous,Investment Trusts/Mutual Funds,742.1,742.1,742.1,742.1,-6.063291139240504,,3,PLN
+INVFIZ,INVESTOR FUNDUSZ INWESTYCYJNY ZAMKNIETY Units,GPW,Miscellaneous,Investment Trusts/Mutual Funds,1072.1,1072.1,1072.0,1072.1,-1.6422018348623935,,52,PLN
+INVGLDFIZ,Investor Gold Fundusz Inwestycyjny Zamkniety Units,GPW,Miscellaneous,Investment Trusts/Mutual Funds,2700.0,2700.0,2700.0,2700.0,0.0,,0,PLN
+IPE,IPOPEMA Securities S.A.,GPW,Finance,Investment Managers,8.18,8.18,8.12,8.12,0.0,243095222.0,1057,PLN
+IPO,INTERSPORT Polska S.A.,GPW,Retail Trade,Specialty Stores,0.2645,0.3195,0.261,0.3065,17.88461538461538,45598546.0,97735,PLN
+IPOBENE3A,IPOPEMA BENEFIT 3 Fundusz Inwestycyjny ZamknietyAktywow Niepublicznych Series A,GPW,,,173.01,173.01,173.01,173.01,0.22592978797357569,,172,PLN
+IPOICIE,Trigon Polskie Perly Fundusz Inwestycyjny Zamkniety Series 001 Units,GPW,Miscellaneous,Investment Trusts/Mutual Funds,30.43,30.81,30.43,30.81,7.351916376306618,,12,PLN
+IPW,Image Power S.A.,GPW,Technology Services,Information Technology Services,3.44,3.44,3.04,3.36,-1.7543859649122824,9898726.0,2649,PLN
+ISD,Inside Park SA,GPW,Finance,Real Estate Development,0.396,0.396,0.38,0.38,-7.76699029126213,4982098.0,935,PLN
+ITB,Interbud-Lublin S.A.,GPW,Consumer Durables,Homebuilding,1.135,1.135,1.135,1.135,2.2522522522522443,13626360.0,3,PLN
+ITX,"Industria de Diseno Textil, S.A.",GPW,Retail Trade,Apparel/Footwear Retail,261.4,261.4,261.4,261.4,0.0,816059201492.8828,0,PLN
+IVE,Investeko SA,GPW,Commercial Services,Miscellaneous Commercial Services,1.66,1.66,1.66,1.66,0.0,9128374.0,0,PLN
+IVO,Incuvo S.A.,GPW,Technology Services,Packaged Software,0.495,0.518,0.495,0.508,-1.5503875968992262,7388140.0,6843,PLN
+IWS,Iron Wolf Studio S.A.,GPW,Technology Services,Packaged Software,1.34,1.57,1.33,1.39,2.205882352941162,1985600.0,10845,PLN
+IZB,IZOBLOK spolka Akcyjna,GPW,Process Industries,Industrial Specialties,39.4,39.4,39.4,39.4,0.0,49919800.0,0,PLN
+IZO,IZOLACJA-JAROCIN SPOLKA AKCYJNA,GPW,Process Industries,Pulp & Paper,3.78,3.78,3.5,3.5,-5.40540540540541,14060000.0,614,PLN
+IZS,Izostal S.A.,GPW,Non-Energy Minerals,Steel,2.73,2.78,2.71,2.76,1.0989010989010917,89391119.0,34324,PLN
+JJB,Jujubee S.A.,GPW,Technology Services,Packaged Software,0.42,0.438,0.406,0.438,0.4587155963302756,3092788.0,13511,PLN
+JMT,"Jeronimo Martins, SGPS S.A.",GPW,Retail Trade,Food Retail,88.3,90.0,88.3,90.0,0.7838745800671924,56274518850.52098,11,PLN
+JPM,JPMorgan Chase & Co.,GPW,Finance,Major Banks,1280.6,1280.6,1280.6,1280.6,0.0,3507794110044.9897,0,PLN
+JRC,JRC Group Spolka Akcyjna,GPW,Consumer Durables,Electronics/Appliances,1.0,1.0,1.0,1.0,7.526881720430103,11922397.0,20,PLN
+JRH,JR Holding ASI SA,GPW,Finance,Real Estate Development,5.52,5.62,5.18,5.58,1.0869565217391397,250495394.0,89957,PLN
+JSW,Jastrzebska Spolka Weglowa S.A.,GPW,Energy Minerals,Coal,27.0,27.7,26.72,27.07,0.2592592592592603,3170113152.0,799329,PLN
+JSW_C,Jastrzebska Spolka Weglowa S.A. (CROSS MARKET),GPW,Energy Minerals,Coal,27.0,27.0,27.0,27.0,2.778835173201372,3170113152.0,0,PLN
+JWW,JWW Invest S.A.,GPW,Industrial Services,Engineering & Construction,2.39,2.39,2.38,2.39,0.0,26289999.0,12044,PLN
+K2P,Kool2Play Spolka Akcyjna,GPW,Technology Services,Packaged Software,0.67,0.67,0.67,0.67,0.0,5410237.0,0,PLN
+KBJ,KBJ SA,GPW,Technology Services,Information Technology Services,31.8,31.8,30.8,31.8,0.0,65427190.99999999,58,PLN
+KCH,KRAKCHEMIA S.A.,GPW,Distribution Services,Wholesale Distributors,0.0912,0.1,0.0912,0.0998,5.944798301486193,847800.0,26342,PLN
+KCI,KCI S.A.,GPW,Producer Manufacturing,Industrial Machinery,0.812,0.816,0.812,0.816,1.7456359102244265,52102171.0,2059,PLN
+KER,Kernel Holding S.A.,GPW,Process Industries,Agricultural Commodities/Milling,19.62,19.68,19.62,19.62,-0.40609137055836697,5780556050.0,16818,PLN
+KER_C,Kernel Holding S.A. (CROSS MARKET),GPW,Process Industries,Agricultural Commodities/Milling,19.7,19.7,19.7,19.7,0.4077471967380137,5780556050.0,0,PLN
+KGH,KGHM Polska Miedz S.A.,GPW,Non-Energy Minerals,Other Metals/Minerals,259.0,260.8,251.2,253.65,0.4554455445544577,50500000000.0,1474800,PLN
+KGH_C,KGHM Polska Miedz S.A. (CROSS MARKET),GPW,Non-Energy Minerals,Other Metals/Minerals,252.5,252.5,252.5,252.5,0.6778309409888311,50500000000.0,0,PLN
+KGL,KGL SA,GPW,Process Industries,Containers/Packaging,12.7,12.7,12.2,12.6,-0.7874015748031469,89409573.0,349,PLN
+KGN,Zespol Elektrocieplowni Wroclawskich KOGENERACJA S.A.,GPW,Utilities,Electric Utilities,97.9,103.8,97.1,103.0,6.7357512953367875,1437849963.0,39306,PLN
+KGN_C,Zespol Elektrocieplowni Wroclawskich KOGENERACJA S.A. (CROSS MARKET),GPW,Utilities,Electric Utilities,96.5,96.5,96.5,96.5,5.005440696409134,1437849963.0,0,PLN
+KLE,GRUPA KLEPSYDRA Spolka Akcyjna,GPW,Finance,Financial Conglomerates,5.84,5.84,5.8,5.8,-1.6949152542372972,139092045.0,25071,PLN
+KLK,Kolejkowo SA,GPW,Consumer Services,Other Consumer Services,46.0,46.0,44.8,45.2,-1.7391304347826024,62560001.0,379,PLN
+KLN,Klon SA,GPW,Non-Energy Minerals,Forest Products,1.39,1.39,1.39,1.39,0.0,32567700.000000004,20,PLN
+KMB,Kombinat Konopny SA,GPW,Health Technology,Pharmaceuticals: Other,0.83,0.83,0.8,0.815,-1.6887816646562142,50525238.747999996,37190,PLN
+KME,Kancelaria Medius SA,GPW,Commercial Services,Miscellaneous Commercial Services,0.175,0.175,0.14,0.14,-20.454545454545443,8127734.999999999,9431,PLN
+KMP,Kompap S.A.,GPW,Consumer Services,Publishing: Books/Magazines,23.0,24.4,23.0,24.4,6.086956521739125,103355002.0,2056,PLN
+KOM,Komputronik S.A.,GPW,Retail Trade,Electronics/Appliance Stores,5.6,5.67,5.43,5.63,1.6245487364620912,59687813.0,19376,PLN
+KOR,Korbank S.A.,GPW,Communications,Specialty Telecommunications,8.85,9.25,8.85,9.25,3.3519553072625783,44182750.0,463,PLN
+KPC,Kupiec SA,GPW,Transportation,Other Transportation,0.73,0.73,0.73,0.73,0.0,3043450.0,0,PLN
+KPD,KPPD SA,GPW,Producer Manufacturing,Building Products,20.4,20.4,20.4,20.4,0.9900990099009866,32772481.999999996,64,PLN
+KPI,Kancelaria Prawna - Inkaso WEC S.A.,GPW,Commercial Services,Miscellaneous Commercial Services,2.1,2.1,2.1,2.1,0.0,19702199.0,0,PLN
+KPL,Kino Polska TV S.A.,GPW,Consumer Services,Broadcasting,15.6,15.7,15.5,15.65,0.0,310204957.0,5782,PLN
+KRK,"Krka, d. d., Novo mesto",GPW,Health Technology,Pharmaceuticals: Major,1120.0,1128.0,1118.0,1128.0,0.53475935828877,34821717383.286545,220,PLN
+KRU,Kruk S.A,GPW,Commercial Services,Miscellaneous Commercial Services,322.0,323.3,316.2,317.6,-0.7189746795873568,6263679076.0,99480,PLN
+KRU_C,Kruk S.A (CROSS MARKET),GPW,Commercial Services,Miscellaneous Commercial Services,319.9,319.9,319.9,319.9,2.8286724525875777,6263679076.0,0,PLN
+KSG,KSG Agro SA,GPW,Process Industries,Agricultural Commodities/Milling,2.5,2.5,2.435,2.5,0.0,37469571.0,4330,PLN
+KTY,Grupa Kety SA,GPW,Non-Energy Minerals,Aluminum,1290.0,1303.0,1290.0,1290.0,0.5455962587685114,12650652414.0,26119,PLN
+KUB,Kubota SA,GPW,Consumer Non-Durables,Apparel/Footwear,12.25,12.25,11.7,12.15,-0.816326530612242,18188629.0,3153,PLN
+KVT,Krynica Vitamin SA,GPW,Consumer Non-Durables,Beverages: Non-Alcoholic,12.9,12.9,12.9,12.9,0.0,158031245.0,525,PLN
+LBD,Lokaty Budowlane S.A.,GPW,Finance,Real Estate Development,0.895,0.895,0.895,0.895,0.0,39627894.0,0,PLN
+LBT,Libet Spolka Akcyjna,GPW,Non-Energy Minerals,Construction Materials,1.745,1.75,1.695,1.75,0.28653295128939216,56367792.0,10801,PLN
+LBW,Lubawa SA,GPW,Process Industries,Textiles,9.8,9.88,9.35,9.385,-2.3920956838273577,1444846057.0,227782,PLN
+LCN,Labocanna SA,GPW,Commercial Services,Miscellaneous Commercial Services,0.223,0.223,0.223,0.223,0.0,4726967.0,0,PLN
+LEG,Legimi Spolka Akcyjna,GPW,Technology Services,Packaged Software,27.0,27.0,26.8,27.0,-3.571428571428571,45317886.0,1209,PLN
+LEN,Lena Lighting S.A.,GPW,Producer Manufacturing,Building Products,1.86,1.87,1.84,1.84,-1.6042780748663115,46516346.0,10818,PLN
+LEN_C,Lena Lighting S.A. (CROSS MARKET),GPW,Producer Manufacturing,Building Products,1.87,1.87,1.87,1.87,0.0,46516346.0,0,PLN
+LET,Letus Capital S.A.,GPW,Finance,Investment Banks/Brokers,0.258,0.288,0.25,0.282,12.79999999999999,15901033.0,73529,PLN
+LFR,Liftero S.A.,GPW,Electronic Technology,Aerospace & Defense,39.4,43.4,39.0,42.9,7.464929859719431,149814211.12,6322,PLN
+LGL,Luna Global SA,GPW,Producer Manufacturing,Auto Parts: OEM,0.1295,0.1295,0.123,0.127,-4.5112781954887256,65119257.00000001,4552,PLN
+LGT,Logintrade SA Class C,GPW,Commercial Services,Miscellaneous Commercial Services,2.04,2.04,2.04,2.04,-5.55555555555556,10819495.0,235,PLN
+LHD,Lichthund Spolka Akcyjna,GPW,Technology Services,Packaged Software,53.5,53.5,53.5,53.5,0.0,31190500.0,138,PLN
+LILY,Eli Lilly and Company,GPW,Health Technology,Pharmaceuticals: Major,5717.0,5717.0,5717.0,5717.0,0.0,5357360003660.532,0,PLN
+LILY_C,Eli Lilly and Company (CROSS MARKET),GPW,Health Technology,Pharmaceuticals: Major,5717.0,5717.0,5717.0,5717.0,0.0,5357360003660.532,0,PLN
+LKD,Lokum Deweloper SA,GPW,Consumer Durables,Homebuilding,24.0,24.7,23.7,24.7,0.0,444600014.0,498,PLN
+LMG,Live Motion Games SA,GPW,Technology Services,Packaged Software,0.54,0.59,0.54,0.59,0.0,1511487.0,170,PLN
+LMU,Lumina Metals Corp.,GPW,Non-Energy Minerals,Other Metals/Minerals,18.8,19.28,18.57,18.63,-0.2463054187192085,2014382506.8691206,589,PLN
+LPP,LPP S.A.,GPW,Retail Trade,Apparel/Footwear Retail,28400.0,28540.0,27740.0,28120.0,0.0,52266869636.0,10899,PLN
+LRQ,LARQ S.A.,GPW,Commercial Services,Advertising/Marketing Services,2.3,2.35,2.27,2.31,-2.531645569620255,31954048.0,15924,PLN
+LSI,LSI Software S.A.,GPW,Technology Services,Packaged Software,38.0,39.2,37.0,38.9,2.368421052631575,78603455.0,1118,PLN
+LTM,Longterm Games SA,GPW,Technology Services,Packaged Software,10.1,10.4,9.5,10.0,0.0,12863001.0,1031,PLN
+LTX,Lentex SA,GPW,Process Industries,Textiles,7.38,7.46,7.36,7.46,-0.26737967914439115,299200001.0,2271,PLN
+LUD,LUDUS S.A.,GPW,Finance,Investment Banks/Brokers,0.354,0.354,0.354,0.354,0.0,29524249.0,0,PLN
+LUG,LUG S.A.,GPW,Producer Manufacturing,Electrical Products,0.645,0.645,0.6,0.64,-1.5384615384615397,4679070.0,15805,PLN
+LUK,Lukardi SA,GPW,Technology Services,Information Technology Services,0.42,0.42,0.42,0.42,0.0,24571454.0,0,PLN
+LWB,Lubelski Wegiel BOGDANKA SA,GPW,Energy Minerals,Coal,26.0,26.4,25.4,25.7,-0.3875968992248117,877550740.0,149851,PLN
+LWB_C,Lubelski Wegiel BOGDANKA SA (CROSS MARKET),GPW,Energy Minerals,Coal,25.8,25.8,25.8,25.8,1.7751479289940801,877550740.0,0,PLN
+LXB,LexBono Spolka Akcyjna,GPW,Commercial Services,Miscellaneous Commercial Services,0.085,0.085,0.085,0.085,0.0,2996099.0,55,PLN
+M4B,M4B S.A.,GPW,Producer Manufacturing,Miscellaneous Manufacturing,17.0,17.0,17.0,17.0,0.0,126114499.0,0,PLN
+MAB,Mabion SA,GPW,Health Technology,Biotechnology,8.99,9.28,8.31,8.45,-3.7585421412300692,141905225.0,93443,PLN
+MAB_C,Mabion SA (CROSS MARKET),GPW,Health Technology,Biotechnology,8.78,8.78,8.78,8.78,12.853470437017982,141905225.0,0,PLN
+MAD,Madkom SA,GPW,Technology Services,Packaged Software,3.08,3.08,2.9,3.06,-0.6493506493506499,10604847.0,5740,PLN
+MAK,Makarony Polskie S.A.,GPW,Consumer Non-Durables,Food: Specialty/Candy,20.9,21.45,20.8,21.45,-0.23255813953488702,237361537.0,7417,PLN
+MAZ,MAZOP Group Spolka Akcyjna,GPW,Process Industries,Containers/Packaging,13.9,13.9,13.9,13.9,0.0,14981836.0,0,PLN
+MBF,MBF Group SA,GPW,Commercial Services,Miscellaneous Commercial Services,1.94,1.985,1.71,1.79,-7.7319587628865944,6188600.0,9102,PLN
+MBG,Mercedes-Benz Group AG,GPW,Consumer Durables,Motor Vehicles,174.44,174.44,174.44,174.44,2.6117647058823517,167694579484.97546,10,PLN
+MBK,mBank SA,GPW,Finance,Major Banks,1616.5,1654.0,1600.0,1607.5,-0.5567584287039901,68778873375.0,88548,PLN
+MBR,Mo-BRUK S.A.,GPW,Industrial Services,Environmental Services,421.0,438.5,421.0,436.0,3.4400948991696323,1480681067.0,5265,PLN
+MBR_C,Mo-BRUK S.A. (CROSS MARKET),GPW,Industrial Services,Environmental Services,421.5,421.5,421.5,421.5,0.11876484560570072,1480681067.0,0,PLN
+MBW,Marie Brizard Wine & Spirits SA,GPW,Consumer Non-Durables,Beverages: Alcoholic,11.2,11.2,11.0,11.0,-1.7857142857142794,1390472245.6679754,164,PLN
+MCD,Mycodern Spolka Akcyjna,GPW,Producer Manufacturing,Metal Fabrication,0.76,0.76,0.76,0.76,0.0,49993222.0,0,PLN
+MCDL,McDonald's Corporation,GPW,Consumer Services,Restaurants,1154.0,1154.0,1154.0,1154.0,-1.1563169164882228,815823626441.7178,1,PLN
+MCI,MCI Capital Alternatywna Spolka Inwestycyjna S.A.,GPW,Miscellaneous,Investment Trusts/Mutual Funds,27.0,27.1,26.7,27.0,0.0,1416447887.0,1894,PLN
+MCR,mcr Spolka Akcyjna,GPW,Producer Manufacturing,Building Products,12.25,12.25,11.7,12.05,-1.2295081967212997,33702232.0,6384,PLN
+MCRN,"Micron Technology, Inc.",GPW,Electronic Technology,Semiconductors,2814.0,2855.5,2735.0,2794.5,6.518010291595197,3389368007987.73,75,PLN
+MDA,MedApp SA,GPW,Technology Services,Packaged Software,0.155,0.155,0.155,0.155,-2.8213166144200654,39896126.0,11301,PLN
+MDB,Medicofarma Biotech Spolka Akcyjna,GPW,Health Technology,Pharmaceuticals: Major,0.352,0.356,0.336,0.352,-0.56497175141243,24064316.0,4797,PLN
+MDG,Medicalgorithmics SA,GPW,Health Technology,Medical Specialties,20.65,20.75,19.5,20.3,0.0,212203773.0,18888,PLN
+MDI,MDI Energia SA,GPW,Industrial Services,Engineering & Construction,1.45,1.55,1.45,1.52,1.6722408026755793,62952267.0,5340,PLN
+MDP,MEDCAMP S.A.,GPW,Finance,Real Estate Development,0.645,0.645,0.64,0.64,-1.5384615384615397,16997499.0,176,PLN
+MDT,MedTech Solutions S.A.,GPW,Health Technology,Pharmaceuticals: Major,0.43,0.476,0.418,0.436,2.8301886792452855,33156461.999999996,1045091,PLN
+MDV,MODIVO SA,GPW,Retail Trade,Apparel/Footwear Retail,134.55,136.8,130.05,135.8,0.9665427509293765,10359982765.0,838263,PLN
+MEG,MEGARON S.A.,GPW,Non-Energy Minerals,Construction Materials,5.5,5.5,5.5,5.5,0.0,14850000.0,0,PLN
+MER,Mera S.A.,GPW,Non-Energy Minerals,Forest Products,1.1,1.1,1.1,1.1,0.0,11101750.0,0,PLN
+META,Meta Platforms Inc Class A,GPW,Technology Services,Internet Software/Services,2620.0,2620.0,2620.0,2620.0,1.3539651837524178,6575760447738.241,30,PLN
+MEX,Mex Polska SA,GPW,Consumer Services,Restaurants,2.94,2.99,2.88,2.88,-2.040816326530614,22536383.0,22938,PLN
+MFD,M FOOD S.A.,GPW,Finance,Real Estate Development,2.76,2.76,2.32,2.58,-7.1942446043165384,26997082.0,21219,PLN
+MFO,MFO SA,GPW,Non-Energy Minerals,Steel,22.6,22.6,22.2,22.5,3.2110091743119233,144043278.0,2869,PLN
+MGS,Madnetic Games SA,GPW,Technology Services,Packaged Software,2.0,2.0,2.0,2.0,0.0,2203196.0,0,PLN
+MGT,Mangata Holding SA,GPW,Producer Manufacturing,Auto Parts: OEM,58.2,58.2,57.6,57.6,0.0,384586788.0,477,PLN
+MID,Midven S.A.,GPW,Finance,Financial Conglomerates,4.2,4.2,4.2,4.2,0.0,69074291.0,0,PLN
+MIG,MILITARY GROUP S.A.,GPW,Consumer Services,Other Consumer Services,0.399,0.405,0.392,0.398,1.2722646310432582,126153002.0,31311,PLN
+MIL,Bank Millennium SA,GPW,Finance,Regional Banks,22.5,22.84,22.42,22.66,1.8884892086331013,26979715113.0,2145900,PLN
+MIR,Miraculum S.A.,GPW,Retail Trade,Specialty Stores,0.592,0.592,0.58,0.59,0.0,28024999.0,9280,PLN
+MLB,MakoLab S.A.,GPW,Technology Services,Information Technology Services,6.1,6.2,6.1,6.2,1.6393442622950907,42620577.0,1290,PLN
+MLG,MLP Group SA,GPW,Finance,Real Estate Development,93.8,94.0,93.2,94.0,0.0,2255528286.0,845,PLN
+MLK,Milkiland Foods PLC,GPW,Consumer Non-Durables,Food: Meat/Fish/Dairy,1.24,1.25,1.2,1.248,0.6451612903225813,38750000.0,4539,PLN
+MLM,Milisystem S.A.,GPW,Technology Services,Packaged Software,0.295,0.295,0.273,0.292,-1.3513513513513526,25712896.0,21011,PLN
+MLP,MILKPOL S.A.,GPW,Process Industries,Agricultural Commodities/Milling,0.5,0.5,0.5,0.5,0.0,6353580.0,0,PLN
+MLS,ML System Spolka Akcyjna,GPW,Electronic Technology,Semiconductors,12.84,12.86,12.02,12.24,-2.392344497607647,92558876.0,27167,PLN
+MLT,Moonlit S.A.,GPW,Technology Services,Packaged Software,0.348,0.348,0.348,0.348,0.0,3312961.0,0,PLN
+MMC,MM Conferences SA,GPW,Commercial Services,Miscellaneous Commercial Services,6.7,6.7,6.0,6.0,-15.492957746478869,7621942.0,30,PLN
+MMS,Madmind Studio SA,GPW,Technology Services,Packaged Software,0.254,0.254,0.254,0.254,1.195219123505977,3011498.0,54,PLN
+MNC,Mennica Polska S.A.,GPW,Producer Manufacturing,Miscellaneous Manufacturing,39.3,39.3,38.8,38.9,-1.017811704834602,2005725977.0,2557,PLN
+MND,MINERAL MIDRANGE S.A.,GPW,Technology Services,Information Technology Services,0.62,0.62,0.62,0.62,0.0,2733400.0,0,PLN
+MNS,Mennica Skarbowa SA,GPW,Retail Trade,Specialty Stores,40.1,40.1,39.7,39.7,-0.9975062344139616,41708008.0,450,PLN
+MO2,Moliera2 Spolka Akcyjna,GPW,Commercial Services,Miscellaneous Commercial Services,0.067,0.067,0.067,0.067,0.0,45514176.0,100,PLN
+MOC,Molecure SA,GPW,Health Technology,Pharmaceuticals: Major,6.09,6.11,5.8,5.87,-3.6124794745484365,150567857.0,64113,PLN
+MOL,MOL Hungarian Oil & Gas Plc Class A,GPW,Energy Minerals,Oil Refining/Marketing,54.1,55.65,53.6,53.7,-1.286764705882345,43834037903.95562,4232,PLN
+MON,MONNARI TRADE S.A.,GPW,Retail Trade,Apparel/Footwear Retail,4.3,4.35,4.3,4.32,-0.4608294930875478,112948064.0,2574,PLN
+MOV,Movie Games SA,GPW,Technology Services,Packaged Software,6.81,7.1,6.61,6.78,-4.507042253521119,18269237.0,4256,PLN
+MPY,mPay SA,GPW,Commercial Services,Miscellaneous Commercial Services,0.256,0.357,0.256,0.339,40.66390041493778,20978118.0,2224520,PLN
+MQR,MultiQure S.A.,GPW,Health Technology,Biotechnology,1.232,1.26,1.16,1.166,-3.316749585406305,272253665.0,278848,PLN
+MRB,Mirbud S.A.,GPW,Industrial Services,Engineering & Construction,12.48,13.07,12.47,13.05,5.157131345688965,1366254142.0,461749,PLN
+MRB_C,Mirbud S.A. (CROSS MARKET),GPW,Industrial Services,Engineering & Construction,12.41,12.41,12.41,12.41,3.3305578684429675,1366254142.0,0,PLN
+MRC,Mercator Medical SA,GPW,Distribution Services,Medical Distributors,58.9,59.8,58.9,59.4,1.0204081632653086,508219644.0,9634,PLN
+MRC_C,Mercator Medical SA (CROSS MARKET),GPW,Distribution Services,Medical Distributors,58.8,58.8,58.8,58.8,0.34129692832763775,508219644.0,0,PLN
+MRD,MEDARD Spolka Akcyjna,GPW,Commercial Services,Miscellaneous Commercial Services,1.2,1.2,1.2,1.2,0.0,2678400.0,0,PLN
+MRH,Mr Hamburger SA,GPW,Consumer Services,Restaurants,0.22,0.22,0.22,0.22,0.0,6336587.0,0,PLN
+MRK,Marka SA,GPW,Finance,Finance/Rental/Leasing,0.14,0.14,0.14,0.14,0.0,564520.0,0,PLN
+MSFT,Microsoft Corporation,GPW,Technology Services,Packaged Software,2034.0,2034.0,2005.0,2005.0,0.25,14969324841689.162,35,PLN
+MSM,Massmedica S.A.,GPW,Distribution Services,Medical Distributors,4.45,4.45,4.45,4.45,0.0,10746300.0,0,PLN
+MSOKFIZ,Michael / Strom Obligacji Korporacyjnych FIZ Units Series W,GPW,,,1660.0,1660.0,1660.0,1660.0,0.0,,0,PLN
+MSP,Mostostal Plock S.A.,GPW,Industrial Services,Engineering & Construction,10.95,10.95,10.25,10.25,-5.092592592592599,21600000.0,2677,PLN
+MSW,Mostostal Warszawa S.A.,GPW,Industrial Services,Engineering & Construction,2.98,3.01,2.96,2.98,0.6756756756756763,59200001.0,4220,PLN
+MSZ,Mostostal Zabrze SA,GPW,Industrial Services,Engineering & Construction,6.29,6.34,6.22,6.22,-0.1605136436597219,427722307.0,12752,PLN
+MTN,MILTON ESSEX S.A.,GPW,Health Technology,Medical Specialties,0.34,0.4,0.34,0.398,17.05882352941176,25538088.0,109323,PLN
+MUN,Munar SA,GPW,Technology Services,Packaged Software,0.217,0.217,0.191,0.21,4.99999999999999,9395140.0,22521,PLN
+MUR,Murapol S.A.,GPW,Finance,Real Estate Development,36.85,38.0,36.5,37.55,2.8767123287671157,1489199972.0,52391,PLN
+MVP,Marvipol Development SA,GPW,Consumer Durables,Homebuilding,7.98,7.98,7.7,7.98,2.8350515463917607,323226134.0,2052,PLN
+MWT,M.W. Trade Spolke Akcyjna,GPW,Finance,Finance/Rental/Leasing,2.5,2.58,2.5,2.58,4.878048780487809,6279246.0,1000,PLN
+MXC,MaxCom SA,GPW,Electronic Technology,Telecommunications Equipment,5.04,5.54,5.04,5.2,4.0000000000000036,13500000.0,2514,PLN
+MXP,MaxiPizza S.A.,GPW,Consumer Services,Restaurants,0.56,0.56,0.56,0.56,0.0,7974400.0,89,PLN
+MZA,Muza SA,GPW,Consumer Services,Publishing: Books/Magazines,8.2,8.2,8.2,8.2,0.0,26807078.0,0,PLN
+NCL,Noctiluca Spolka Akcyjna,GPW,Process Industries,Chemicals: Specialty,78.5,79.6,78.5,79.4,0.7614213197969651,154901104.0,1514,PLN
+NCL_C,Noctiluca Spolka Akcyjna (CROSS MARKET),GPW,Process Industries,Chemicals: Specialty,78.8,78.8,78.8,78.8,-1.5000000000000036,154901104.0,0,PLN
+NEU,NEUCA S.A.,GPW,Distribution Services,Medical Distributors,738.0,754.0,736.0,752.0,2.1739130434782608,3393080124.0,2992,PLN
+NFLX,"Netflix, Inc.",GPW,Technology Services,Internet Software/Services,246.55,246.55,246.55,246.55,0.7354443309499535,1023306564028.6299,25,PLN
+NIKE,"NIKE, Inc. Class B",GPW,Consumer Non-Durables,Apparel/Footwear,153.96,153.96,152.5,152.5,0.8597883597883673,226714631869.12067,232,PLN
+NIKE_C,"NIKE, Inc. Class B (CROSS MARKET)",GPW,Consumer Non-Durables,Apparel/Footwear,151.2,151.2,151.2,151.2,0.0,226714631869.12067,0,PLN
+NNG,NanoGroup SA,GPW,Health Technology,Medical Specialties,2.08,2.64,2.08,2.29,10.096153846153843,88668296.0,1027406,PLN
+NOB,Noobz from Poland S.A.,GPW,Technology Services,Packaged Software,11.6,14.5,11.6,14.5,30.630630630630634,20141028.0,760,PLN
+NOV,Novina Spolka Akcyjna,GPW,Finance,Finance/Rental/Leasing,0.618,0.626,0.606,0.624,0.6451612903225813,17605534.0,26100,PLN
+NRS,Neurone Studio SA,GPW,Technology Services,Information Technology Services,0.57,0.57,0.57,0.57,0.0,1576129.0,0,PLN
+NST,Nestmedic SA,GPW,Technology Services,Packaged Software,0.75,0.76,0.73,0.75,1.3513513513513526,45512886.0,23027,PLN
+NTC,New Tech Capital SA,GPW,Commercial Services,Miscellaneous Commercial Services,0.568,0.568,0.538,0.566,-0.3521126760563384,7690926.0,3837,PLN
+NTS,Notoria Serwis S.A.,GPW,Finance,Financial Conglomerates,7.5,7.5,7.5,7.5,0.0,9000000.0,0,PLN
+NTT,NTT System S.A.,GPW,Electronic Technology,Computer Processing Hardware,27.6,29.3,24.8,24.8,-31.11111111111111,487778961.0,429899,PLN
+NTT_C,NTT System S.A. (CROSS MARKET),GPW,Electronic Technology,Computer Processing Hardware,36.0,36.0,36.0,36.0,4.651162790697678,487778961.0,0,PLN
+NTU,Novaturas AB,GPW,Consumer Services,Other Consumer Services,4.65,4.65,4.65,4.65,0.0,57447150.53464213,0,PLN
+NTV,New Tech Venture S.A.,GPW,Finance,Financial Conglomerates,0.165,0.177,0.165,0.176,-0.56497175141243,7335677.0,842,PLN
+NVA,P.A. NOVA Spolka Akcyjna,GPW,Industrial Services,Engineering & Construction,17.35,17.85,17.15,17.7,0.28328611898017403,175969238.0,2881,PLN
+NVDA,NVIDIA Corporation,GPW,Electronic Technology,Semiconductors,622.3,624.9,610.0,623.9,1.15110246433204,14833575183578.732,1043,PLN
+NVDA_C,NVIDIA Corporation (CROSS MARKET),GPW,Electronic Technology,Semiconductors,616.8,616.8,616.8,616.8,-2.0952380952381024,14833575183578.732,0,PLN
+NVG,Novavis Group S.A.,GPW,Industrial Services,Engineering & Construction,0.3595,0.3595,0.294,0.32,-9.859154929577459,12430426.0,271516,PLN
+NVO,Novo Nordisk A/S Class B,GPW,Health Technology,Pharmaceuticals: Major,169.44,169.44,166.62,166.62,0.6645722571290443,742244928163.2589,231,PLN
+NVT,NOVITA S.A.,GPW,Process Industries,Textiles,101.0,101.0,99.2,101.0,-1.9417475728155338,257500000.0,1257,PLN
+NWA,NWAI Dom Maklerski S.A.,GPW,Finance,Investment Banks/Brokers,27.0,27.4,26.8,27.4,0.7352941176470562,48598867.0,848,PLN
+NWG,Newag SA,GPW,Producer Manufacturing,Trucks/Construction/Farm Machinery,81.2,82.0,79.3,80.0,-0.7444168734491244,3626999931.0,25951,PLN
+NWG_C,Newag SA (CROSS MARKET),GPW,Producer Manufacturing,Trucks/Construction/Farm Machinery,80.6,80.6,80.6,80.6,1.0025062656641568,3626999931.0,0,PLN
+NXG,Nexity Global SA,GPW,Finance,Investment Managers,1.21,1.21,1.21,1.21,-0.8196721311475417,12200000.0,10,PLN
+O2T,ONE2TRIBE S.A.,GPW,Technology Services,Internet Software/Services,0.149,0.15,0.12,0.149,0.0,8227784.0,45051,PLN
+OBL,Orzel Bialy S.A.,GPW,Non-Energy Minerals,Other Metals/Minerals,40.0,40.0,40.0,40.0,0.0,666025925.0,20,PLN
+ODL,ODLEWNIE POLSKIE S.A.,GPW,Producer Manufacturing,Metal Fabrication,15.0,15.0,14.65,14.85,-1.0000000000000024,301644316.0,3232,PLN
+OLY,OLYMP Spolka Akcyjna,GPW,Consumer Durables,Recreational Products,0.189,0.189,0.189,0.189,0.0,2740436.0,0,PLN
+OML,One More Level SA,GPW,Technology Services,Packaged Software,1.4,1.425,1.32,1.325,-5.01792114695341,92583194.0,141015,PLN
+ONC,ONICO S.A.,GPW,Distribution Services,Wholesale Distributors,7.0,7.0,7.0,7.0,0.0,114272001.0,5,PLN
+OND,ONDE SA,GPW,Industrial Services,Engineering & Construction,8.05,8.18,7.96,8.0,-0.6211180124223691,438827699.0,3016,PLN
+OND_C,ONDE SA (CROSS MARKET),GPW,Industrial Services,Engineering & Construction,8.05,8.05,8.05,8.05,1.8987341772151944,438827699.0,0,PLN
+ONE,One Solution S.A.,GPW,Commercial Services,Miscellaneous Commercial Services,0.098,0.0982,0.096,0.096,-2.2403258655804414,5005684.0,11400,PLN
+ONO,onesano S.A.,GPW,Process Industries,Chemicals: Specialty,0.646,0.704,0.646,0.678,1.1940298507462697,44139599.0,52503,PLN
+OPG,CPI FIM S.A.,GPW,Finance,Real Estate Investment Trusts,3.26,3.26,3.26,3.26,0.0,4525666115.565071,0,PLN
+OPI,Optigis S.A.,GPW,Technology Services,Internet Software/Services,0.338,0.338,0.302,0.334,-1.1834319526627228,22462892.0,2002,PLN
+OPL,Orange Polska S.A.,GPW,Communications,Wireless Telecommunications,16.74,17.175,16.74,16.805,0.14898688915374597,22021360489.0,1894232,PLN
+OPL_C,Orange Polska S.A. (CROSS MARKET),GPW,Communications,Wireless Telecommunications,16.78,16.78,16.78,16.78,0.4790419161676758,22021360489.0,0,PLN
+OPM,OPTeam S.A.,GPW,Technology Services,Information Technology Services,5.2,5.3,5.2,5.2,-1.886792452830182,41717183.0,1392,PLN
+OPN,Oponeo.pl S.A.,GPW,Retail Trade,Specialty Stores,103.2,105.0,102.6,103.0,0.3898635477582902,881904353.0,8280,PLN
+ORCL,Oracle Corporation,GPW,Technology Services,Packaged Software,450.0,459.55,443.05,454.95,5.9378274537198745,1362646942155.4192,1079,PLN
+ORG,Organic Farma Zdrowia S.A.,GPW,Retail Trade,Specialty Stores,10.5,10.5,10.5,10.5,0.0,57790825.0,1,PLN
+ORL,ORZEL S.A,GPW,Consumer Durables,Automotive Aftermarket,2.0,2.0,2.0,2.0,0.0,21229086.0,0,PLN
+ORO,Orbiteo ASI S.A.,GPW,Finance,Investment Managers,5.4,5.4,5.0,5.0,-5.660377358490563,24152112.0,6936,PLN
+OTM,Zaklady Przemyslu Cukierniczego Otmuchow S.A.,GPW,Consumer Non-Durables,Food: Specialty/Candy,4.18,4.18,4.16,4.16,0.48309178743962466,125525537.0,2073,PLN
+OTS,OT Logistics S.A.,GPW,Transportation,Other Transportation,15.0,15.26,14.78,15.26,1.0596026490066235,188165331.0,2713,PLN
+OUT,Outdoorzy S.A.,GPW,Retail Trade,Specialty Stores,2.1,2.1,1.89,1.89,-9.134615384615392,53871997.0,105780,PLN
+OVI,Ovid Works SA Class A,GPW,Technology Services,Packaged Software,0.254,0.26,0.25,0.258,-4.444444444444448,8525019.0,22267,PLN
+P24,Present24 Spolka Akcyjna,GPW,Retail Trade,Specialty Stores,0.104,0.104,0.096,0.1,4.1666666666666705,5760000.0,4100,PLN
+P2B,Planet B2B SA,GPW,Technology Services,Information Technology Services,0.0445,0.0445,0.0445,0.0445,0.0,14808907.0,200,PLN
+P2C,Play2Chill S.A.,GPW,Technology Services,Packaged Software,2.24,2.32,2.24,2.26,0.0,7134818.0,3865,PLN
+PAC,Proacta S.A.,GPW,Technology Services,Information Technology Services,1.29,1.39,1.26,1.38,6.9767441860465,151478289.0,10824,PLN
+PAS,Passus SA,GPW,Technology Services,Information Technology Services,155.0,155.0,151.6,152.2,-0.5228758169934715,205207119.0,3097,PLN
+PAT,Patentus SA,GPW,Producer Manufacturing,Trucks/Construction/Farm Machinery,2.07,2.07,1.955,2.0,-4.3062200956937735,61654997.0,8237,PLN
+PBF,PBS Finanse S.A.,GPW,Consumer Non-Durables,Food: Meat/Fish/Dairy,0.66,0.66,0.62,0.62,3.3333333333333366,6271200.0,1560,PLN
+PBX,Poznanska Korporacja Budowlana Pekabex SA,GPW,Industrial Services,Engineering & Construction,8.12,8.19,8.08,8.15,0.24600246002459497,201839540.0,26694,PLN
+PCE,Grupa Azoty Zaklady Chemiczne Police S.A.,GPW,Process Industries,Chemicals: Agricultural,6.58,6.58,6.46,6.5,0.6191950464396291,802175453.0,1997,PLN
+PCF,PCF Group SA,GPW,Technology Services,Packaged Software,3.19,3.8,3.155,3.62,21.07023411371237,137800695.0,346458,PLN
+PCGL,Procter & Gamble Company,GPW,Consumer Non-Durables,Household/Personal Care,702.5,702.5,702.5,702.5,0.0,1638658510867.0757,0,PLN
+PCO,Pepco Group BV,GPW,Retail Trade,Specialty Stores,50.3,50.46,49.26,49.26,-1.480000000000004,26314920044.0,839790,PLN
+PCR,PCC Rokita Spolka Akcyjna,GPW,Process Industries,Chemicals: Specialty,59.8,60.5,59.8,60.0,0.33444816053512183,1211456408.0,3630,PLN
+PCR_C,PCC Rokita Spolka Akcyjna (CROSS MARKET),GPW,Process Industries,Chemicals: Specialty,59.8,59.8,59.8,59.8,-0.3333333333333381,1211456408.0,0,PLN
+PCX,PCC Exol SA,GPW,Consumer Non-Durables,Household/Personal Care,1.915,1.95,1.915,1.95,1.298701298701294,335213028.0,17059,PLN
+PDG,Pyramid Games Spolka Akcyjna,GPW,Technology Services,Packaged Software,3.5,3.7,3.5,3.7,5.71428571428572,4534670.0,527,PLN
+PEN,Photon Energy NV,GPW,Utilities,Electric Utilities,0.996,1.0,0.994,1.0,5.042016806722694,58004111.382871166,5304,PLN
+PEO,Bank Polska Kasa Opieki S.A.,GPW,Finance,Regional Banks,248.6,254.0,248.6,249.0,0.3223207091055646,65145061076.0,1084866,PLN
+PEP,Polenergia S.A.,GPW,Utilities,Electric Utilities,52.0,53.7,51.9,51.9,-0.19230769230769504,4015383728.0,4936,PLN
+PGE,PGE Polska Grupa Energetyczna S.A.,GPW,Utilities,Electric Utilities,15.9,16.255,15.835,16.255,2.944901836605446,35428226457.0,6661056,PLN
+PGG,Proguns Group S.A,GPW,Technology Services,Packaged Software,4.58,4.66,4.52,4.52,-1.7391304347826104,103940838.0,1232,PLN
+PGH,POLSKA GRUPA HUTNICZA S.A.,GPW,Commercial Services,Miscellaneous Commercial Services,3.94,3.94,3.7,3.73,-2.6109660574412556,57191517.0,16435,PLN
+PGM,PMPG Polskie Media S.A.,GPW,Commercial Services,Advertising/Marketing Services,1.98,1.98,1.98,1.98,-3.883495145631071,19738585.0,520,PLN
+PHN,Polski Holding Nieruchomosci SA,GPW,Finance,Real Estate Development,8.8,8.8,8.76,8.78,-0.45351473922903535,451736675.0,1634,PLN
+PHN_C,Polski Holding Nieruchomosci SA (CROSS MARKET),GPW,Finance,Real Estate Development,8.82,8.82,8.82,8.82,1.3793103448275978,451736675.0,0,PLN
+PHR,Pharmena S.A.,GPW,Consumer Non-Durables,Household/Personal Care,2.67,2.67,2.51,2.62,-2.2388059701492558,29849193.0,8847,PLN
+PIT,Polaris IT Group S.A.,GPW,Commercial Services,Miscellaneous Commercial Services,0.31,0.312,0.29,0.298,-3.8709677419354875,19365701.0,24686,PLN
+PJP,PJP Makrum SA,GPW,Industrial Services,Engineering & Construction,19.0,19.0,18.8,18.8,-3.3419023136246713,116363823.0,40,PLN
+PKN,ORLEN Spolka Akcyjna,GPW,Energy Minerals,Oil Refining/Marketing,123.76,125.0,121.56,121.56,-0.36065573770491616,141634926025.0,2415659,PLN
+PKN_C,ORLEN Spolka Akcyjna (CROSS MARKET),GPW,Energy Minerals,Oil Refining/Marketing,122.0,122.0,122.0,122.0,2.1775544388609664,141634926025.0,0,PLN
+PKO,PKO Bank Polski SA,GPW,Finance,Major Banks,112.1,113.12,111.68,112.22,1.5749456915278737,138100004196.0,5436737,PLN
+PKOASZEWZ,PKO Absolutnej Stopy Zwrotu Europa Wschod - Zachod - FIZ Units Series A,GPW,Miscellaneous,Investment Trusts/Mutual Funds,112.31,112.31,112.31,112.31,0.0,,0,PLN
+PKOGD,PKO Globalnego Dochodu - fundusz inwestycyjny zamkniety Units,GPW,Miscellaneous,Investment Trusts/Mutual Funds,111.75,111.75,111.75,111.75,0.0,,0,PLN
+PKOGS,PKO Globalnej Strategii - fundusz inwestycyjny zamkniety Series A Units,GPW,Miscellaneous,Investment Trusts/Mutual Funds,112.0,112.0,112.0,112.0,0.0,,0,PLN
+PKOSO,PKO Strategii Obligacyjnych - fundusz inwestycyjny zamkniety Series A Units,GPW,Miscellaneous,Investment Trusts/Mutual Funds,137.0,137.0,137.0,137.0,0.0,,0,PLN
+PKP,PKP CARGO Spolka Akcyjna,GPW,Transportation,Marine Shipping,8.8,9.23,8.8,9.04,0.6681514476614556,402186475.0,68140,PLN
+PLI,Platige Image SA,GPW,Consumer Services,Movies/Entertainment,3.34,3.34,3.34,3.34,0.0,11971962.0,1449,PLN
+PLM,Polman SA,GPW,Commercial Services,Miscellaneous Commercial Services,0.47,0.47,0.47,0.47,0.0,15510118.0,0,PLN
+PLT,Plot Twist S.A,GPW,Technology Services,Packaged Software,1.32,1.32,1.32,1.32,0.0,18613702.0,7,PLN
+PLTR,Palantir Technologies Inc. Class A,GPW,Technology Services,Packaged Software,718.2,718.2,711.0,711.0,11.16322701688555,1696699998212.679,44,PLN
+PLW,PlayWay Spolka Akcyjna,GPW,Technology Services,Packaged Software,240.5,242.5,237.0,241.0,-1.6326530612244898,1633169973.0,3780,PLN
+PLZ,Plaza Centers N.V.,GPW,Finance,Real Estate Development,1.102,1.152,1.054,1.138,3.2667876588021603,7554875.0,10238,PLN
+PMA,Prima Moda S.A.,GPW,Retail Trade,Apparel/Footwear Retail,0.84,0.84,0.84,0.84,0.0,2688000.0,0,PLN
+PNT,Pointpack SA,GPW,Technology Services,Packaged Software,10.7,11.2,10.6,11.2,4.672897196261683,11971941.0,1675,PLN
+PPS,PEPEES Spolka Akcyjna,GPW,Consumer Non-Durables,Food: Major Diversified,0.728,0.728,0.68,0.68,-2.857142857142844,66499999.0,4176,PLN
+PRA,Prime Alternatywna Spolka Inwestycyjna Spolka Akcyjna,GPW,Finance,Investment Managers,1.41,1.43,1.35,1.4,-1.4084507042253533,168355191.0,21439,PLN
+PRE,President Studio S.A.,GPW,Technology Services,Packaged Software,79.5,79.5,76.0,78.5,-1.257861635220126,82918499.0,1183,PLN
+PRH,Polski Holding Rozwoju S.A.,GPW,Technology Services,Packaged Software,1.58,1.62,1.3,1.45,-10.493827160493836,77703300.0,22138,PLN
+PRI,NPL Nova S.A.,GPW,Commercial Services,Miscellaneous Commercial Services,3.64,3.64,3.64,3.64,-4.712041884816746,14057600.0,1000,PLN
+PRM,Prochem S.A.,GPW,Industrial Services,Engineering & Construction,21.3,21.3,20.4,20.4,-4.225352112676066,30352498.0,412,PLN
+PRN,Partner-Nieruchomosci SA,GPW,Finance,Real Estate Development,20.4,20.4,20.4,20.4,0.0,12240000.0,0,PLN
+PRO,APN Promise SA,GPW,Technology Services,Information Technology Services,7.15,7.2,7.15,7.15,2.142857142857148,79755063.0,312,PLN
+PRS,Prymus SA,GPW,Distribution Services,Wholesale Distributors,6.2,6.25,6.2,6.25,0.0,50000000.0,187,PLN
+PRT,Protektor S.A.,GPW,Consumer Non-Durables,Apparel/Footwear,0.712,0.712,0.67,0.688,-3.641456582633057,36357929.0,68963,PLN
+PRT_C,Protektor S.A. (CROSS MARKET),GPW,Consumer Non-Durables,Apparel/Footwear,0.714,0.714,0.714,0.714,-0.8333333333333341,36357929.0,0,PLN
+PRX,Prosus N.V. Class N,GPW,Technology Services,Packaged Software,142.14,142.14,142.14,142.14,0.0,278980602986.1972,0,PLN
+PSHE,Porsche Automobil Holding SE Pref,GPW,Consumer Durables,Motor Vehicles,109.9,109.9,109.9,109.9,0.0,33247077464.55951,0,PLN
+PTG,PolTREG Spolka Akcyjna,GPW,Health Services,Medical/Nursing Services,15.9,16.2,15.5,15.95,0.6309148264984206,93775833.0,6993,PLN
+PTN,Poltronic S.A.,GPW,Electronic Technology,Semiconductors,0.62,0.62,0.62,0.62,0.0,4437960.0,0,PLN
+PTW,Polskie Towarzystwo Wspierania Przedsiebiorczosci SA,GPW,Consumer Services,Publishing: Books/Magazines,144.0,150.5,144.0,150.0,4.529616724738676,188478070.0,365,PLN
+PWX,Polwax SA,GPW,Energy Minerals,Oil Refining/Marketing,0.9,0.908,0.878,0.908,0.8888888888888896,55529999.0,19399,PLN
+PXM,Polimex - Mostostal SA,GPW,Industrial Services,Engineering & Construction,6.64,6.79,6.585,6.64,1.065449010654481,1725405593.0,528309,PLN
+PZU,Powszechny Zaklad Ubezpieczen Spolka Akcyjna,GPW,Finance,Multi-Line Insurance,69.78,70.02,68.96,69.0,0.2615518744551102,59415556037.0,2857850,PLN
+PZUAKORD,PZU Fundusz Inwestycyjny Zamkniety Akord Absolutnej Stopy Zwrotu Units Series A,GPW,,,139.5,139.5,139.5,139.5,0.0,,0,PLN
+PZULEGATO,PZU Fundusz Inwestycyjny Zamkniety Legato Absolutnej Stopy Zwrotu Units,GPW,,,133.1,133.1,133.1,133.1,0.0,,0,PLN
+QCR,Quest Craft S.A.,GPW,Technology Services,Packaged Software,0.32,0.32,0.32,0.32,1.2658227848101278,2676520.0,40,PLN
+QMULTIFIZ,QUERCUS Multistrategy Fundusz Inwestycyjny Zamkniety Units,GPW,Miscellaneous,Investment Trusts/Mutual Funds,2300.0,2300.0,2300.0,2300.0,0.0,,0,PLN
+QNA,QNA Technology SA,GPW,Health Technology,Biotechnology,24.5,26.0,24.5,26.0,7.883817427385886,71634863.0,1613,PLN
+QNA_C,QNA Technology SA (CROSS MARKET),GPW,Health Technology,Biotechnology,24.1,24.1,24.1,24.1,4.329004329004329,71634863.0,0,PLN
+QNT,Quantum software S.A.,GPW,Technology Services,Packaged Software,38.6,38.6,38.6,38.6,0.5208333333333408,52411008.0,1,PLN
+QRS,Quercus Towarzystwo Funduszy Inwestycyjnych S.A.,GPW,Miscellaneous,Investment Trusts/Mutual Funds,12.12,12.36,11.76,12.02,0.16666666666666313,545268402.0,14714,PLN
+QUB,QubicGames SA,GPW,Technology Services,Packaged Software,0.86,0.895,0.86,0.89,2.2988505747126458,8439000.0,2484,PLN
+RAF,Fabryka Obrabiarek RAFAMET SA,GPW,Producer Manufacturing,Industrial Machinery,28.5,28.5,28.0,28.0,-3.2815198618307404,358556395.0,289,PLN
+RAY,Purple Ray Studio SA,GPW,Technology Services,Packaged Software,3.0,3.0,3.0,3.0,0.0,,4,PLN
+RBS,Robinson Europe SA,GPW,Producer Manufacturing,Industrial Machinery,3.78,3.8,3.78,3.8,0.0,5699745.0,196,PLN
+RBW,Rainbow Tours S.A.,GPW,Consumer Services,Other Consumer Services,114.0,119.0,114.0,117.1,3.6283185840707914,1644376005.0,38862,PLN
+RBW_C,Rainbow Tours S.A. (CROSS MARKET),GPW,Consumer Services,Other Consumer Services,113.0,113.0,113.0,113.0,1.0733452593917736,1644376005.0,0,PLN
+RCA,Rocca S.A.,GPW,Non-Energy Minerals,Construction Materials,3.51,3.51,3.51,3.51,0.0,36310951.0,8,PLN
+RCW,Ruch Chorzow SA,GPW,Consumer Services,Movies/Entertainment,0.372,0.372,0.372,0.372,0.0,29044234.0,0,PLN
+RDG,Read-Gene SA,GPW,Health Technology,Biotechnology,4.71,4.71,4.71,4.71,-0.2118644067796565,55648848.0,5,PLN
+RENTIERFIZ,Fundusz Dlugu Korporacyjnego Rentier Fundusz Inwestycyjny Zamkniety,GPW,Miscellaneous,Investment Trusts/Mutual Funds,169.51,169.51,169.5,169.5,0.0,,2362,PLN
+REX,Rex Concepts Spolka Akcyjna,GPW,Consumer Services,Restaurants,10.25,10.25,9.4,9.5,-6.862745098039209,976646736.0,74903,PLN
+REX_C,Rex Concepts Spolka Akcyjna (CROSS MARKET),GPW,Consumer Services,Restaurants,10.2,10.2,10.2,10.2,-3.7735849056603805,976646736.0,0,PLN
+RGL,Robs Group Logistic SA,GPW,Producer Manufacturing,Office Equipment/Supplies,0.23,0.23,0.23,0.23,0.0,4766902.0,0,PLN
+RHD,Reinhold Europe AB Class B,GPW,Finance,Real Estate Development,0.05,0.05,0.05,0.05,0.0,7131236.0,0,PLN
+RHM,Rheinmetall AG,GPW,Electronic Technology,Aerospace & Defense,3569.0,3569.0,3569.0,3569.0,0.0,165030786586.0958,0,PLN
+RKG,Rockgame SA,GPW,Technology Services,Packaged Software,7.0,7.0,6.8,7.0,0.0,,60,PLN
+RLP,Relpol S.A.,GPW,Electronic Technology,Electronic Components,5.34,5.5,5.32,5.36,-2.5454545454545396,52850566.0,4919,PLN
+RMK,Remak-Energomontaz Spolka Akcyjna,GPW,Industrial Services,Engineering & Construction,19.45,19.45,18.7,18.7,0.26809651474531215,55949999.0,255,PLN
+RNC,REINO CAPITAL S.A.,GPW,Finance,Investment Banks/Brokers,1.34,1.38,1.29,1.37,-0.7246376811594049,120671204.0,21964,PLN
+RND,Render Cube S.A,GPW,Technology Services,Packaged Software,71.2,71.2,69.0,69.0,-1.7094017094017133,75598377.0,95,PLN
+RNK,Rank Progress S.A.,GPW,Finance,Real Estate Development,3.86,3.865,3.715,3.85,-0.25906735751294785,143430330.0,4371,PLN
+ROB,ROBYG S.A.,GPW,Finance,Real Estate Development,28.0,28.0,26.25,26.25,-6.25,3038712433.0,36818,PLN
+RPC,Zaklady Magnezytowe Ropczyce S.A.,GPW,Process Industries,Chemicals: Major Diversified,22.9,23.0,22.6,23.0,0.4366812227074298,106686838.0,3092,PLN
+RRH,RRH Group S.A.,GPW,Commercial Services,Miscellaneous Commercial Services,0.0405,0.0405,0.04,0.04,-5.8823529411764754,7389121.0,80000,PLN
+RSG,Red Square Games Spolka Akcyjna,GPW,Technology Services,Packaged Software,4.3,4.3,4.2,4.2,-4.545454545454549,6536891.0,111,PLN
+RSP,REMOR SOLAR POLSKA SA,GPW,Consumer Non-Durables,Beverages: Alcoholic,4.38,5.0,4.0,4.82,16.425120772946876,31722062.0,3791,PLN
+RST,Road Studio S.A.,GPW,Technology Services,Packaged Software,4.4,4.4,4.4,4.4,0.0,6481860.0,0,PLN
+RVU,Ryvu Therapeutics SA,GPW,Health Technology,Pharmaceuticals: Major,17.0,17.1,16.54,16.56,-3.2710280373831906,395816948.0,12023,PLN
+RWE,RWE AG,GPW,Utilities,Electric Utilities,251.6,251.6,251.6,251.6,0.0,199694627253.64883,0,PLN
+RWL,Rawlplug Spolka Akcyjna,GPW,Producer Manufacturing,Metal Fabrication,15.45,16.7,15.45,15.5,0.649350649350647,455205564.0,841,PLN
+S2B,Syn2bio Spolka Akcyjna,GPW,Health Technology,Pharmaceuticals: Major,52.98,53.8,51.02,51.66,0.5058365758754825,,15179,PLN
+S4E,S4E S.A.,GPW,Electronic Technology,Computer Peripherals,31.4,33.4,29.4,31.4,-1.2578616352201324,55242038.0,1380,PLN
+SAN,"Banco Santander, S.A.",GPW,Finance,Major Banks,48.6,49.73,48.6,49.16,1.2147416100473467,701465813118.5839,115,PLN
+SAP,SAP SE,GPW,Technology Services,Packaged Software,872.2,872.2,872.2,872.2,0.0,1021327859580.487,0,PLN
+SBE,SoftBlue SA,GPW,Technology Services,Information Technology Services,0.242,0.255,0.233,0.24,-0.8264462809917362,25439644.0,154261,PLN
+SCP,Scope Fluidics SA,GPW,Health Technology,Medical Specialties,138.8,139.2,133.8,135.6,-1.1661807580174888,434686780.0,1332,PLN
+SCS,Stem Cells Spin SA,GPW,Health Technology,Pharmaceuticals: Major,0.488,0.488,0.488,0.488,5.17241379310344,36348136.0,100,PLN
+SCW,Scanway Spolka Akcyjna,GPW,Electronic Technology,Electronic Equipment/Instruments,285.0,297.0,283.0,288.0,3.225806451612903,534957394.0,12904,PLN
+SCW_C,Scanway Spolka Akcyjna (CROSS MARKET),GPW,Electronic Technology,Electronic Equipment/Instruments,279.0,279.0,279.0,279.0,11.155378486055776,534957394.0,0,PLN
+SDS,SDS Optic Spolka Akcyjna,GPW,Electronic Technology,Semiconductors,2.38,2.4,2.22,2.3,-4.1666666666666705,16021080.999999998,3161,PLN
+SED,SEDIVIO S.A.,GPW,Technology Services,Packaged Software,5.6,5.65,5.6,5.65,0.8928571428571557,17527978.0,366,PLN
+SEK,SEKO S.A.,GPW,Consumer Non-Durables,Food: Meat/Fish/Dairy,10.0,10.1,9.84,10.0,3.0927835051546464,64504999.99999999,4664,PLN
+SEL,Selena FM S.A.,GPW,Process Industries,Chemicals: Major Diversified,53.8,55.2,53.8,55.0,0.36496350364964025,1251303163.0,3574,PLN
+SEV,Sevenet S.A.,GPW,Electronic Technology,Computer Communications,13.6,13.6,13.15,13.2,-1.1235955056179803,134757245.0,6689,PLN
+SFD,SFD SA,GPW,Retail Trade,Food Retail,3.09,3.1,2.94,3.03,-1.9417475728155358,136098769.0,8940,PLN
+SFG,Silvano Fashion Group AS,GPW,Consumer Non-Durables,Apparel/Footwear,4.55,4.63,4.55,4.63,1.75824175824176,169013144.43173823,190,PLN
+SFS,Sfinks Polska S.A.,GPW,Consumer Services,Restaurants,0.38,0.382,0.375,0.38,0.2638522427440636,14379660.0,19433,PLN
+SGD,Sigma Defence S.A.,GPW,Technology Services,Information Technology Services,0.218,0.23,0.2,0.228,-0.436681222707424,60176376.0,320412,PLN
+SGN,Sygnity SA,GPW,Technology Services,Information Technology Services,92.0,94.5,91.0,91.0,-0.10976948408341856,2063738296.9999998,7365,PLN
+SHD,Soho Development SA,GPW,Miscellaneous,Investment Trusts/Mutual Funds,0.112,0.112,0.112,0.112,0.0,24124686.0,19,PLN
+SHG,STARHEDGE S.A.,GPW,Industrial Services,Engineering & Construction,0.17,0.17,0.17,0.17,0.0,18519631.0,0,PLN
+SIE,Siemens AG,GPW,Producer Manufacturing,Industrial Machinery,1216.8,1216.8,1216.8,1216.8,0.0,860929446556.956,0,PLN
+SIM,SimFabric SA,GPW,Technology Services,Packaged Software,1.23,1.25,1.222,1.25,-2.9503105590062138,15652779.0,1161,PLN
+SIN,Solar Innovation Spolka Akcyjna,GPW,Distribution Services,Wholesale Distributors,0.0436,0.0436,0.0428,0.0428,13.22751322751322,10537505.0,5010,PLN
+SKA,Fabryka Farb i Lakierow Sniezka S.A.,GPW,Process Industries,Industrial Specialties,82.8,82.8,81.0,82.0,-0.7263922518159738,1042228507.9999999,1212,PLN
+SKH,Skarbiec Holding S.A.,GPW,Finance,Investment Managers,36.3,36.5,35.7,36.3,3.1249999999999836,239852776.0,4516,PLN
+SKL,Skyline Investment S.A.,GPW,Finance,Financial Conglomerates,1.01,1.01,1.01,1.01,-8.181818181818189,25650899.0,130,PLN
+SKN,SAKANA S.A.,GPW,Consumer Services,Restaurants,0.458,0.458,0.428,0.428,6.46766169154228,9727998.0,844,PLN
+SKY,Stohid Technology SA,GPW,Technology Services,Packaged Software,2.76,2.78,2.52,2.76,12.195121951219505,194105080.0,2386,PLN
+SLV,Selvita SA,GPW,Health Technology,Biotechnology,18.5,18.7,18.12,18.46,-0.21621621621621162,339576278.0,27172,PLN
+SMT,Simteract Spolka Akcyjna,GPW,Technology Services,Packaged Software,6.05,6.05,5.4,5.4,-10.743801652892554,7405200.0,340,PLN
+SNG,SYNERGA.fund SA,GPW,Health Technology,Pharmaceuticals: Major,0.392,0.392,0.392,0.392,0.0,10705516.0,1470,PLN
+SNK,Sanok Rubber Company SA,GPW,Producer Manufacturing,Miscellaneous Manufacturing,19.2,19.2,18.9,19.1,-0.2610966057441105,353088345.0,2905,PLN
+SNN,Sunway Network Spolka Akcyjna,GPW,Technology Services,Information Technology Services,1.9,1.91,1.9,1.91,0.0,36290002.0,11,PLN
+SNT,Synektik SA,GPW,Health Technology,Medical Specialties,324.8,327.0,315.4,320.0,0.9463722397476341,2703733902.0,17949,PLN
+SNT_C,Synektik SA (CROSS MARKET),GPW,Health Technology,Medical Specialties,317.0,317.0,317.0,317.0,2.721970187945553,2703733902.0,0,PLN
+SNW,Sanwil Holding S.A.,GPW,Consumer Non-Durables,Apparel/Footwear,1.775,1.79,1.77,1.77,-0.5617977528089892,28486746.0,3050,PLN
+SNX,Sunex SA,GPW,Producer Manufacturing,Electrical Products,3.37,3.42,3.34,3.35,-0.2976190476190413,86409075.0,36555,PLN
+SOK,Sonka Spolka Akcyjna,GPW,Technology Services,Packaged Software,10.4,10.5,10.4,10.5,0.9615384615384581,37523199.0,203,PLN
+SOK_C,Sonka Spolka Akcyjna (CROSS MARKET),GPW,Technology Services,Packaged Software,10.4,10.4,10.4,10.4,-0.952380952380949,37523199.0,0,PLN
+SON,Sonel S.A.,GPW,Electronic Technology,Electronic Equipment/Instruments,12.6,12.6,12.15,12.35,0.816326530612242,171500000.0,3906,PLN
+SPCX,Space Exploration Technologies Corp. Class A,GPW,Communications,Specialty Telecommunications,540.5,561.0,540.5,561.0,5.5701919458035425,7420426274498.978,28,PLN
+SPCX_C,Space Exploration Technologies Corp. Class A (CROSS MARKET),GPW,Communications,Specialty Telecommunications,531.4,531.4,531.4,531.4,0.0,7420426274498.978,0,PLN
+SPH,Sopharma AD,GPW,Health Technology,Pharmaceuticals: Major,12.5,12.5,12.5,12.5,0.0,7286627752.537832,590,PLN
+SPR,SpyroSoft SA,GPW,Technology Services,Packaged Software,312.0,315.0,297.0,306.0,-5.263157894736842,353865211.0,1161,PLN
+SPR_C,SpyroSoft SA (CROSS MARKET),GPW,Technology Services,Packaged Software,323.0,323.0,323.0,323.0,6.6006600660066,353865211.0,0,PLN
+STA,Starward Industries SA,GPW,Technology Services,Packaged Software,6.88,7.0,6.5,6.7,-2.898550724637684,14477546.0,597,PLN
+STD,Standrew SA,GPW,Non-Energy Minerals,Forest Products,8.7,8.7,8.7,8.7,0.0,13215717.0,0,PLN
+STF,Stalprofil S.A.,GPW,Distribution Services,Wholesale Distributors,8.3,8.54,8.3,8.52,2.898550724637684,144899995.0,18879,PLN
+STP,Stalprodukt S.A.,GPW,Non-Energy Minerals,Other Metals/Minerals,227.0,229.0,226.0,226.0,-0.8771929824561403,1231108372.0,533,PLN
+STS,Satis GROUP Spolka Akcyjna,GPW,Technology Services,Packaged Software,0.246,0.246,0.246,0.246,0.0,3434735.0,1911,PLN
+STX,Stalexport Autostrady S.A.,GPW,Industrial Services,Engineering & Construction,2.085,2.1,2.075,2.1,0.0,519250194.99999994,130766,PLN
+STX_C,Stalexport Autostrady S.A. (CROSS MARKET),GPW,Industrial Services,Engineering & Construction,2.1,2.1,2.1,2.1,1.6949152542372952,519250194.99999994,0,PLN
+SUN,Suntech S.A.,GPW,Technology Services,Packaged Software,1.6,1.65,1.54,1.65,3.124999999999989,25504000.0,1655,PLN
+SVE,SYNTHAVERSE Spolka Akcyjna,GPW,Health Technology,Pharmaceuticals: Major,2.515,2.515,2.425,2.495,0.20080321285140132,189288330.0,53015,PLN
+SVRS,"Silvair, Inc.",GPW,Technology Services,Packaged Software,2.74,2.74,2.48,2.48,-9.489051094890518,48063413.0,10668,PLN
+SWG,SECO/WARWICK S.A.,GPW,Producer Manufacturing,Metal Fabrication,31.6,31.6,31.6,31.6,-0.6289308176100606,230260843.0,1603,PLN
+SWM,Software Mansion SA Series A-E,GPW,Technology Services,Packaged Software,23.5,23.5,22.6,23.3,-0.4273504273504183,252973175.0,270,PLN
+SYG,Sygnis S.A.,GPW,Consumer Durables,Electronics/Appliances,0.872,0.872,0.83,0.848,-2.752293577981654,28454129.0,17169,PLN
+SZR,SZAR S.A.,GPW,Non-Energy Minerals,Other Metals/Minerals,0.31,0.31,0.254,0.254,-13.605442176870742,32340000.000000004,1561402,PLN
+SZR_C,SZAR S.A. (CROSS MARKET),GPW,Non-Energy Minerals,Other Metals/Minerals,0.294,0.294,0.294,0.294,-3.2894736842105297,32340000.000000004,0,PLN
+TAR,Tarczynski SA Class F,GPW,Distribution Services,Food Distributors,107.5,108.5,105.0,108.0,1.8867924528301887,1202775139.0,825,PLN
+TBL,T-Bull SA,GPW,Technology Services,Packaged Software,1.41,1.5,1.41,1.5,-4.458598726114653,1861638.0,812,PLN
+TCR,Tech Robotics S.A.,GPW,Technology Services,Packaged Software,14.7,14.8,13.5,14.5,-1.3605442176870701,91110598.0,460,PLN
+TEC,TECNOVATICA S.A.,GPW,Finance,Investment Banks/Brokers,0.375,0.375,0.373,0.373,-0.5333333333333339,13140987.0,1313,PLN
+TEN,Ten Square Games SA,GPW,Technology Services,Packaged Software,85.2,85.5,84.0,85.5,1.3033175355450168,535274952.0,15890,PLN
+TGG,Triggo SA,GPW,Consumer Durables,Motor Vehicles,0.72,0.72,0.72,0.72,-2.7027027027027053,8798807.0,70,PLN
+TGS,True Games Syndicate SA,GPW,Distribution Services,Medical Distributors,0.144,0.144,0.1175,0.14,-3.1141868512110564,2746401.0,4521,PLN
+THD,Dust SA,GPW,Technology Services,Packaged Software,1.1,1.1,1.1,1.1,0.0,3325190.0,0,PLN
+THG,TenderHut Spolka Akcyjna,GPW,Technology Services,Packaged Software,5.16,5.22,5.16,5.22,1.162790697674411,11822953.0,91,PLN
+THS,Thorium Space S.A.,GPW,Electronic Technology,Telecommunications Equipment,10.99,12.55,10.91,12.1,9.999999999999996,65543330.99999999,24627,PLN
+TLG,Przedsiebiorstwo Telekomunikacyjne Telgam S.A.,GPW,Communications,Specialty Telecommunications,0.334,0.35,0.332,0.332,-7.262569832402225,12601601.0,86985,PLN
+TLO,Telesto SA,GPW,Producer Manufacturing,Industrial Conglomerates,12.0,13.5,12.0,13.5,5.468749999999995,20992000.0,336,PLN
+TLS,Telestrada S.A.,GPW,Communications,Wireless Telecommunications,27.4,27.4,27.4,27.4,0.0,43017096.0,0,PLN
+TLX,Talex S.A.,GPW,Technology Services,Information Technology Services,16.8,17.8,16.6,17.8,2.298850574712656,52201600.0,1058,PLN
+TME,Termoexpert SA,GPW,Commercial Services,Miscellaneous Commercial Services,12.7,12.7,12.7,12.7,0.0,13148844.0,0,PLN
+TMP,Telemedycyna Polska S.A.,GPW,Health Services,Medical/Nursing Services,0.374,0.374,0.37,0.37,-4.639175257731963,7714652.0,14237,PLN
+TMR,Tatry mountain resorts as,GPW,Consumer Services,Movies/Entertainment,75.0,79.0,75.0,79.0,9.722222222222223,786091542.2545604,7,PLN
+TOA,TOYA S.A.,GPW,Consumer Durables,Tools & Hardware,13.9,13.92,13.44,13.84,-0.43165467625899634,907437135.0,50814,PLN
+TOR,TORPOL S.A.,GPW,Industrial Services,Engineering & Construction,54.9,59.7,54.4,59.7,10.55555555555556,1240379963.0,73789,PLN
+TOR_C,TORPOL S.A. (CROSS MARKET),GPW,Industrial Services,Engineering & Construction,54.0,54.0,54.0,54.0,3.0534351145038197,1240379963.0,0,PLN
+TOS,TAMEX Obiekty Sportowe S.A.,GPW,Industrial Services,Engineering & Construction,3.1,3.1,3.1,3.1,0.0,60295001.0,2,PLN
+TOW,Tower Investments SA,GPW,Finance,Real Estate Development,1.354,1.354,1.26,1.346,-1.0294117647058831,3603489.0,2644,PLN
+TPE,TAURON Polska Energia S.A.,GPW,Utilities,Electric Utilities,8.92,9.12,8.92,9.09,2.2727272727272725,15576659180.0,2941664,PLN
+TPE_C,TAURON Polska Energia S.A. (CROSS MARKET),GPW,Utilities,Electric Utilities,8.888,8.888,8.888,8.888,0.6568516421291034,15576659180.0,0,PLN
+TRI,Triton Development S.A.,GPW,Finance,Real Estate Development,3.98,3.98,3.98,3.98,0.0,25330801.0,0,PLN
+TRI_C,Triton Development S.A. (CROSS MARKET),GPW,Finance,Real Estate Development,3.98,3.98,3.98,3.98,0.0,25330801.0,0,PLN
+TRK,Trakcja SA,GPW,Industrial Services,Engineering & Construction,2.82,2.87,2.75,2.77,-1.4234875444839872,1296677166.0,157449,PLN
+TRK_C,Trakcja SA (CROSS MARKET),GPW,Industrial Services,Engineering & Construction,2.81,2.81,2.81,2.81,0.7168458781362014,1296677166.0,0,PLN
+TRN,TransPolonia S.A.,GPW,Transportation,Trucking,13.4,13.4,12.1,13.0,-1.8867924528301887,248784667.0,14859,PLN
+TRR,Termo-Rex Spolka Akcyjna,GPW,Producer Manufacturing,Metal Fabrication,0.53,0.53,0.53,0.53,0.0,60014038.0,677,PLN
+TRX,Trex SA,GPW,Commercial Services,Miscellaneous Commercial Services,5.3,5.65,5.25,5.55,4.716981132075472,99375549.0,6062,PLN
+TSG,TESGAS S.A.,GPW,Industrial Services,Oilfield Services/Equipment,1.49,1.495,1.45,1.495,2.7491408934707926,16514251.000000002,5453,PLN
+TSLA,"Tesla, Inc.",GPW,Consumer Durables,Motor Vehicles,1658.4,1691.0,1658.4,1664.6,2.702369200394864,6466679847263.804,204,PLN
+TSLA_C,"Tesla, Inc. (CROSS MARKET)",GPW,Consumer Durables,Motor Vehicles,1620.8,1620.8,1620.8,1620.8,3.472931562819195,6466679847263.804,0,PLN
+TTWO,"Take-Two Interactive Software, Inc.",GPW,Technology Services,Packaged Software,946.0,969.0,935.0,969.0,2.2151898734177213,176279300245.39877,48,PLN
+TTWO_C,"Take-Two Interactive Software, Inc. (CROSS MARKET)",GPW,Technology Services,Packaged Software,948.0,948.0,948.0,948.0,4.061470911086718,176279300245.39877,0,PLN
+TXN,Tax-Net SA,GPW,Commercial Services,Miscellaneous Commercial Services,1.3,1.3,1.3,1.3,0.0,3048844.0,0,PLN
+TXT,Text S.A.,GPW,Technology Services,Packaged Software,43.58,43.6,41.94,42.3,-2.9816513761467984,1122699961.0,81090,PLN
+TXT_C,Text S.A. (CROSS MARKET),GPW,Technology Services,Packaged Software,43.6,43.6,43.6,43.6,1.6317016317016386,1122699961.0,0,PLN
+UBER,"Uber Technologies, Inc.",GPW,Transportation,Other Transportation,271.95,271.95,271.95,271.95,4.979733642154016,556448518944.7853,38,PLN
+UBER_C,"Uber Technologies, Inc. (CROSS MARKET)",GPW,Transportation,Other Transportation,259.05,259.05,259.05,259.05,0.0,556448518944.7853,0,PLN
+UCG,UniCredit S.p.A.,GPW,Finance,Major Banks,341.8,341.8,341.8,341.8,-0.08769365682549293,519167187745.96204,24,PLN
+UFC,Unified Factory SA,GPW,Technology Services,Packaged Software,0.09,0.122,0.09,0.122,-6.153846153846159,1131682.0,138474,PLN
+UFG,UF Games S.A,GPW,Technology Services,Packaged Software,0.615,0.65,0.615,0.65,0.0,2242500.0,47,PLN
+ULG,Ultimate Games SA,GPW,Technology Services,Packaged Software,10.65,10.9,10.65,10.9,0.9259259259259226,56484001.0,2438,PLN
+ULM,ULMA Construccion Polska S.A.,GPW,Distribution Services,Wholesale Distributors,53.5,53.5,53.5,53.5,0.0,281176308.0,6,PLN
+UNF,Unfold.vc ASI Spolka Akcyjna,GPW,Finance,Financial Conglomerates,1.27,1.27,1.27,1.27,0.0,38483103.0,2,PLN
+UNI,UNIBEP S.A.,GPW,Consumer Durables,Homebuilding,13.2,13.48,13.2,13.42,1.6666666666666714,416732374.0,2211,PLN
+UNT,UNIMOT SA,GPW,Utilities,Gas Distributors,148.0,152.0,148.0,151.4,2.2972972972973014,1213277176.0,4024,PLN
+UNV,Universe S.A.,GPW,Producer Manufacturing,Industrial Conglomerates,3.4,3.4,3.4,3.4,0.0,6506240.0,837,PLN
+URT,Urteste S.A.,GPW,Health Technology,Medical Specialties,50.8,53.4,49.0,53.4,4.705882352941174,83271784.0,1061,PLN
+VAI,Volaria AI SA,GPW,Technology Services,Packaged Software,0.775,0.775,0.715,0.755,-1.9480519480519498,1636173.0,2500,PLN
+VAR,Varsav Game Studios SA,GPW,Technology Services,Packaged Software,0.54,0.58,0.505,0.58,3.5714285714285547,14027999.0,34955,PLN
+VDS,ViDiS SA,GPW,Distribution Services,Electronics Distributors,4.38,4.46,4.38,4.46,-0.4464285714285817,10847312.0,155,PLN
+VEE,Vee SA,GPW,Commercial Services,Miscellaneous Commercial Services,10.25,10.45,9.84,10.35,0.0,27482325.0,502,PLN
+VER,MPL Verbum S.A.,GPW,Commercial Services,Miscellaneous Commercial Services,4.44,4.44,4.3,4.3,-3.1531531531531654,10853332.0,6,PLN
+VEST,Vestas Wind Systems A/S,GPW,Producer Manufacturing,Electrical Products,101.35,101.35,101.35,101.35,0.0,101164753140.78815,0,PLN
+VFA,VRFABRIC SA,GPW,Technology Services,Packaged Software,2.44,2.46,2.44,2.46,0.8196721311475417,3918186.0,45,PLN
+VGO,VIGO Photonics Spolka Akcyjna,GPW,Electronic Technology,Semiconductors,518.0,526.0,478.0,508.0,-1.9305019305019304,521117346.0,4329,PLN
+VGO_C,VIGO Photonics Spolka Akcyjna (CROSS MARKET),GPW,Electronic Technology,Semiconductors,518.0,518.0,518.0,518.0,4.016064257028113,521117346.0,0,PLN
+VIN,GPM Vindexus S.A.,GPW,Commercial Services,Miscellaneous Commercial Services,12.0,12.3,12.0,12.25,2.941176470588232,138587394.0,4212,PLN
+VISA,Visa Inc. Class A,GPW,Finance,Finance/Rental/Leasing,1688.0,1688.0,1688.0,1688.0,0.0,3257957473382.413,0,PLN
+VIV,Euroinvestment SA,GPW,Health Services,Medical/Nursing Services,0.019,0.019,0.019,0.019,0.0,7600000.0,0,PLN
+VLT,VOOLT Spolka Akcyjna,GPW,Electronic Technology,Semiconductors,1.53,1.53,1.47,1.47,-2.6490066225165587,22254805.0,5139,PLN
+VLT_C,VOOLT Spolka Akcyjna (CROSS MARKET),GPW,Electronic Technology,Semiconductors,1.51,1.51,1.51,1.51,-2.5806451612903247,22254805.0,0,PLN
+VMX,V-MAX Spolka Akcyjna,GPW,Producer Manufacturing,Miscellaneous Manufacturing,12.9,12.9,12.9,12.9,0.0,56207117.0,2,PLN
+VOLV,Volvo AB Class B,GPW,Producer Manufacturing,Trucks/Construction/Farm Machinery,128.4,128.4,128.4,128.4,0.0,268744956767.90594,0,PLN
+VOT,Votum S.A.,GPW,Finance,Insurance Brokers/Services,39.0,40.2,38.3,39.95,4.444444444444452,459000000.0,43311,PLN
+VOW,Volkswagen AG Pref,GPW,Consumer Durables,Motor Vehicles,308.9,310.0,303.1,310.0,1.5727391874180903,152837485440.79312,3,PLN
+VOX,Voxel S.A.,GPW,Health Services,Hospital/Nursing Management,147.2,151.8,147.2,151.8,3.5470668485675425,1539681182.0,10412,PLN
+VOX_C,Voxel S.A. (CROSS MARKET),GPW,Health Services,Hospital/Nursing Management,148.4,148.4,148.4,148.4,3.05555555555556,1539681182.0,19500,PLN
+VRB,Verbicom SA,GPW,Technology Services,Information Technology Services,1.7,1.72,1.63,1.72,-1.7142857142857157,13867580.0,78,PLN
+VRC,Vercom SA,GPW,Technology Services,Information Technology Services,131.2,134.2,131.0,131.0,-0.7575757575757576,2916795456.0,8064,PLN
+VRG,VRG S.A.,GPW,Consumer Non-Durables,Apparel/Footwear,5.36,5.42,5.36,5.4,1.123595505617987,1251994227.0,86381,PLN
+VVD,Vivid Games SA,GPW,Technology Services,Packaged Software,0.3,0.3,0.2905,0.2905,-2.8428093645484975,16605194.999999998,16955,PLN
+WAS,WASKO S.A.,GPW,Commercial Services,Miscellaneous Commercial Services,10.4,10.8,10.05,10.5,0.9615384615384581,948350045.0,239641,PLN
+WAS_C,WASKO S.A. (CROSS MARKET),GPW,Commercial Services,Miscellaneous Commercial Services,10.4,10.4,10.4,10.4,15.555555555555559,948350045.0,0,PLN
+WEN,Wise Energy SA,GPW,Utilities,Electric Utilities,46.0,46.0,46.0,46.0,0.0,15801505.0,2,PLN
+WFI,WISE FINANCE Spolka Akcyjna,GPW,Finance,Real Estate Development,57.6,57.6,55.8,57.2,0.0,22123472.0,9,PLN
+WHH,Werth-Holz SA,GPW,Non-Energy Minerals,Forest Products,0.12,0.144,0.12,0.144,-1.3698630136986314,12436864.0,1005,PLN
+WIK,WIKANA S.A.,GPW,Finance,Real Estate Development,9.55,9.55,9.55,9.55,0.0,180495000.0,0,PLN
+WLI,Wildlands Interactive S.A.,GPW,Technology Services,Packaged Software,0.655,0.655,0.62,0.655,0.0,2653373.0,2522,PLN
+WLT,Wielton S.A.,GPW,Producer Manufacturing,Trucks/Construction/Farm Machinery,4.185,4.4,4.18,4.32,2.8571428571428594,333567758.0,112376,PLN
+WOD,Wodkan S.A.,GPW,Utilities,Water Utilities,7.0,7.0,7.0,7.0,0.0,35830723.0,0,PLN
+WPL,Wirtualna Polska Holding SA,GPW,Commercial Services,Commercial Printing/Forms,53.2,53.2,52.5,52.6,-1.127819548872183,1380389376.0,3881,PLN
+WPR,Woodpecker.co Spolka Akcyjna,GPW,Technology Services,Packaged Software,2.52,2.52,2.52,2.52,0.0,12600000.0,0,PLN
+WRL,Wierzyciel S.A.,GPW,Finance,Finance/Rental/Leasing,0.558,0.558,0.49,0.558,0.0,4202354.0,381,PLN
+WTN,Wittchen SA,GPW,Consumer Non-Durables,Consumer Sundries,9.81,9.96,9.81,9.81,0.0509943906170401,181129356.0,12739,PLN
+WWL,Wawel S.A.,GPW,Consumer Non-Durables,Food: Specialty/Candy,708.0,712.0,704.0,710.0,0.56657223796034,1058827048.0000001,412,PLN
+WXF,Warimpex Finanz- und Beteiligungs AG,GPW,Finance,Real Estate Development,1.8,1.87,1.755,1.765,-2.4861878453038755,104283811.79411043,13928,PLN
+XBS,XBS PRO-LOG SA,GPW,Commercial Services,Miscellaneous Commercial Services,63.0,63.0,63.0,63.0,3.278688524590164,61000000.0,41,PLN
+XDD,Mentzen Spolka Akcyjna,GPW,Consumer Services,Other Consumer Services,22.6,22.8,22.4,22.4,-0.8849557522124019,23696099.0,117,PLN
+XPL,XPLUS S.A.,GPW,Technology Services,Information Technology Services,2.96,3.2,2.95,3.0,1.6949152542372818,205458078.0,4903,PLN
+XTB,XTB Spolka Akcyjna,GPW,Finance,Investment Banks/Brokers,113.0,114.66,111.42,111.96,-0.19611338919594676,13188918727.0,809004,PLN
+XTB_C,XTB Spolka Akcyjna (CROSS MARKET),GPW,Finance,Investment Banks/Brokers,112.18,112.18,112.18,112.18,-2.3162661093695545,13188918727.0,0,PLN
+XTP,XTPL SA,GPW,Electronic Technology,Semiconductors,64.7,65.0,62.8,64.6,-0.15455950540959587,190857034.0,1886,PLN
+YAN,Yanosik Spolka Akcyjna,GPW,Technology Services,Packaged Software,21.0,21.8,21.0,21.2,0.952380952380949,,1122,PLN
+YBS,YBS S.A.,GPW,Commercial Services,Miscellaneous Commercial Services,0.193,0.193,0.193,0.193,0.0,14475000.0,60,PLN
+YOS,Yoshi Innovation Spolka Akcyjna,GPW,Technology Services,Information Technology Services,0.518,0.526,0.45,0.47,-9.266409266409275,12775175.0,16074,PLN
+YRL,Yarrl S.A.,GPW,Technology Services,Information Technology Services,5.68,5.74,5.58,5.72,0.7042253521126767,40428608.0,1875,PLN
+ZAB,Zabka Group S.A.,GPW,Retail Trade,Food Retail,31.8,31.85,31.45,31.52,-1.0361067503924704,31845797519.0,2836886,PLN
+ZAL,Zalando SE,GPW,Retail Trade,Internet Retail,129.3,129.3,129.3,129.3,-0.9195402298850488,32769783223.97505,10,PLN
+ZAP,Grupa Azoty Zaklady Azotowe Pulawy SA,GPW,Process Industries,Chemicals: Agricultural,41.5,41.5,41.0,41.4,-0.24096385542169016,793272491.0,1296,PLN
+ZEN,Zeneris Projekty S.A.,GPW,Finance,Financial Conglomerates,3.44,3.44,3.44,3.44,0.2915451895043669,6200823.0,4,PLN
+ZEP,ZE PAK SA,GPW,Utilities,Electric Utilities,24.3,24.35,24.15,24.2,-0.6160164271047315,1237553398.0,170633,PLN
+ZMT,Zamet SA,GPW,Producer Manufacturing,Trucks/Construction/Farm Machinery,0.6,0.6,0.592,0.592,-1.3333333333333346,63552001.0,94200,PLN
+ZRE,ZREMB CHOJNICE S.A.,GPW,Producer Manufacturing,Metal Fabrication,7.97,8.76,7.77,8.55,7.277289836888344,112669394.0,253532,PLN
+ZRX,Zortrax SA,GPW,Health Technology,Medical Specialties,0.0685,0.0685,0.063,0.063,-8.029197080291977,15084402.0,163412,PLN
+ZUE,ZUE S.A.,GPW,Industrial Services,Engineering & Construction,10.6,10.6,10.3,10.55,1.9323671497584645,235622234.0,5380,PLN
+ZUK,Zaklady Urzadzen Kotlowych Staporkow S.A.,GPW,Producer Manufacturing,Industrial Machinery,4.9,4.96,4.9,4.94,-0.40322580645160433,30645858.0,506,PLN
