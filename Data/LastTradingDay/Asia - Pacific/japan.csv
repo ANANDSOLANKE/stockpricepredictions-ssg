@@ -1564,12 +1564,12 @@ symbol,description,exchange,sector,industry,open,high,low,Close,Change%,MarketCa
 4056,Neural Group Inc.,TSE,Technology Services,Packaged Software,157.0,161.0,156.0,157.0,0.641025641025641,2595836102.0,40700,JPY
 4057,"Interfactory, Inc.",TSE,Technology Services,Packaged Software,374.0,395.0,363.0,387.0,-2.272727272727273,1613148699.0,39300,JPY
 4058,"Toyokumo, Inc.",TSE,Technology Services,Packaged Software,1923.0,1955.0,1921.0,1949.0,0.9321595028482652,21894783757.0,18000,JPY
-4059,"Magmag, Inc.",TSE,Technology Services,Internet Software/Services,257.0,268.0,257.0,268.0,6.772908366533864,794541997.0,400,JPY
 4059,"Magmag, Inc.",FSE,Technology Services,Internet Software/Services,274.0,274.0,274.0,274.0,6.614785992217899,794541997.0,100,JPY
+4059,"Magmag, Inc.",TSE,Technology Services,Internet Software/Services,257.0,268.0,257.0,268.0,6.772908366533864,794541997.0,400,JPY
 4060,rakumo Inc.,TSE,Technology Services,Packaged Software,1097.0,1125.0,1096.0,1103.0,0.0,6416697037.0,8900,JPY
 4061,"Denka Co., Ltd.",TSE,Process Industries,Chemicals: Specialty,2867.0,2917.5,2831.5,2833.0,-0.035285815102328866,243275264282.0,482500,JPY
-4062,"IBIDEN CO., LTD.",TSE,Electronic Technology,Electronic Components,6208.0,6704.0,6037.0,6087.0,3.029790115098172,3170358789062.0,49837900,JPY
 4062,"IBIDEN CO., LTD.",NAG,Electronic Technology,Electronic Components,6317.0,6317.0,6290.0,6290.0,18.634477555639382,3170358789062.0,200,JPY
+4062,"IBIDEN CO., LTD.",TSE,Electronic Technology,Electronic Components,6208.0,6704.0,6037.0,6087.0,3.029790115098172,3170358789062.0,49837900,JPY
 4063,"Shin-Etsu Chemical Co., Ltd.",TSE,Process Industries,Chemicals: Specialty,6080.0,6165.0,6020.0,6068.0,0.0,11762607836914.0,5659400,JPY
 4064,"Nippon Carbide Industries Company,Incorporated",TSE,Electronic Technology,Electronic Production Equipment,4005.0,4070.0,3925.0,3940.0,0.12706480304955528,37462632103.0,78100,JPY
 4068,Basis Corporation,TSE,Industrial Services,Engineering & Construction,1740.0,1740.0,1737.0,1737.0,-0.6861063464837049,3289108164.0,2100,JPY
@@ -1989,8 +1989,8 @@ symbol,description,exchange,sector,industry,open,high,low,Close,Change%,MarketCa
 4754,Tosnet Corporation,TSE,Commercial Services,Miscellaneous Commercial Services,1500.0,1500.0,1500.0,1500.0,0.0,7028924579.0,100,JPY
 4755,"Rakuten Group, Inc.",TSE,Retail Trade,Internet Retail,550.8,560.9,533.0,533.0,-3.2140911567096504,1178946902856.0,24580800,JPY
 475A,"GIMIC Co.,Ltd.",TSE,Technology Services,Internet Software/Services,492.0,492.0,450.0,450.0,-5.46218487394958,2465779391.0,9200,JPY
-4760,"Alpha Co., Ltd.",TSE,Commercial Services,Advertising/Marketing Services,1118.0,1131.0,1118.0,1131.0,1.1627906976744187,895034524.0,600,JPY
 4760,"Alpha Co., Ltd.",NAG,Commercial Services,Advertising/Marketing Services,1148.0,1148.0,1148.0,1148.0,2.9596412556053813,895034524.0,200,JPY
+4760,"Alpha Co., Ltd.",TSE,Commercial Services,Advertising/Marketing Services,1118.0,1131.0,1118.0,1131.0,1.1627906976744187,895034524.0,600,JPY
 4761,SAKURA KCS Corporation,TSE,Technology Services,Information Technology Services,1333.0,1355.0,1333.0,1353.0,1.5003750937734432,15007014465.0,3200,JPY
 4762,XNET Corporation,TSE,Technology Services,Information Technology Services,950.0,950.0,932.0,948.0,0.0,15317002012.0,4100,JPY
 4763,"CREEK & RIVER Co., Ltd.",TSE,Commercial Services,Advertising/Marketing Services,1437.0,1456.0,1431.0,1456.0,1.040943789035392,31854270168.0,32600,JPY
@@ -2265,8 +2265,8 @@ symbol,description,exchange,sector,industry,open,high,low,Close,Change%,MarketCa
 5391,A&A Material Corporation,TSE,Distribution Services,Wholesale Distributors,1388.0,1421.0,1388.0,1399.0,0.2867383512544803,7664167231.0,5000,JPY
 5393,Nichias Corporation,TSE,Producer Manufacturing,Building Products,3098.0,3182.0,3082.0,3082.0,-0.2588996763754045,584249904495.0,448300,JPY
 539A,NZAM ETF FTSE WGBI ex Japan (Unhedged) Units,TSE,Miscellaneous,Investment Trusts/Mutual Funds,4889.0,4889.0,4889.0,4889.0,0.10237510237510238,,7,JPY
-5401,NIPPON STEEL CORP.,TSE,Non-Energy Minerals,Steel,703.0,704.2,691.1,694.0,-1.1396011396011396,3738176842041.0,35732800,JPY
 5401,NIPPON STEEL CORP.,NAG,Non-Energy Minerals,Steel,667.6,667.6,667.6,667.6,-4.423765211166783,3738176842041.0,100,JPY
+5401,NIPPON STEEL CORP.,TSE,Non-Energy Minerals,Steel,703.0,704.2,691.1,694.0,-1.1396011396011396,3738176842041.0,35732800,JPY
 5406,"Kobe Steel, Ltd.",TSE,Non-Energy Minerals,Steel,1971.5,1988.5,1959.5,1969.5,-0.6306760847628659,781806909851.0,1305000,JPY
 5408,"Nakayama Steel Works,Ltd.",TSE,Non-Energy Minerals,Steel,495.0,500.0,494.0,497.0,0.40404040404040403,33315661697.000004,205500,JPY
 540A,Listed Index Fund Nikkei Bank Stock Top 10 Units,TSE,Miscellaneous,Investment Trusts/Mutual Funds,1939.0,1945.0,1887.0,1887.0,-2.0249221183800623,,29035,JPY
@@ -2380,8 +2380,8 @@ symbol,description,exchange,sector,industry,open,high,low,Close,Change%,MarketCa
 578A,Global X Silver ETF Units,TSE,Miscellaneous,Investment Trusts/Mutual Funds,163.7,166.1,161.8,165.2,-0.4819277108433803,,11240,JPY
 579A,Global X Silver Miners ETF,TSE,Miscellaneous,Investment Trusts/Mutual Funds,765.0,783.0,763.0,777.0,0.6476683937823834,,4013,JPY
 5801,"Furukawa Electric Co., Ltd.",TSE,Producer Manufacturing,Electrical Products,2270.0,2463.0,2096.0,2107.0,-0.6132075471698114,1430213886902.0,111202100,JPY
-5802,"Sumitomo Electric Industries, Ltd.",TSE,Producer Manufacturing,Auto Parts: OEM,1568.0,1590.0,1489.0,1499.5,0.9084791386271871,4578150720703.0,30906000,JPY
 5802,"Sumitomo Electric Industries, Ltd.",FSE,Producer Manufacturing,Auto Parts: OEM,1335.0,1335.0,1335.0,1335.0,-39.483227561196735,4578150720703.0,900,JPY
+5802,"Sumitomo Electric Industries, Ltd.",TSE,Producer Manufacturing,Auto Parts: OEM,1568.0,1590.0,1489.0,1499.5,0.9084791386271871,4578150720703.0,30906000,JPY
 5803,Fujikura Ltd,TSE,Producer Manufacturing,Electrical Products,2610.0,2689.0,2363.5,2400.5,-2.7152988855116513,4215550463379.0005,90543400,JPY
 5805,SWCC Corporation,TSE,Producer Manufacturing,Electrical Products,2089.0,2162.0,2055.5,2071.5,3.1110004977600796,300702103409.0,3402700,JPY
 580A,Global X Copper Miners ETF Units,TSE,Miscellaneous,Investment Trusts/Mutual Funds,724.0,736.0,724.0,732.0,1.808066759388039,,3394,JPY
@@ -2439,8 +2439,8 @@ symbol,description,exchange,sector,industry,open,high,low,Close,Change%,MarketCa
 5932,"Sankyo Tateyama, Inc.",TSE,Non-Energy Minerals,Aluminum,731.0,732.0,722.0,726.0,-0.6839945280437756,22986368748.0,63000,JPY
 5933,"Alinco, Inc.",TSE,Producer Manufacturing,Trucks/Construction/Farm Machinery,1062.0,1064.0,1051.0,1061.0,0.28355387523629494,20442119396.0,56200,JPY
 5936,"Toyo Shutter Co., Ltd.",TSE,Producer Manufacturing,Building Products,843.0,845.0,843.0,845.0,0.11848341232227488,5391575225.0,1000,JPY
-5938,LIXIL Corporation,NAG,Consumer Durables,Home Furnishings,1655.0,1655.0,1655.0,1655.0,-6.497175141242938,477011435226.0,100,JPY
 5938,LIXIL Corporation,TSE,Consumer Durables,Home Furnishings,1670.0,1677.0,1654.0,1677.0,-0.17857142857142858,477011435226.0,1462700,JPY
+5938,LIXIL Corporation,NAG,Consumer Durables,Home Furnishings,1655.0,1655.0,1655.0,1655.0,-6.497175141242938,477011435226.0,100,JPY
 5939,"Otani Kogyo Co., Ltd.",TSE,Producer Manufacturing,Electrical Products,4100.0,4165.0,4100.0,4160.0,2.211302211302211,3202499823.0,400,JPY
 593A,"Tier IV, Inc.",TSE,Technology Services,Packaged Software,1750.0,1795.0,1700.0,1710.0,-0.46565774155995343,119425288849.0,2743000,JPY
 5940,"Fujisash Co., Ltd.",TSE,Producer Manufacturing,Building Products,683.0,686.0,678.0,678.0,-1.4534883720930232,8595514150.0,16300,JPY
@@ -3087,10 +3087,10 @@ symbol,description,exchange,sector,industry,open,high,low,Close,Change%,MarketCa
 6999,Koa Corporation,TSE,Electronic Technology,Electronic Production Equipment,2111.0,2185.0,2085.0,2101.0,2.13903743315508,69828769775.0,781900,JPY
 7003,"Mitsui ES Holdings Co., Ltd.",TSE,Producer Manufacturing,Trucks/Construction/Farm Machinery,3554.0,3596.0,3453.0,3455.0,-0.8323765786452353,344216147484.0,1572000,JPY
 7004,Kanadevia Corporation,TSE,Industrial Services,Engineering & Construction,991.0,1004.0,979.0,983.0,0.7172131147540983,168028029480.0,927800,JPY
-7011,"Mitsubishi Heavy Industries, Ltd.",TSE,Producer Manufacturing,Electrical Products,3000.0,3041.0,2963.0,3004.0,3.6398136967396932,9492326226807.0,26225700,JPY
 7011,"Mitsubishi Heavy Industries, Ltd.",NAG,Producer Manufacturing,Electrical Products,2755.0,2755.0,2755.0,2755.0,5.798771121351766,9492326226807.0,100,JPY
-7012,Kawasaki Heavy Industries Ltd.,NAG,Consumer Durables,Motor Vehicles,1744.0,1744.0,1744.0,1744.0,7.059545733578883,1441835070190.0,100,JPY
+7011,"Mitsubishi Heavy Industries, Ltd.",TSE,Producer Manufacturing,Electrical Products,3000.0,3041.0,2963.0,3004.0,3.6398136967396932,9492326226807.0,26225700,JPY
 7012,Kawasaki Heavy Industries Ltd.,TSE,Consumer Durables,Motor Vehicles,1743.5,1768.5,1717.5,1724.5,1.2030516431924883,1441835070190.0,16440900,JPY
+7012,Kawasaki Heavy Industries Ltd.,NAG,Consumer Durables,Motor Vehicles,1744.0,1744.0,1744.0,1744.0,7.059545733578883,1441835070190.0,100,JPY
 7013,IHI Corporation,TSE,Producer Manufacturing,Industrial Machinery,2491.5,2516.0,2461.5,2461.5,0.819168543927913,2634501628418.0,9658000,JPY
 7014,"Namura Shipbuilding Co., Ltd.",TSE,Producer Manufacturing,Trucks/Construction/Farm Machinery,3605.0,3690.0,3550.0,3565.0,0.7062146892655368,240237480392.0,690200,JPY
 7018,Naikai Zosen Corporation,TSE,Producer Manufacturing,Trucks/Construction/Farm Machinery,8280.0,8580.0,8190.0,8200.0,0.8610086100861009,13341467662.0,19700,JPY
@@ -3198,8 +3198,8 @@ symbol,description,exchange,sector,industry,open,high,low,Close,Change%,MarketCa
 7199,"Premium Group Co., Ltd.",TSE,Commercial Services,Miscellaneous Commercial Services,1943.0,1954.0,1915.0,1919.0,-0.3116883116883117,79951274281.0,214400,JPY
 7201,"Nissan Motor Co., Ltd.",TSE,Consumer Durables,Motor Vehicles,267.7,268.3,244.5,248.3,-7.968865826538177,949967186504.0,107942900,JPY
 7202,Isuzu Motors Limited,TSE,Consumer Durables,Motor Vehicles,2070.5,2080.0,2044.0,2060.5,-0.2420721374969741,1421548344727.0,2423400,JPY
-7203,Toyota Motor Corp.,TSE,Consumer Durables,Motor Vehicles,3435.0,3435.0,3387.0,3409.0,-0.9875108916642463,40368812052734.0,16550100,JPY
 7203,Toyota Motor Corp.,NAG,Consumer Durables,Motor Vehicles,3408.0,3408.0,3408.0,3408.0,-0.9302325581395349,40368812052734.0,100,JPY
+7203,Toyota Motor Corp.,TSE,Consumer Durables,Motor Vehicles,3435.0,3435.0,3387.0,3409.0,-0.9875108916642463,40368812052734.0,16550100,JPY
 7208,Kanemitsu Corporation,TSE,Producer Manufacturing,Auto Parts: OEM,1172.0,1180.0,1172.0,1172.0,0.0,5987657928.0,1400,JPY
 7211,Mitsubishi Motors Corporation,TSE,Consumer Durables,Motor Vehicles,277.9,285.0,272.2,275.7,-0.10869565217391716,414814231750.0,25585000,JPY
 7212,F-Tech Inc.,TSE,Producer Manufacturing,Auto Parts: OEM,684.0,693.0,677.0,678.0,-1.0218978102189782,12843771130.0,39700,JPY
@@ -3542,8 +3542,8 @@ symbol,description,exchange,sector,industry,open,high,low,Close,Change%,MarketCa
 7874,LEC INC,TSE,Producer Manufacturing,Miscellaneous Manufacturing,939.0,961.0,936.0,960.0,2.2364217252396164,32204219810.0,78400,JPY
 7875,TAKEDA iP HOLDINGS CO. LTD.,TSE,Commercial Services,Commercial Printing/Forms,745.0,753.0,740.0,744.0,-0.1342281879194631,12609362801.0,9600,JPY
 7877,"Eidai Kako Co., Ltd.",TSE,Producer Manufacturing,Auto Parts: OEM,2120.0,2126.0,2120.0,2126.0,-0.04701457451810061,2968983883.0,900,JPY
-7878,Kohsai Co.Ltd.,TSE,Consumer Durables,Other Consumer Specialties,892.0,925.0,892.0,902.0,1.5765765765765765,1409120699.0,9300,JPY
 7878,Kohsai Co.Ltd.,NAG,Consumer Durables,Other Consumer Specialties,907.0,910.0,882.0,895.0,-4.482390608324439,1409120699.0,4900,JPY
+7878,Kohsai Co.Ltd.,TSE,Consumer Durables,Other Consumer Specialties,892.0,925.0,892.0,902.0,1.5765765765765765,1409120699.0,9300,JPY
 7879,Noda Corporation,TSE,Producer Manufacturing,Building Products,614.0,618.0,614.0,614.0,-0.16260162601626016,9982793766.0,9200,JPY
 7883,"Sun Messe Co., Ltd.",TSE,Commercial Services,Commercial Printing/Forms,404.0,404.0,396.0,400.0,-0.7444168734491315,6028289495.0,5400,JPY
 7885,"Takano Co., Ltd.",TSE,Producer Manufacturing,Office Equipment/Supplies,970.0,985.0,940.0,940.0,0.0,14421136230.0,15300,JPY
@@ -3625,8 +3625,8 @@ symbol,description,exchange,sector,industry,open,high,low,Close,Change%,MarketCa
 8012,"Nagase & Co., Ltd.",TSE,Distribution Services,Wholesale Distributors,1257.5,1269.0,1240.0,1249.5,1.2971220105391164,520008526062.0,2436300,JPY
 8013,"NAIGAI Co., Ltd.",TSE,Consumer Non-Durables,Apparel/Footwear,353.0,353.0,350.0,352.0,-0.28328611898017,2900417530.0,2000,JPY
 8014,"Chori Co., Ltd.",TSE,Process Industries,Chemicals: Specialty,4350.0,4365.0,4330.0,4355.0,0.11494252873563218,106065362225.0,14300,JPY
-8015,Toyota Tsusho Corp.,TSE,Distribution Services,Wholesale Distributors,6493.0,6530.0,6315.0,6316.0,-1.2044423588299702,5804244821777.0,2067000,JPY
 8015,Toyota Tsusho Corp.,NAG,Distribution Services,Wholesale Distributors,6090.0,6090.0,6090.0,6090.0,-19.64639134450455,5804244821777.0,100,JPY
+8015,Toyota Tsusho Corp.,TSE,Distribution Services,Wholesale Distributors,6493.0,6530.0,6315.0,6316.0,-1.2044423588299702,5804244821777.0,2067000,JPY
 8016,"Onward Holdings Co., Ltd.",TSE,Consumer Non-Durables,Apparel/Footwear,775.0,778.0,767.0,778.0,0.1287001287001287,105948255402.0,427100,JPY
 8018,"Sankyo Seiko Co., Ltd.",TSE,Process Industries,Textiles,824.0,837.0,824.0,825.0,-0.48250904704463204,33534384613.000004,21000,JPY
 8020,Kanematsu Corporation,TSE,Consumer Non-Durables,Food: Specialty/Candy,2550.0,2566.0,2517.0,2559.5,0.6884343036978757,420712462280.0,796700,JPY
@@ -3761,8 +3761,8 @@ symbol,description,exchange,sector,industry,open,high,low,Close,Change%,MarketCa
 8301,Bank of Japan,TSE,Government,General Government,19000.0,19000.0,19000.0,19000.0,0.0,19000000000.0,100,JPY
 8303,"SBI Shinsei Bank, Limited",TSE,Finance,Regional Banks,1595.0,1628.0,1589.5,1601.0,-1.2338062924120914,1373076000000.0,2264700,JPY
 8304,"Aozora Bank, Ltd.",TSE,Finance,Investment Banks/Brokers,2980.0,2987.5,2945.0,2945.5,-0.5570560432140446,409364880592.0,1005600,JPY
-8306,"Mitsubishi UFJ Financial Group, Inc.",NAG,Finance,Major Banks,3333.0,3333.0,3333.0,3333.0,3.061224489795918,36547467813477.0,100,JPY
 8306,"Mitsubishi UFJ Financial Group, Inc.",TSE,Finance,Major Banks,3344.0,3372.0,3290.0,3295.0,0.6414172266340867,36547467813477.0,41630100,JPY
+8306,"Mitsubishi UFJ Financial Group, Inc.",NAG,Finance,Major Banks,3333.0,3333.0,3333.0,3333.0,3.061224489795918,36547467813477.0,100,JPY
 8308,"Resona Holdings, Inc.",TSE,Finance,Regional Banks,2157.0,2184.0,2118.0,2125.0,-0.07053844345168116,4817713557129.0,6426900,JPY
 8309,"Sumitomo Mitsui Trust Group, Inc.",TSE,Finance,Major Banks,1760.0,1762.5,1723.0,1725.5,-0.7763082231167338,4687011881836.0,9303100,JPY
 8316,"Sumitomo Mitsui Financial Group, Inc.",NAG,Finance,Major Banks,3015.0,3015.0,3000.0,3000.0,-3.6299389656280114,23449113276367.0,200,JPY
