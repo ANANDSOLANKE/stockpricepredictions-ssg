@@ -1,297 +1,298 @@
 symbol,description,exchange,sector,industry,open,high,low,Close,Change%,MarketCap,Volume,Currency
-1FINH,First Financial Holding Co. Ltd. Sponsored GDR RegS,LUXSE,Finance,Major Banks,21.6,21.8,21.6,21.8,0.9259259259259226,14216335576.36567,0,USD
-ACMR1,Asustek Computer Inc. Sponsored GDR 144A,LUXSE,Electronic Technology,Computer Processing Hardware,121.0,124.0,121.0,124.0,2.479338842975207,16435088046.808695,0,USD
-ACMRS,Asustek Computer Inc. Sponsored GDR RegS,LUXSE,Electronic Technology,Computer Processing Hardware,121.0,124.0,121.0,124.0,2.479338842975207,16435088046.808695,0,USD
-ALCHA,Alchip Technologies Ltd. Sponsored GDR 144A,LUXSE,Electronic Technology,Semiconductors,109.0,120.0,109.0,120.0,10.091743119266056,8558143556.904549,0,USD
-ALCHP,Alchip Technologies Ltd. Sponsored GDR RegS,LUXSE,Electronic Technology,Semiconductors,109.0,120.0,109.0,120.0,10.091743119266056,8558143556.904549,0,USD
-ANDA,Andes Technology Corp. Sponsored GDR 144A,LUXSE,Technology Services,Information Technology Services,12.2,13.3,12.2,13.3,9.016393442622963,319793446.21804774,0,USD
-ANDS,Andes Technology Corp. Sponsored GDR Reg S,LUXSE,Technology Services,Information Technology Services,12.2,13.3,12.2,13.3,9.016393442622963,319793446.21804774,0,USD
-APAML,Aperam S.A.,LUXSE,Non-Energy Minerals,Steel,32.08,32.3,32.08,32.3,0.6857855361595975,2281639712.0,0,EUR
-APMT,AP Memory Technology Corp Shs Sponsored Global Depositary Share Repr 2 Shs Reg S,LUXSE,Electronic Technology,Semiconductors,31.4,33.4,31.4,33.4,6.369426751592357,2550225221.6720667,0,USD
-ASMTA,ASMedia Technology Inc. Unsponsored GDR,LUXSE,Electronic Technology,Semiconductors,34.0,35.0,34.0,35.0,2.941176470588235,2300080350.487323,0,USD
-ASMTS,Asmedia Technology Inc. Sponsored GDR Class S,LUXSE,Electronic Technology,Semiconductors,34.0,35.0,34.0,35.0,2.941176470588235,2300080350.487323,0,USD
-BREL,Brederode S.A.,LUXSE,Finance,Investment Managers,95.8,95.8,92.1,94.5,-2.072538860103627,2827989036.0,570,EUR
-BRTOR,Brait PLC,LUXSE,Finance,Investment Managers,0.096,0.097,0.096,0.097,1.0416666666666676,528379520.68348545,0,EUR
-BZLH,BizLink Holding Inc. Sponsored GDR RegS,LUXSE,Producer Manufacturing,Electrical Products,51.0,55.5,51.0,55.5,8.823529411764707,9285374346.30258,0,USD
-CATFH,"Cathay Financial Holdings Co., Ltd. Sponsored GDR RegS",LUXSE,Finance,Life/Health Insurance,30.8,31.8,30.8,31.8,3.2467532467532463,41436541147.40904,0,USD
+1FINH,First Financial Holding Co. Ltd. Sponsored GDR RegS,LUXSE,Finance,Major Banks,23.0,23.0,23.0,23.0,0.0,15218471087.684837,0,USD
+ACMR1,Asustek Computer Inc. Sponsored GDR 144A,LUXSE,Electronic Technology,Computer Processing Hardware,122.0,122.0,122.0,122.0,-0.8130081300813009,16760404918.562157,0,USD
+ACMRS,Asustek Computer Inc. Sponsored GDR RegS,LUXSE,Electronic Technology,Computer Processing Hardware,122.0,122.0,122.0,122.0,-0.8130081300813009,16760404918.562157,0,USD
+ALCHA,Alchip Technologies Ltd. Sponsored GDR 144A,LUXSE,Electronic Technology,Semiconductors,119.0,119.0,119.0,119.0,-7.03125,10167326170.039486,0,USD
+ALCHP,Alchip Technologies Ltd. Sponsored GDR RegS,LUXSE,Electronic Technology,Semiconductors,119.0,119.0,119.0,119.0,-7.03125,10167326170.039486,0,USD
+ANDA,Andes Technology Corp. Sponsored GDR 144A,LUXSE,Technology Services,Information Technology Services,13.3,13.3,13.3,13.3,-2.91970802919707,363051016.4903041,0,USD
+ANDS,Andes Technology Corp. Sponsored GDR Reg S,LUXSE,Technology Services,Information Technology Services,13.3,13.3,13.3,13.3,-2.91970802919707,363051016.4903041,0,USD
+APAML,Aperam S.A.,LUXSE,Non-Energy Minerals,Steel,32.52,32.52,32.52,32.52,-0.3065603923972849,2330003393.0,0,EUR
+APMT,AP Memory Technology Corp Shs Sponsored Global Depositary Share Repr 2 Shs Reg S,LUXSE,Electronic Technology,Semiconductors,33.4,33.4,33.4,33.4,-4.571428571428576,2857718052.8179646,0,USD
+ASMTA,ASMedia Technology Inc. Unsponsored GDR,LUXSE,Electronic Technology,Semiconductors,35.4,35.4,35.4,35.4,-0.5617977528089967,2436399871.683498,0,USD
+ASMTS,Asmedia Technology Inc. Sponsored GDR Class S,LUXSE,Electronic Technology,Semiconductors,35.4,35.4,35.4,35.4,-0.5617977528089967,2436399871.683498,0,USD
+BREL,Brederode S.A.,LUXSE,Finance,Investment Managers,93.8,94.6,90.3,94.6,0.1058201058200998,2769377864.0,209,EUR
+BRTOR,Brait PLC,LUXSE,Finance,Investment Managers,0.093,0.093,0.093,0.093,0.540540540540541,507067197.3000111,0,EUR
+BZLH,BizLink Holding Inc. Sponsored GDR RegS,LUXSE,Producer Manufacturing,Electrical Products,51.5,51.5,51.5,51.5,-7.207207207207207,10184476738.196327,0,USD
+CATFH,"Cathay Financial Holdings Co., Ltd. Sponsored GDR RegS",LUXSE,Finance,Life/Health Insurance,31.0,31.0,31.0,31.0,-1.8987341772151944,42658185643.20417,0,USD
 CEDEC,Cedec S.A.,LUXSE,Commercial Services,Miscellaneous Commercial Services,700.0,700.0,700.0,700.0,6.870229007633588,,3060,EUR
-CH0551992610,BARCLAYS Europe SE 4.55% 18-MAR-2027,LUXSE,,,116.01,116.86,116.01,116.86,0.7326954572881599,,0,USD
-CH0551992743,BARCLAYS Europe SE 27-JUN-2028,LUXSE,,,99.13,99.14,99.13,99.14,0.010087763542827718,,0,CHF
-CH0551992750,BARCLAYS Europe SE FRN 10-JUL-2028,LUXSE,,,103.35,103.36,103.35,103.36,0.009675858732467457,,0,CHF
-CH0551992776,BARCLAYS Europe SE 29-SEP-2028,LUXSE,,,109.61,109.79,109.61,109.79,0.16421859319405785,,0,CHF
-CH0551992842,BARCLAYS Europe SE 20-MAR-2028,LUXSE,,,102.88,103.69,102.88,103.69,0.7873250388802511,,0,USD
-CH0551992859,BarBaEu 27,LUXSE,,,83.52,84.13,83.52,84.13,0.730363984674329,,0,USD
-CH0551992867,BARCLAYS Europe SE 0.0% 12-MAY-2027,LUXSE,,,103.29,103.45,103.29,103.45,0.15490366928066276,,0,EUR
-CH0551992875,BARCLAYS Europe SE 0.0% 12-MAY-2027,LUXSE,,,99.05,99.6,99.05,99.6,0.5552751135789976,,0,USD
-CH1185519621,UBS 320729,LUXSE,,,1091.81,1109.5,1091.81,1109.5,1.6202452807723007,,0,EUR
-CH1222010584,UBS AG London Branch 0.0% 20-OCT-2027,LUXSE,,,116.97,117.495,116.97,117.495,0.4488330341113155,,0,USD
-CH1460568228,Barclays Bank PLC 14.0% 01-FEB-2027,LUXSE,,,111.55,111.55,111.46,111.46,-0.08068130883012409,,0,USD
-CH1460568244,Barclays Bank PLC 01-FEB-2027,LUXSE,,,110.21,110.21,110.12,110.12,-0.08166228109970892,,0,EUR
-CH1476710186,Barclays Bank PLC 11.0% 04-OCT-2027,LUXSE,,,109.49,109.49,109.42,109.42,-0.06393277924924029,,0,EUR
-CH1493616754,Barclays Bank PLC 25-JAN-2028,LUXSE,,,99.12,99.69,99.12,99.69,0.5750605326876445,,0,USD
-CHLRA,Chailease Holding Co. Ltd. Sponsored GDR 144A,LUXSE,Finance,Finance/Rental/Leasing,15.1,15.1,15.0,15.0,-0.6622516556291367,5139446945.404949,0,USD
-CHSTC,China Steel Corporation Sponsored GDR,LUXSE,Non-Energy Minerals,Steel,10.4,11.2,10.4,11.2,7.692307692307682,7363780534.6265545,0,USD
-CHWGR,Chemical Works of Gedeon Richter Plc GDR RegS,LUXSE,Health Technology,Pharmaceuticals: Major,40.4,40.4,40.0,40.0,-0.9900990099009866,6680195612.863643,0,USD
-CIPLA,Cipla Ltd Sponsored GDR RegS,LUXSE,Health Technology,Pharmaceuticals: Other,15.4,15.8,15.4,15.8,2.5974025974025996,11411894102.1986,0,USD
-CLHRS,Chailease Holding Co. Ltd. Sponsored GDR,LUXSE,Finance,Finance/Rental/Leasing,15.1,15.1,15.0,15.0,-0.6622516556291367,5139446945.404949,0,USD
-COMEL,"Compal Electronics, Inc. Sponsored GDR RegS",LUXSE,Electronic Technology,Computer Processing Hardware,4.06,4.1,4.06,4.1,0.9852216748768483,3239823516.0057845,0,USD
-DE000A13SX22,HELLA GmbH & Co. KGaA,LUXSE,Producer Manufacturing,Auto Parts: OEM,65.9,65.9,65.5,65.5,-0.6069802731411316,7322222112.0,0,EUR
-DE000MS0G7S2,Morgan Stanley & Co. International PLC 0.0% 06-AUG-2030,LUXSE,,,116.99,117.49,116.99,117.49,0.4273869561500983,,0,CHF
-DE000MS0G8G5,Morgan Stanley & Co. International PLC 0.0% 03-JUL-2036,LUXSE,,,978.7,985.8,978.7,985.8,0.7254521303770215,,0,CHF
-DE000MS0G9T6,Morgan Stanley & Co. International PLC 0.0% 03-JUN-2031,LUXSE,,,106.0,106.34,106.0,106.34,0.3207547169811353,,0,CHF
-DELEC,"Delta Electronics, Inc. Sponsored GDR RegS",LUXSE,Electronic Technology,Electronic Production Equipment,170.0,177.0,170.0,177.0,4.117647058823529,80926721052.3536,0,USD
-EINKH,E Ink Holdings Inc Sponsored GDR RegS,LUXSE,Electronic Technology,Computer Peripherals,37.6,39.0,37.6,39.0,3.7234042553191453,3981135617.76661,0,USD
-ESUNF,"E.SUN Financial Holding Co., Ltd. Sponsored GDR RegS",LUXSE,Finance,Major Banks,30.6,30.6,30.0,30.0,-1.9607843137254948,19878396633.410175,0,USD
-FR0010375766,Amundi MSCI India Swap UCITS ETF Act -USD Acc-,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,30.915,31.155,30.915,31.155,-1.3457884737175339,,0,USD
-FR0010435297,Amundi MSCI Emerging Markets Swap II UCITS ETF Act -USD Acc-,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,18.162,18.87,18.162,18.87,2.0220588235294246,,0,USD
-FR0011669845,Amundi MSCI World Swap II UCITS ETF Act -Monthly Hedged to USD - Dist-,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,320.3,324.95,320.3,324.95,1.4834478450968145,,0,USD
-FR0012399772,Amundi EURO STOXX 50 II UCITS ETF Act -Daily Hedged to GBP Acc- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,279.3,280.0,279.3,280.0,1.229211858279095,,0,GBP
-FR0012399806,Amundi EURO STOXX 50 II UCITS ETF Act -Daily Hedged to USD Acc- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,346.55,346.55,346.55,346.55,1.1972550737333985,,0,USD
-FRSG000184I2,SG Issuer S.A. 15-JUL-2038,LUXSE,,,84.32,84.61,84.32,84.61,0.34392789373814786,,0,EUR
-FRSG00018HO8,SG Issuer S.A. 6.0% 28-JUL-2036,LUXSE,,,86.46,89.13,86.46,89.13,3.0881332408049986,,0,EUR
-FRSG00018KW5,SG Issuer S.A. 0.0% 06-AUG-2038,LUXSE,,,85.19,88.19,85.19,88.19,3.521540086864656,,0,EUR
-FRSG00018M10,SG Issuer S.A. 28-AUG-2031,LUXSE,,,92.65,92.82,92.65,92.82,0.18348623853209658,,0,EUR
+CH0551992610,BARCLAYS Europe SE 4.55% 18-MAR-2027,LUXSE,,,118.06,118.06,118.06,118.06,0.5536155353036417,,0,USD
+CH0551992743,BARCLAYS Europe SE 27-JUN-2028,LUXSE,,,99.19,99.19,99.19,99.19,0.05043373007867375,,0,CHF
+CH0551992750,BARCLAYS Europe SE FRN 10-JUL-2028,LUXSE,,,103.66,103.66,103.66,103.66,0.2611471128735816,,0,CHF
+CH0551992776,BARCLAYS Europe SE 29-SEP-2028,LUXSE,,,110.49,110.49,110.49,110.49,0.5643032674979432,,0,CHF
+CH0551992842,BARCLAYS Europe SE 20-MAR-2028,LUXSE,,,104.79,104.79,104.79,104.79,0.5855250527932419,,0,USD
+CH0551992859,BarBaEu 27,LUXSE,,,87.65,87.65,87.65,87.65,2.1085740913327147,,0,USD
+CH0551992867,BARCLAYS Europe SE 0.0% 12-MAY-2027,LUXSE,,,103.92,103.92,103.92,103.92,0.2604920405209802,,0,EUR
+CH0551992875,BARCLAYS Europe SE 0.0% 12-MAY-2027,LUXSE,,,100.4,100.4,100.4,100.4,0.4301290387116203,,0,USD
+CH0551993071,BarBaEu 29,LUXSE,,,99.71,99.71,99.71,99.71,-0.29000000000000625,,0,USD
+CH1185519621,UBS 320729,LUXSE,,,1119.92,1119.92,1119.92,1119.92,0.5260039854226997,,0,EUR
+CH1222010584,UBS AG London Branch 0.0% 20-OCT-2027,LUXSE,,,116.78,116.78,116.78,116.78,-1.3182355923609956,,0,USD
+CH1460568228,Barclays Bank PLC 14.0% 01-FEB-2027,LUXSE,,,112.38,112.38,112.38,112.38,0.31241631705792583,,0,USD
+CH1460568244,Barclays Bank PLC 01-FEB-2027,LUXSE,,,111.02,111.02,111.02,111.02,0.3162555344718481,,0,EUR
+CH1476710186,Barclays Bank PLC 11.0% 04-OCT-2027,LUXSE,,,110.38,110.38,110.38,110.38,0.33633306063084295,,0,EUR
+CH1493616754,Barclays Bank PLC 25-JAN-2028,LUXSE,,,100.63,100.63,100.63,100.63,0.43916558538776096,,0,USD
+CHLRA,Chailease Holding Co. Ltd. Sponsored GDR 144A,LUXSE,Finance,Finance/Rental/Leasing,14.5,14.5,14.5,14.5,-1.3605442176870701,5022665682.411011,0,USD
+CHSTC,China Steel Corporation Sponsored GDR,LUXSE,Non-Energy Minerals,Steel,10.6,10.6,10.6,10.6,-1.8518518518518614,7650605542.615006,0,USD
+CHWGR,Chemical Works of Gedeon Richter Plc GDR RegS,LUXSE,Health Technology,Pharmaceuticals: Major,41.4,41.4,41.4,41.4,0.9756097560975575,6870682810.964502,0,USD
+CIPLA,Cipla Ltd Sponsored GDR RegS,LUXSE,Health Technology,Pharmaceuticals: Other,15.5,15.5,15.5,15.5,-1.2738853503184668,11706697791.87828,0,USD
+CLHRS,Chailease Holding Co. Ltd. Sponsored GDR,LUXSE,Finance,Finance/Rental/Leasing,14.5,14.5,14.5,14.5,-1.3605442176870701,5022665682.411011,0,USD
+COMEL,"Compal Electronics, Inc. Sponsored GDR RegS",LUXSE,Electronic Technology,Computer Processing Hardware,3.98,3.98,3.98,3.98,-2.4509803921568647,3271199789.2853336,0,USD
+DE000A13SX22,HELLA GmbH & Co. KGaA,LUXSE,Producer Manufacturing,Auto Parts: OEM,66.5,66.5,66.5,66.5,1.6819571865443337,7344443995.0,0,EUR
+DE000A3GVYB3,OpusChI 27,LUXSE,,,17.6,17.6,17.6,17.6,0.11376564277589948,,0,USD
+DE000MS0G7S2,Morgan Stanley & Co. International PLC 0.0% 06-AUG-2030,LUXSE,,,118.29,118.29,118.29,118.29,0.732351187941752,,0,CHF
+DE000MS0G8G5,Morgan Stanley & Co. International PLC 0.0% 03-JUL-2036,LUXSE,,,990.0,990.0,990.0,990.0,0.8249312557286916,,0,CHF
+DE000MS0G9T6,Morgan Stanley & Co. International PLC 0.0% 03-JUN-2031,LUXSE,,,107.19,107.19,107.19,107.19,0.8277678487442341,,0,CHF
+DELEC,"Delta Electronics, Inc. Sponsored GDR RegS",LUXSE,Electronic Technology,Electronic Production Equipment,171.0,171.0,171.0,171.0,-3.389830508474576,84615721772.43347,0,USD
+EINKH,E Ink Holdings Inc Sponsored GDR RegS,LUXSE,Electronic Technology,Computer Peripherals,37.2,37.2,37.2,37.2,-0.5347593582887586,3971261160.2689524,0,USD
+ESUNF,"E.SUN Financial Holding Co., Ltd. Sponsored GDR RegS",LUXSE,Finance,Major Banks,29.6,29.6,29.6,29.6,-0.671140939597313,19401880623.62458,0,USD
+FR0010375766,Amundi MSCI India Swap UCITS ETF Act -USD Acc-,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,31.705,31.705,31.705,31.705,-0.9992193598750985,,0,USD
+FR0010435297,Amundi MSCI Emerging Markets Swap II UCITS ETF Act -USD Acc-,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,19.57,19.57,19.57,19.57,0.10230179028132774,,0,USD
+FR0011669845,Amundi MSCI World Swap II UCITS ETF Act -Monthly Hedged to USD - Dist-,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,329.75,329.75,329.75,329.75,0.810149801284004,,0,USD
+FR0012399772,Amundi EURO STOXX 50 II UCITS ETF Act -Daily Hedged to GBP Acc- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,282.35,282.35,282.35,282.35,0.7852935927182029,,0,GBP
+FR0012399806,Amundi EURO STOXX 50 II UCITS ETF Act -Daily Hedged to USD Acc- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,349.35,349.35,349.35,349.35,0.7643495817709934,,0,USD
+FRSG000184I2,SG Issuer S.A. 15-JUL-2038,LUXSE,,,84.61,84.61,84.56,84.56,-0.059094669660793235,,0,EUR
+FRSG00018HO8,SG Issuer S.A. 6.0% 28-JUL-2036,LUXSE,,,89.13,89.13,89.05,89.05,-0.08975653539773173,,0,EUR
+FRSG00018KW5,SG Issuer S.A. 0.0% 06-AUG-2038,LUXSE,,,88.19,89.28,88.19,89.28,1.2359677968023624,,0,EUR
+FRSG00018M10,SG Issuer S.A. 28-AUG-2031,LUXSE,,,92.82,92.93,92.82,92.93,0.11850894203836852,,0,EUR
 FTXHG,Fotex Holding SE,LUXSE,Finance,Real Estate Development,2.0,2.0,2.0,2.0,0.0,86101631.0,4000,EUR
-GBYTE,"Gigabyte Technology Co., Ltd. Sponsored GDR",LUXSE,Electronic Technology,Computer Peripherals,16.6,16.6,16.4,16.4,-1.2048192771084507,5051116554.33201,0,USD
-GCSH,"GCS Holdings, Inc. Sponsored GDR RegS",LUXSE,Electronic Technology,Semiconductors,37.0,40.8,37.0,40.8,10.270270270270263,812939364.7914064,0,USD
-GDFLU,ENGIE S.A.,LUXSE,Utilities,Electric Utilities,25.02,25.35,25.02,25.35,1.3189448441247076,63573958102.0,0,EUR
-GISHA,General Interface Solution (GIS) Holding Ltd. Sponsored GDR,LUXSE,Electronic Technology,Semiconductors,1.83,2.0,1.83,2.0,9.289617486338795,565266068.8246194,0,USD
-GISHS,General Interface Solution (GIS) Holding Ltd. Sponsored GDR,LUXSE,Electronic Technology,Semiconductors,1.83,2.0,1.83,2.0,9.289617486338795,565266068.8246194,0,USD
-GLOBA,"GlobalWafers Co., Ltd. GDR",LUXSE,Producer Manufacturing,Industrial Machinery,15.5,17.1,15.5,17.1,10.3225806451613,7445029732.567695,0,USD
-GLOBW,"GlobalWafers Co., Ltd. Sponsored GDR",LUXSE,Producer Manufacturing,Industrial Machinery,15.5,17.1,15.5,17.1,10.3225806451613,7445029732.567695,0,USD
-GRA92,Grasim Industries Ltd. Sponsored GDR RegS,LUXSE,Non-Energy Minerals,Construction Materials,33.6,34.8,33.6,34.8,3.5714285714285587,20912435549.87104,0,USD
-GRA99,Grasim Industries Ltd. Sponsored GDR,LUXSE,Non-Energy Minerals,Construction Materials,33.6,34.8,33.6,34.8,3.5714285714285587,20912435549.87104,0,USD
-HADIS,Hannstar Display Corp. Sponsored GDR RegS,LUXSE,Electronic Technology,Semiconductors,6.7,7.1,6.7,7.1,5.970149253731335,848002143.8634825,0,USD
-HINDA,Hindalco Industries Limited Sponsored GDR 144A,LUXSE,Non-Energy Minerals,Other Metals/Minerals,9.95,10.0,9.95,10.0,0.5025125628140775,20412783207.47992,0,USD
-HTCCO,HTC Corporation Sponsored GDR RegS,LUXSE,Electronic Technology,Telecommunications Equipment,3.86,4.0,3.86,4.0,3.6269430051813503,736309490.5325688,0,USD
-HYNSE,SK hynix Inc. Sponsored GDR,LUXSE,Electronic Technology,Semiconductors,880.0,930.0,880.0,918.0,11.138014527845035,533417067623.3878,792,USD
-IBKOR,Industrial Bank Of Korea Sponsored GDR 144A,LUXSE,Finance,Regional Banks,13.9,14.5,13.9,14.5,4.316546762589925,10113126341.045511,0,USD
-IDUSB,IndusInd Bank Ltd. Sponsored GDR RegS,LUXSE,Finance,Major Banks,10.3,10.3,10.3,10.3,0.0,7332909854.239905,0,USD
-IE0001CEGCP5,Robeco 3D Global Equity UCITS ETF AccumHedged GBP,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,5.47,5.47,5.47,5.47,1.296296296296285,,0,GBP
-IE0002P9KZW1,Janus Henderson EUR Short Duration Income Active Core UCITS ETF Hedged GBP,LUXSE,,,10.08,10.082,10.08,10.082,0.019841269841276467,,0,GBP
-IE0004ZFNTZ6,Schroder Coco Financial Credit Active UCITS ETF Accum USD AccumUSD,LUXSE,,,9.999,9.999,9.999,9.999,0.22050716648291313,,0,USD
-IE0005ZIBSW1,Janus Henderson ICAV - Janus Henderson US Large Cap Equity Core UCITS Fund Accum -ETF- USD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,9.035,9.179,9.035,9.179,1.5938018815716672,,0,USD
-IE0007W7MZL0,Janus Henderson ICAV - Janus Henderson US Short Duration High Yield Active Core UCITS ETF Accum- USD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.122,10.134,10.122,10.134,0.11855364552460439,,0,USD
-IE00089GGC64,Schroder ETFs ICAV - Schroder US Equity Active UCITS ETF USD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,9.46,9.46,9.46,9.46,1.5893470790378166,,0,USD
-IE0008B0OAD5,Janus Henderson USD Mortgage-Backed Securities Active Core UCITS ETF Hedged GBP,LUXSE,,,9.648,9.648,9.621,9.621,-0.2798507462686489,,0,GBP
-IE0008C3G0Y9,Janus Henderson US Short Duration High Yield Active Core UCITS ETF Hedged GBP,LUXSE,,,9.818,9.831,9.818,9.831,0.1324098594418405,,0,GBP
-IE0009ZTL4B5,Tabula ICAV - Janus Henderson Tabula US Transformational Growth Equity Ucits ETF AccumUSD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,9.419,9.669,9.419,9.669,2.6542095763881517,,0,USD
-IE000AVUROO8,Schroder ETFs ICAV - Schroder Optimum Global Credit UCITS ETF AccumHedged GBP,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.05,10.05,10.05,10.05,-0.1589509239022453,,0,GBP
-IE000DEXCOR7,Robeco 3D US Equity UCITS ETF Accum Shs Hedged GBP,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,5.76,5.76,5.76,5.76,1.4084507042253533,,0,GBP
-IE000FGFJT15,Schroder ETFs ICAV - Schroder Optimum Global Credit UCITS ETF AccumUSD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.13,10.13,10.13,10.13,-0.15769761482357592,,0,USD
-IE000GML9HQ4,Schroder ETFs ICAV - Schroder Global Equity Custom Active UCITS ETF AccumUSD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.416,10.416,10.416,10.416,1.5600624024961012,,0,USD
-IE000J8RGOJ4,Janus Henderson ICAV - Janus Henderson Mexico Government Bond USD 10-30y Core UCITS ETF AccumUSD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,9.636,9.681,9.636,9.681,0.4669987546699868,,0,USD
-IE000JL9SV51,Janus Henderson ICAV - Janus Henderson Global High Yield Fallen Angels Paris-aligned Climate Core UCITS ETF AccumUSD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,11.706,11.71,11.706,11.71,0.03417051084914861,,0,USD
-IE000KTD59H4,Amundi Prime All Country World UCITS ETF Hedged GBP,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,11.57,11.73,11.57,11.73,1.5584415584415559,,0,GBP
-IE000LSFKN16,Janus Henderson ICAV - Janus Henderson Global High Yield Fallen Angels Paris-aligned Climate Core UCITS ETF Hedged GBP,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,9.79,9.801,9.79,9.801,0.11235955056180806,,0,GBP
-IE000P7C7930,Janus Henderson ICAV - Janus Henderson EUR Ultrashort IG Bond Paris-Aligned Climate Core UCITS ETF Accum-Hedged- GBP,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,11.476,11.478,11.476,11.478,0.017427675148125578,,0,GBP
-IE000P9STSM0,Janus Henderson ICAV - Janus Henderson Mexico Government Bond USD 10-30y Core UCITS ETF Accum Shs Hedged MXN,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,987.5,992.4,987.5,992.4,0.4962025316455673,,0,MXN
-IE000RH1ZG27,Janus Henderson ICAV - Janus Henderson USD Mortgage-Backed Securities Active Core UCITS ETF -DIST- Unhedged USD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.024,10.024,9.997,9.997,-0.269353551476449,,0,USD
-IE000TG7T8V7,Schroder USD Investment Grade Corporate Bond Active UCITS ETF Accum USD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,9.991,9.991,9.991,9.991,-0.26951487322819945,,0,USD
-IE000Y3FZEN4,Janus Henderson ICAV - Janus Henderson Global Research-Engineered Equity Active Core UCITS ETF Accum- USD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.596,10.748,10.596,10.748,1.4345035862589586,,0,USD
-IE000YDDOAC3,Amundi MSCI USA ESG Broad Transition UCITS ETF - Hedged GBP,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,5.0,5.0,4.945,4.945,1.6443987667009263,,0,GBP
-IE000YMBL844,Janus Henderson ICAV - Janus Henderson USD Mortgage-Backed Securities Active Core UCITS ETF AccumUnhedged USD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.454,10.454,10.424,10.424,-0.2869714941649238,,0,USD
-INC05,India Cements Ltd. Sponsored GDR RegS,LUXSE,Non-Energy Minerals,Construction Materials,6.7,6.9,6.7,6.9,2.9850746268656745,952593404.2953954,0,USD
-INITL,Industrial Investment Trust Limited Sponsored GDR,LUXSE,Finance,Financial Conglomerates,2.2,2.26,2.2,2.26,2.7272727272727093,21080101.197772726,0,USD
-ITC,ITC Limited Sponsored GDR RegS,LUXSE,Consumer Non-Durables,Tobacco,3.28,3.36,3.28,3.36,2.4390243902439046,37526044750.37493,0,USD
-JE00BS6BLD26,GSFCI 280105,LUXSE,,,915.52,915.52,910.06,910.06,-0.5963823837818985,,0,USD
-KESOR,Kesoram Industries Ltd Sponsored GDR RegS,LUXSE,Non-Energy Minerals,Construction Materials,0.134,0.134,0.132,0.132,-1.492537313432837,38457780.490944505,0,USD
-KT_GC,KT & G Corporation Sponsored GDR 144A,LUXSE,Consumer Non-Durables,Tobacco,66.0,66.0,65.5,65.5,-0.7575757575757576,12465098670.971197,0,USD
-LS_TB,Larsen & Toubro Limited Sponsored GDR Reg-S,LUXSE,Industrial Services,Engineering & Construction,44.2,45.2,44.2,45.2,2.262443438914027,55624582334.661995,0,USD
-LU0378818560,Xtrackers II SINGAPORE GOVERNMENT BOND UCITS ETF Capitalisation 1C,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,166.42,166.42,166.06,166.06,-0.2163201538276561,,0,SGD
-LU0429458895,Xtrackers II IBOXX USD TREASURIES 1-3 UCITS ETF (DR) Distribution 1D,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,167.26,167.26,167.14,167.14,-0.0717445892622292,,0,USD
-LU0429459356,Xtrackers II US Treasuries UCITS ETF,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,188.78,188.78,188.08,188.08,-0.37080199173640677,,0,USD
-LU0476289623,Xtrackers MSCI INDONESIA SWAP UCITS ETF Capitalisation 1C,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,7.694,7.831,7.694,7.831,1.7806082661814462,,0,USD
-LU0490618542,Xtrackers S&P 500 SWAP UCITS ETF Capitalisation 1C,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,145.48,147.82,145.48,147.82,1.6084685180093508,,0,USD
-LU0494592974,Xtrackers II AUSTRALIA GOVERNMENT BONDS UCITS ETF (DR) Capitalisation 1C,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,247.85,247.85,247.45,247.45,-0.16138793625176748,,0,AUD
-LU0514694370,Xtrackers MSCI MALAYSIA UCITS ETF Capitalisation 1C,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,13.456,13.612,13.456,13.612,1.1593341260404324,,0,USD
-LU0514694701,Xtrackers MSCI THAILAND UCITS ETF Capitalisation 1C,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,24.66,25.275,24.66,25.275,2.4939172749391663,,0,USD
-LU0514695187,Xtrackers MSCI INDIA SWAP UCITS ETF Capitalisation 1C,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,20.425,20.425,20.15,20.15,-1.3463892288861794,,0,USD
-LU0514695690,Xtrackers MSCI CHINA UCITS ETF Capitalisation 1C,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,15.45,15.954,15.45,15.954,3.2621359223301063,,0,USD
-LU0592215403,Xtrackers MSCI PHILIPPINES UCITS ETF Capitalisation 1C,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,1.317,1.349,1.317,1.349,2.4297646165527738,,0,USD
-LU0599612842,Ossiam EUROPE ESG MACHINE LEARNING,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,320.05,322.5,320.05,322.5,0.7655053897828428,,0,EUR
-LU0599613147,Ossiam Stoxx Europe 600 ESG Equal Weight NR UCITS ETF 1C (EUR) Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,159.28,160.74,159.28,160.74,0.916624811652441,,0,EUR
-LU0641006290,Xtrackers II Global Government Bond UCITS ETF,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,23.395,23.395,23.36,23.36,-0.14960461637102004,,0,GBP
-LU0641006456,Xtrackers II Global Government Bond UCITS ETF,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,13.334,13.334,13.316,13.316,-0.13499325033747492,,0,USD
-LU0641007264,Xtrackers II Global Inflation-Linked Bond UCITS ETF,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,24.575,24.575,24.535,24.535,-0.16276703967446243,,0,GBP
-LU0659578842,Xtrackers MSCI SINGAPORE UCITS ETF Capitalisation 1C,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,2.322,2.345,2.322,2.345,0.9905254091300658,,0,USD
-LU0659579147,Xtrackers MSCI PAKISTAN SWAP UCITS ETF Capitalisation 1C,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,1.811,1.811,1.8076,1.8076,-0.18774157923798165,,0,USD
-LU0811899946,Ossiam EUROPE ESG MACHINE LEARNING,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,329222.0,331764.0,329222.0,331764.0,0.7721233696411539,,0,EUR
-LU0855692520,Amundi Global Equity Quality Income UCITS ETF ACC,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,305.35,305.9,305.35,305.9,0.18012117242507106,,0,GBP
-LU0908508731,Xtrackers II Global Government Bond UCITS ETF 5C Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,225.3,225.5,225.3,225.5,0.08877052818463764,,0,EUR
-LU0908508814,Xtrackers II Global Inflation-Linked Bond UCITS ETF,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,22.97,22.985,22.97,22.985,0.06530256856769948,,0,EUR
-LU0942970368,Xtrackers II ESG Global Aggregate Bond UCITS ETF 3D GBP Hedged Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,67.89,67.89,67.8,67.8,-0.13256738842245308,,0,GBP
-LU0959210781,Amundi S&P Europe High Dividend Yield -C-EUR- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,15.218,15.324,15.218,15.324,0.6965435668287546,,0,EUR
+GBYTE,"Gigabyte Technology Co., Ltd. Sponsored GDR",LUXSE,Electronic Technology,Computer Peripherals,16.1,16.1,16.1,16.1,-1.8292682926829098,5034768885.639536,0,USD
+GCSH,"GCS Holdings, Inc. Sponsored GDR RegS",LUXSE,Electronic Technology,Semiconductors,43.0,43.0,43.0,43.0,-4.017857142857137,990346161.260276,0,USD
+GDFLU,ENGIE S.A.,LUXSE,Utilities,Electric Utilities,26.35,26.35,26.35,26.35,3.1714956930305496,64793601196.0,0,EUR
+GISHA,General Interface Solution (GIS) Holding Ltd. Sponsored GDR,LUXSE,Electronic Technology,Semiconductors,2.12,2.12,2.12,2.12,0.9523809523809532,653894611.8961412,0,USD
+GISHS,General Interface Solution (GIS) Holding Ltd. Sponsored GDR,LUXSE,Electronic Technology,Semiconductors,2.12,2.12,2.12,2.12,0.9523809523809532,653894611.8961412,0,USD
+GLOBA,"GlobalWafers Co., Ltd. GDR",LUXSE,Producer Manufacturing,Industrial Machinery,17.1,17.1,17.1,17.1,-9.042553191489358,9091168926.65462,0,USD
+GLOBW,"GlobalWafers Co., Ltd. Sponsored GDR",LUXSE,Producer Manufacturing,Industrial Machinery,17.1,17.1,17.1,17.1,-9.042553191489358,9091168926.65462,0,USD
+GRA92,Grasim Industries Ltd. Sponsored GDR RegS,LUXSE,Non-Energy Minerals,Construction Materials,33.4,33.4,33.4,33.4,-2.33918128654972,21393269228.204914,0,USD
+GRA99,Grasim Industries Ltd. Sponsored GDR,LUXSE,Non-Energy Minerals,Construction Materials,33.4,33.4,33.4,33.4,-2.33918128654972,21393269228.204914,0,USD
+HADIS,Hannstar Display Corp. Sponsored GDR RegS,LUXSE,Electronic Technology,Semiconductors,6.95,6.95,6.95,6.95,-4.137931034482756,917923778.2942193,0,USD
+HINDA,Hindalco Industries Limited Sponsored GDR 144A,LUXSE,Non-Energy Minerals,Other Metals/Minerals,9.9,9.9,9.9,9.9,0.5076142131979768,20396600565.100464,0,USD
+HTCCO,HTC Corporation Sponsored GDR RegS,LUXSE,Electronic Technology,Telecommunications Equipment,4.06,4.06,4.06,4.06,1.4999999999999902,770325782.690566,0,USD
+HYNSE,SK hynix Inc. Sponsored GDR,LUXSE,Electronic Technology,Semiconductors,930.0,988.0,930.0,966.0,1.6842105263157894,613047261959.867,54,USD
+IBKOR,Industrial Bank Of Korea Sponsored GDR 144A,LUXSE,Finance,Regional Banks,14.4,14.4,14.4,14.4,0.6993006993006968,10426240948.111517,0,USD
+IDUSB,IndusInd Bank Ltd. Sponsored GDR RegS,LUXSE,Finance,Major Banks,10.1,10.1,10.1,10.1,-2.8846153846153912,7458802362.011268,0,USD
+IE0001CEGCP5,Robeco 3D Global Equity UCITS ETF AccumHedged GBP,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,5.55,5.55,5.55,5.55,0.909090909090906,,0,GBP
+IE0002P9KZW1,Janus Henderson EUR Short Duration Income Active Core UCITS ETF Hedged GBP,LUXSE,,,10.084,10.084,10.084,10.084,0.0,,0,GBP
+IE0004ZFNTZ6,Schroder Coco Financial Credit Active UCITS ETF Accum USD AccumUSD,LUXSE,,,10.012,10.012,10.012,10.012,-0.019972039145185656,,0,USD
+IE0005ZIBSW1,Janus Henderson ICAV - Janus Henderson US Large Cap Equity Core UCITS Fund Accum -ETF- USD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,9.315,9.315,9.315,9.315,0.8225998484684351,,0,USD
+IE0007W7MZL0,Janus Henderson ICAV - Janus Henderson US Short Duration High Yield Active Core UCITS ETF Accum- USD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.148,10.148,10.148,10.148,-0.09844457570387663,,0,USD
+IE00089GGC64,Schroder ETFs ICAV - Schroder US Equity Active UCITS ETF USD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,9.61,9.61,9.61,9.61,0.8500367299821546,,0,USD
+IE0008B0OAD5,Janus Henderson USD Mortgage-Backed Securities Active Core UCITS ETF Hedged GBP,LUXSE,,,9.531,9.531,9.531,9.531,-0.8117389946924696,,0,GBP
+IE0008C3G0Y9,Janus Henderson US Short Duration High Yield Active Core UCITS ETF Hedged GBP,LUXSE,,,9.844,9.844,9.844,9.844,-0.08120178643931075,,0,GBP
+IE0009ZTL4B5,Tabula ICAV - Janus Henderson Tabula US Transformational Growth Equity Ucits ETF AccumUSD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.034,10.034,10.034,10.034,1.5792670581089348,,0,USD
+IE000AVUROO8,Schroder ETFs ICAV - Schroder Optimum Global Credit UCITS ETF AccumHedged GBP,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.01,10.01,10.01,10.01,-0.4970178926441422,,0,GBP
+IE000DEXCOR7,Robeco 3D US Equity UCITS ETF Accum Shs Hedged GBP,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,5.85,5.85,5.85,5.85,0.8620689655172384,,0,GBP
+IE000FGFJT15,Schroder ETFs ICAV - Schroder Optimum Global Credit UCITS ETF AccumUSD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.09,10.09,10.09,10.09,-0.49309664694280775,,0,USD
+IE000GML9HQ4,Schroder ETFs ICAV - Schroder Global Equity Custom Active UCITS ETF AccumUSD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.584,10.584,10.584,10.584,0.665778961384823,,0,USD
+IE000J8RGOJ4,Janus Henderson ICAV - Janus Henderson Mexico Government Bond USD 10-30y Core UCITS ETF AccumUSD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,9.549,9.549,9.549,9.549,-0.789610389610395,,0,USD
+IE000JL9SV51,Janus Henderson ICAV - Janus Henderson Global High Yield Fallen Angels Paris-aligned Climate Core UCITS ETF AccumUSD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,11.686,11.686,11.686,11.686,-0.18790570550051452,,0,USD
+IE000KTD59H4,Amundi Prime All Country World UCITS ETF Hedged GBP,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,11.57,11.852,11.57,11.852,1.0400682011935198,,0,GBP
+IE000LSFKN16,Janus Henderson ICAV - Janus Henderson Global High Yield Fallen Angels Paris-aligned Climate Core UCITS ETF Hedged GBP,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,9.798,9.798,9.798,9.798,-0.1833740831295913,,0,GBP
+IE000P7C7930,Janus Henderson ICAV - Janus Henderson EUR Ultrashort IG Bond Paris-Aligned Climate Core UCITS ETF Accum-Hedged- GBP,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,11.482,11.482,11.482,11.482,0.01742160278744679,,0,GBP
+IE000P9STSM0,Janus Henderson ICAV - Janus Henderson Mexico Government Bond USD 10-30y Core UCITS ETF Accum Shs Hedged MXN,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,979.1,979.1,979.1,979.1,-0.7702442485051203,,0,MXN
+IE000RH1ZG27,Janus Henderson ICAV - Janus Henderson USD Mortgage-Backed Securities Active Core UCITS ETF -DIST- Unhedged USD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,9.904,9.904,9.904,9.904,-0.8012820512820521,,0,USD
+IE000TG7T8V7,Schroder USD Investment Grade Corporate Bond Active UCITS ETF Accum USD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,9.939,9.939,9.939,9.939,-0.629874025194967,,0,USD
+IE000Y3FZEN4,Janus Henderson ICAV - Janus Henderson Global Research-Engineered Equity Active Core UCITS ETF Accum- USD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.932,10.932,10.932,10.932,0.9045597194018898,,0,USD
+IE000YDDOAC3,Amundi MSCI USA ESG Broad Transition UCITS ETF - Hedged GBP,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,5.0,5.0,4.979,4.979,0.6875631951466088,,0,GBP
+IE000YMBL844,Janus Henderson ICAV - Janus Henderson USD Mortgage-Backed Securities Active Core UCITS ETF AccumUnhedged USD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.328,10.328,10.328,10.328,-0.8067614291202594,,0,USD
+INC05,India Cements Ltd. Sponsored GDR RegS,LUXSE,Non-Energy Minerals,Construction Materials,6.8,6.8,6.8,6.8,0.0,971408003.5914949,0,USD
+INITL,Industrial Investment Trust Limited Sponsored GDR,LUXSE,Finance,Financial Conglomerates,2.12,2.12,2.12,2.12,0.9523809523809532,20277159.98950775,0,USD
+ITC,ITC Limited Sponsored GDR RegS,LUXSE,Consumer Non-Durables,Tobacco,3.26,3.26,3.26,3.26,-2.3952095808383254,38511690168.06001,0,USD
+JE00BS6BLD26,GSFCI 280105,LUXSE,,,917.34,917.34,917.34,917.34,0.9563638364606895,,0,USD
+KESOR,Kesoram Industries Ltd Sponsored GDR RegS,LUXSE,Non-Energy Minerals,Construction Materials,0.131,0.131,0.131,0.131,-0.7575757575757582,37663113.33949891,0,USD
+KT_GC,KT & G Corporation Sponsored GDR 144A,LUXSE,Consumer Non-Durables,Tobacco,64.0,64.0,64.0,64.0,-0.7751937984496124,12283819439.445986,0,USD
+LS_TB,Larsen & Toubro Limited Sponsored GDR Reg-S,LUXSE,Industrial Services,Engineering & Construction,44.2,44.2,44.2,44.2,-1.3392857142857018,56699947063.53726,0,USD
+LU0378818560,Xtrackers II SINGAPORE GOVERNMENT BOND UCITS ETF Capitalisation 1C,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,166.18,166.18,166.18,166.18,-0.12020675561965899,,0,SGD
+LU0429458895,Xtrackers II IBOXX USD TREASURIES 1-3 UCITS ETF (DR) Distribution 1D,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,166.82,166.82,166.82,166.82,-0.15561407708883127,,0,USD
+LU0429459356,Xtrackers II US Treasuries UCITS ETF,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,186.9,186.9,186.9,186.9,-0.6590836611034234,,0,USD
+LU0476289623,Xtrackers MSCI INDONESIA SWAP UCITS ETF Capitalisation 1C,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,7.969,7.969,7.969,7.969,1.996672212978377,,0,USD
+LU0490618542,Xtrackers S&P 500 SWAP UCITS ETF Capitalisation 1C,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,150.0,150.0,150.0,150.0,0.8200026885334043,,0,USD
+LU0494592974,Xtrackers II AUSTRALIA GOVERNMENT BONDS UCITS ETF (DR) Capitalisation 1C,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,247.55,247.55,247.55,247.55,0.020202020202024797,,0,AUD
+LU0514694370,Xtrackers MSCI MALAYSIA UCITS ETF Capitalisation 1C,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,13.75,13.75,13.75,13.75,-0.3045243619489546,,0,USD
+LU0514694701,Xtrackers MSCI THAILAND UCITS ETF Capitalisation 1C,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,25.77,25.77,25.77,25.77,-0.5211349160393807,,0,USD
+LU0514695187,Xtrackers MSCI INDIA SWAP UCITS ETF Capitalisation 1C,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,20.505,20.505,20.505,20.505,-1.0137581462708223,,0,USD
+LU0514695690,Xtrackers MSCI CHINA UCITS ETF Capitalisation 1C,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,16.026,16.026,16.026,16.026,-0.8046546174795681,,0,USD
+LU0592215403,Xtrackers MSCI PHILIPPINES UCITS ETF Capitalisation 1C,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,1.327,1.327,1.327,1.327,-1.6308376575240935,,0,USD
+LU0599612842,Ossiam EUROPE ESG MACHINE LEARNING,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,324.5,324.5,324.5,324.5,0.6513647642679972,,0,EUR
+LU0599613147,Ossiam Stoxx Europe 600 ESG Equal Weight NR UCITS ETF 1C (EUR) Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,161.38,161.38,161.38,161.38,0.648621678932264,,0,EUR
+LU0641006290,Xtrackers II Global Government Bond UCITS ETF,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,23.26,23.26,23.26,23.26,-0.4706889174154875,,0,GBP
+LU0641006456,Xtrackers II Global Government Bond UCITS ETF,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,13.256,13.256,13.256,13.256,-0.48048048048048086,,0,USD
+LU0641007264,Xtrackers II Global Inflation-Linked Bond UCITS ETF,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,24.455,24.455,24.455,24.455,-0.4680504680504761,,0,GBP
+LU0659578842,Xtrackers MSCI SINGAPORE UCITS ETF Capitalisation 1C,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,2.341,2.341,2.341,2.341,-0.08536064874092103,,0,USD
+LU0659579147,Xtrackers MSCI PAKISTAN SWAP UCITS ETF Capitalisation 1C,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,1.8048,1.8048,1.8048,1.8048,0.3670337003670303,,0,USD
+LU0811899946,Ossiam EUROPE ESG MACHINE LEARNING,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,333833.0,333833.0,333833.0,333833.0,0.652457721402965,,0,EUR
+LU0855692520,Amundi Global Equity Quality Income UCITS ETF ACC,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,306.4,306.4,306.4,306.4,0.16345210853220007,,0,GBP
+LU0908508731,Xtrackers II Global Government Bond UCITS ETF 5C Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,225.3,225.3,225.3,225.3,-0.4858657243816229,,0,EUR
+LU0908508814,Xtrackers II Global Inflation-Linked Bond UCITS ETF,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,22.985,22.985,22.985,22.985,-0.4547423126894778,,0,EUR
+LU0942970368,Xtrackers II ESG Global Aggregate Bond UCITS ETF 3D GBP Hedged Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,67.49,67.49,67.49,67.49,-0.4865821291654355,,0,GBP
+LU0959210781,Amundi S&P Europe High Dividend Yield -C-EUR- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,15.484,15.484,15.484,15.484,0.8466849029568893,,0,EUR
 LU0976591924,Partners Group Direct Mezzanine 2013 S.C.A. SICAR Class O,LUXSE,Finance,Investment Managers,630.0,630.0,535.0,535.0,-15.079365079365079,,0,EUR
-LU1040688639,Amundi Global Equity Quality Income UCITS ETF GBP Hedged ACC,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,243.5,250.1,243.5,250.1,0.2203967140853468,,0,GBP
-LU1079841273,Ossiam Shiller Barclays Cape US Sector Value UCITS ETF 1C EUR,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,1575.0,1593.8,1575.0,1593.8,1.1936507936507907,,0,EUR
-LU1079841513,Ossiam Shiller Barclays Cape US Sector Value UCITS ETF 1C USD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,1721.0,1740.2,1721.0,1740.2,1.1156304474142966,,0,USD
-LU1079842321,Ossiam Lux SICAV - Ossiam Shiller Barclay Cape Europe Sector Val TR Capitalisation -UCITS ETF 1C(EUR)-,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,696.6,701.0,696.6,701.0,0.6316393913293106,,0,EUR
+LU1040688639,Amundi Global Equity Quality Income UCITS ETF GBP Hedged ACC,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,249.7,249.7,249.7,249.7,0.16044925792217296,,0,GBP
+LU1079841273,Ossiam Shiller Barclays Cape US Sector Value UCITS ETF 1C EUR,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,1596.6,1596.6,1596.6,1596.6,0.1505457282649519,,0,EUR
+LU1079841513,Ossiam Shiller Barclays Cape US Sector Value UCITS ETF 1C USD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,1733.0,1733.0,1733.0,1733.0,0.1271088513982,,0,USD
+LU1079842321,Ossiam Lux SICAV - Ossiam Shiller Barclay Cape Europe Sector Val TR Capitalisation -UCITS ETF 1C(EUR)-,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,702.6,702.6,702.6,702.6,0.515021459227471,,0,EUR
 LU1150706494,Partners Group Secondary 2015 (EUR) S.C.A. SICAV-SIF -Ordinary Shares- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,1070.0,1080.0,1070.0,1080.0,0.9345794392523363,,0,EUR
-LU1407887675,Amundi US Treasury Bond 1-3Y UCITS ETF -Monthly Hedged to GBP- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.622,10.622,10.618,10.618,-0.03765769158350178,,0,GBP
-LU1407888483,Amundi US Treasury Bond 7-10Y UCITS ETF GBP Hedged Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.128,10.128,10.084,10.084,-0.4344391785150127,,0,GBP
-LU1407889457,Amundi US Treasury Bond 3-7Y UCITS ETF -Monthly Hedged to GBP - Dist- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.564,10.564,10.54,10.54,-0.22718667171526796,,0,GBP
-LU1407891271,Amundi US Treasury Bond Long Dated UCITS ETF GBP Hedged Dist,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,9.207,9.207,9.119,9.119,-0.9557945041816113,,0,GBP
-LU1439943090,Multi Units Luxembourg SICAV - Amundi UK Government Bond Dist Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,17.784,17.784,17.784,17.784,0.011247328759413405,,0,GBP
-LU1452600197,Multi Units Luxembourg SICAV - Amundi US TIPS -C-USD- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,23.19,23.19,23.14,23.14,-0.21561017680034802,,0,USD
-LU1452600601,Multi Units Luxembourg SICAV - Amundi US TIPS -Dist- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,108.86,108.86,108.64,108.64,-0.2020944332169749,,0,GBP
-LU1563455630,Multi Units Luxembourg SICAV - Amundi Global Aggregate Green Bond Monthly Hedged D-GBP- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,8.512,8.512,8.512,8.512,0.0,,0,GBP
-LU1646361276,Multi Units LU - Amundi MSCI EMU,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,18.432,18.49,18.432,18.49,1.2041598248494738,,0,EUR
-LU1650492256,Multi Units LU - Amundi FTSE 100,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,159.58,162.98,159.58,162.98,0.8414800148496382,,0,GBP
-LU1650492504,Multi Units LU - Amundi FTSE 100,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,249.7,249.7,249.7,249.7,0.8074283407347598,,0,USD
-LU1655103486,Ossiam Lux - Bloomberg Europe ex-Eurozone PAB NR,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,204.35,205.95,204.35,205.95,0.7829703939319766,,0,EUR
-LU1655103643,Ossiam Bloomberg Japan PAB NR -UCITS ETF 1C (EUR)- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,183.34,186.36,183.34,186.36,1.647212828624419,,0,EUR
-LU1655103726,Ossiam Bloomberg Japan PAB NR -UCITS ETF H1C (EUR HEDGED)- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,248.3,252.05,248.3,252.05,1.5102698348771646,,0,EUR
-LU1781541682,Multi Units Luxembourg SICAV - Amundi Core MSCI Japan UCITS ETF GBP Hedged Acc C,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,29.13,29.74,29.13,29.74,1.8842069201781335,,0,GBP
-LU1829220133,Amundi MSCI All Country World Swap UCITS ETF Acc USD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,459.95,467.05,459.95,467.05,1.5105411866985414,,0,USD
-LU1847674733,Ossiam Lux OSSIAM Bloomberg Eurozone PAB NR 1C Capitalisation ETF,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,180.18,182.26,180.18,182.26,1.1544011544011457,,0,EUR
-LU1910939849,Amundi Global Government Inflation Linked Bond 1-10Y -USD- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,11.566,11.566,11.548,11.548,-0.1556285664879879,,0,USD
-LU1910940425,Amundi Global Gov Inflation-Linked Bond 1-10y UCITS ETF,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.954,10.954,10.948,10.948,-0.05477451159394035,,0,GBP
-LU1920015440,Xtrackers II J.P. Morgan USD Emerging Markets Bond UCITS ETF -2C- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,43.23,43.53,43.23,43.53,0.6939625260236046,,0,USD
-LU1920015523,Xtrackers II US Treasuries 1-3 UCITS ETF Shs 1C Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,8.221,8.221,8.214,8.214,-0.08514779223938296,,0,USD
-LU1920015796,Xtrackers II US Treasuries UCITS ETF Shs 1C Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,8.264,8.264,8.233,8.233,-0.37512100677636506,,0,USD
-LU1950341179,Multi Units Luxembourg SICAV - Amundi Core S&P 500 Swap Daily Hedged to GBP D,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,242.6,246.6,242.6,246.6,1.6488046166529264,,0,GBP
-LU1981860239,Amundi Global Aggregate Proceeds Bond 1-10Y UCITS ETF Monthly Hedged to USD- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,23.075,23.075,23.075,23.075,0.04335573379578586,,0,USD
-LU1981860585,Amundi Global Aggregate Proceeds Bond 1-10Y UCITS ETF Monthly Hedged to GBP- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,21.14,21.14,21.135,21.135,0.04733727810651628,,0,GBP
-LU2009147591,Xtrackers II Eurozone Government Bond UCITS ETF 2C-USD Hedged Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,70.01,70.11,70.01,70.11,0.1428367376089049,,0,USD
-LU2018762653,Amundi US Curve steepening 2-10Y ETF -Acc- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,99.27,99.27,99.27,99.27,0.14122868959951637,,0,USD
-LU2018762901,Amundi US Curve steepening 2-10Y ETF -Monthly Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.528,10.528,10.528,10.528,0.15220700152207015,,0,GBP
-LU2059756598,Amundi MSCI Europe SRI Climate Paris Aligned UCITS ETF DR (D),LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,72.06,72.06,72.06,72.06,0.9526478005043526,,0,EUR
-LU2059756754,Amundi MSCI Emerging Markets SRI Climate Paris Aligned UCITS ETF DR (D),LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,61.03,61.03,61.03,61.03,1.9375313178553593,,0,USD
-LU2093217771,Amundi US Treasury Bond 1-3Y UCITS ETF -Acc Monthly Hedged MXN- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,352.15,352.15,352.0,352.0,-0.042595484878596414,,0,MXN
-LU2098887180,Amundi Index Solutions - USD Flo Rate Corp Bd ESG UCITS ETF,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,1807.6,1809.4,1807.6,1809.4,0.04423310848170861,,0,MXN
-LU2099288503,Amundi Global Government Bond UCITS ETF-USD- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,7.64,7.64,7.64,7.64,-0.24807416111764105,,0,USD
-LU2178481649,Xtrackers II ESG EUR Corporate Bond Short Duration UCITS ETF 1C,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,47.77,47.81,47.77,47.81,0.08373456144023267,,0,EUR
-LU2181361846,Multi Units Luxembourg SICAV - Amundi Global Equity Quality Income S- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,128.32,128.9,128.32,128.9,0.45199501246883766,,0,EUR
-LU2182388152,Amundi Prime UK Mid and Small Cap UCITS ETF DR,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,25.675,25.905,25.675,25.905,0.9351256575102357,,0,GBP
-LU2196473016,Xtrackers S&P 500 Swap UCITS ETF,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,13.28,13.444,13.28,13.444,1.2349397590361557,,0,GBP
-LU2266995542,Multi Units Luxembourg SICAV - Amundi Core S&P 500 Swap S Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,198.98,202.15,198.98,202.15,1.5931249371796241,,0,USD
-LU2277591868,Amundi Core MSCI Emerging Markets -UCITS ETF DR- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,53.59,53.59,53.59,53.59,2.0373191165270375,,0,USD
-LU2339731064,Amundi Prime Euro Government Bond IE Acc,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,882.5,884.7,882.5,884.7,0.13582342954160107,,0,EUR
-LU2343997487,Amundi Index Solutions SICAV - MSCI China ESG Selection UCITS ETF DR Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,31.15,32.145,31.15,32.145,3.4599291921467747,,0,USD
-LU2345046655,Amundi MSCI Emerging Ex China ESG Selection -UCITS ETF DR- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,59.61,59.61,59.61,59.61,1.1195928753180604,,0,USD
-LU2355200523,Amundi Core Global Aggregate Bond -UCITS ETF DR Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,44.86,44.86,44.805,44.805,-0.11147029316686469,,0,GBP
-LU2355200796,Amundi Core Global Government Bond UCITS ETF GBP Hedged Dist,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,43.69,43.78,43.69,43.78,-0.14824951533811775,,0,GBP
-LU2368674045,Amundi Euro Aggregate Bond ESG U ETF DR Hedged Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,48.27,48.375,48.27,48.375,0.13454771268887958,,0,GBP
-LU2368674714,Amundi Index Solutions - US Treasury Bond 0-1Y UCITS ETF,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,6276.0,6276.0,6276.0,6276.0,0.04782400765184123,,0,MXN
-LU2382233182,Amundi Global Corporate Bond 1-5Y ESG ETF UCITS DR Hedged Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,55.83,55.83,55.82,55.82,0.0,,0,GBP
-LU2385068247,Xtrackers II SICAV - Xtrackers II ESG Global Government Bond UCITS ETF -2D - GBP Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,5.909,5.909,5.902,5.902,-0.1184633609747787,,0,GBP
-LU2385068320,Xtrackers II SICAV - Xtrackers II ESG Global Government Bond UCITS ETF -3D - USD Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,6.044,6.044,6.038,6.038,-0.09927200529449602,,0,USD
-LU2391437253,Amundi Index Solutions - S&P 500 UCITS ETF,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,79.32,79.32,79.32,79.32,1.6011271935442555,,0,USD
-LU2418815390,Multi Units Luxembourg SICAV - Lyxor US 10Y Inflation Breakeven UCITS ETF -Monthly Hedged to GBP- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,121.36,121.36,121.36,121.36,0.2643754130865773,,0,GBP
-LU2468111484,Partners Group Direct Equity V (EUR) S.C.A. SICAV-RAIF,LUXSE,Finance,Investment Managers,1018.4,1046.6,1018.4,1046.6,2.769049489395123,91654981.6,0,EUR
-LU2469335298,Amundi MSCI Pacific Ex Japan SRI Climate Paris Aligned UCITS ETF DR Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,47.77,48.73,47.77,48.73,0.6090636936099816,,0,GBP
-LU2469335371,Amundi MSCI Emerging Markets SRI Climate Paris Aligned -UCITS ETF DR- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,55.63,55.63,55.63,55.63,1.979835013748864,,0,GBP
-LU2470620928,Amundi Global Aggregate Bond 1-5Y ESG -I13HE- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,1071.0,1071.0,1071.0,1071.0,0.05605381165918433,,0,EUR
-LU2523865728,Xtrackers II Eurozone Government Bond 7-10 UCITS ETF -1D Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,7.519,7.533,7.519,7.533,0.18619497273573926,,0,GBP
-LU2523865991,Xtrackers II Eurozone Government Bond 7-10 UCITS ETF 2C Hedged- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,9.187,9.204,9.187,9.204,0.18504408403179753,,0,USD
-LU2523866023,Xtrackers II Eurozone Government Bond UCITS ETF -2D Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,6.375,6.384,6.375,6.384,0.14117647058824065,,0,GBP
-LU2523866296,Xtrackers II Germany Government Bond UCITS ETF -2D-GBP Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,5.875,5.875,5.873,5.873,-0.034042553191485615,,0,GBP
-LU2523866379,Xtrackers II Germany Government Bond UCITS ETF 2C-USD Hedged- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,7.019,7.019,7.016,7.016,-0.04274113121527445,,0,USD
-LU2573967036,Multi Units LU - Amundi MSCI Emerging Markets II,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,71.73,74.53,71.73,74.53,2.0120448946071705,,0,USD
-LU2606231335,Xtrackers II Eurozone Government Bond 3-5 UCITS ETF -2C - USD Hedged- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,9.895,9.907,9.895,9.907,0.12127337038908999,,0,USD
-LU2606231418,Xtrackers II Eurozone Government Bond 3-5 UCITS ETF 2D GBP Hedged Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,8.902,8.913,8.902,8.913,0.12356773758707043,,0,GBP
-LU2610432036,Xtrackers II US Treasuries UCITS ETF 2C - GBP Hedged- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,9.374,9.374,9.338,9.338,-0.38404096436954727,,0,GBP
-LU2621112452,Amundi Core USD Corporate Bond -DR- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.392,10.392,10.358,10.358,-0.3271747498075339,,0,GBP
+LU1407887675,Amundi US Treasury Bond 1-3Y UCITS ETF -Monthly Hedged to GBP- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.594,10.594,10.594,10.594,-0.1508011310084827,,0,GBP
+LU1407888483,Amundi US Treasury Bond 7-10Y UCITS ETF GBP Hedged Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,9.992,9.992,9.992,9.992,-0.8926800238047992,,0,GBP
+LU1407889457,Amundi US Treasury Bond 3-7Y UCITS ETF -Monthly Hedged to GBP - Dist- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.474,10.474,10.474,10.474,-0.5318138651471905,,0,GBP
+LU1407891271,Amundi US Treasury Bond Long Dated UCITS ETF GBP Hedged Dist,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,9.0,9.0,9.0,9.0,-1.4670462010072294,,0,GBP
+LU1439943090,Multi Units Luxembourg SICAV - Amundi UK Government Bond Dist Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,17.76,17.76,17.76,17.76,-0.12372061635360738,,0,GBP
+LU1452600197,Multi Units Luxembourg SICAV - Amundi US TIPS -C-USD- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,23.01,23.01,23.01,23.01,-0.5832793259883259,,0,USD
+LU1452600601,Multi Units Luxembourg SICAV - Amundi US TIPS -Dist- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,108.02,108.02,108.02,108.02,-0.5889931897662438,,0,GBP
+LU1563455630,Multi Units Luxembourg SICAV - Amundi Global Aggregate Green Bond Monthly Hedged D-GBP- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,8.489,8.489,8.489,8.489,-0.41060534960110706,,0,GBP
+LU1646361276,Multi Units LU - Amundi MSCI EMU,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,18.664,18.664,18.664,18.664,0.8210890233362198,,0,EUR
+LU1650492256,Multi Units LU - Amundi FTSE 100,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,164.3,164.3,164.3,164.3,0.8470414927571961,,0,GBP
+LU1650492504,Multi Units LU - Amundi FTSE 100,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,251.75,251.75,251.75,251.75,0.8411776487081891,,0,USD
+LU1655103486,Ossiam Lux - Bloomberg Europe ex-Eurozone PAB NR,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,206.45,206.45,206.45,206.45,0.5111976630963889,,0,EUR
+LU1655103643,Ossiam Bloomberg Japan PAB NR -UCITS ETF 1C (EUR)- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,190.12,190.12,190.12,190.12,0.20027405923895616,,0,EUR
+LU1655103726,Ossiam Bloomberg Japan PAB NR -UCITS ETF H1C (EUR HEDGED)- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,256.8,256.8,256.8,256.8,0.4891410682840931,,0,EUR
+LU1781541682,Multi Units Luxembourg SICAV - Amundi Core MSCI Japan UCITS ETF GBP Hedged Acc C,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,30.56,30.56,30.56,30.56,0.708518701598286,,0,GBP
+LU1829220133,Amundi MSCI All Country World Swap UCITS ETF Acc USD,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,474.5,474.5,474.5,474.5,0.7003395585738564,,0,USD
+LU1847674733,Ossiam Lux OSSIAM Bloomberg Eurozone PAB NR 1C Capitalisation ETF,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,183.16,183.16,183.16,183.16,0.7369926300737012,,0,EUR
+LU1910939849,Amundi Global Government Inflation Linked Bond 1-10Y -USD- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,11.494,11.494,11.494,11.494,-0.312228967909797,,0,USD
+LU1910940425,Amundi Global Gov Inflation-Linked Bond 1-10y UCITS ETF,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.922,10.922,10.922,10.922,-0.2921307285010044,,0,GBP
+LU1920015440,Xtrackers II J.P. Morgan USD Emerging Markets Bond UCITS ETF -2C- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,43.28,43.28,43.28,43.28,-0.528614111698453,,0,USD
+LU1920015523,Xtrackers II US Treasuries 1-3 UCITS ETF Shs 1C Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,8.198,8.198,8.198,8.198,-0.15832419924491414,,0,USD
+LU1920015796,Xtrackers II US Treasuries UCITS ETF Shs 1C Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,8.182,8.182,8.182,8.182,-0.6556580864497361,,0,USD
+LU1950341179,Multi Units Luxembourg SICAV - Amundi Core S&P 500 Swap Daily Hedged to GBP D,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,250.25,250.25,250.25,250.25,0.8056394763343404,,0,GBP
+LU1981860239,Amundi Global Aggregate Proceeds Bond 1-10Y UCITS ETF Monthly Hedged to USD- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,23.02,23.02,23.02,23.02,-0.3031615417929852,,0,USD
+LU1981860585,Amundi Global Aggregate Proceeds Bond 1-10Y UCITS ETF Monthly Hedged to GBP- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,21.085,21.085,21.085,21.085,-0.30732860520093486,,0,GBP
+LU2009147591,Xtrackers II Eurozone Government Bond UCITS ETF 2C-USD Hedged Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,69.91,69.91,69.91,69.91,-0.4414696667616096,,0,USD
+LU2018762653,Amundi US Curve steepening 2-10Y ETF -Acc- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,99.24,99.24,99.24,99.24,0.23229976770022198,,0,USD
+LU2018762901,Amundi US Curve steepening 2-10Y ETF -Monthly Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.522,10.522,10.522,10.522,0.22861497428082406,,0,GBP
+LU2059756598,Amundi MSCI Europe SRI Climate Paris Aligned UCITS ETF DR (D),LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,72.61,72.61,72.61,72.61,0.6515109509287481,,0,EUR
+LU2059756754,Amundi MSCI Emerging Markets SRI Climate Paris Aligned UCITS ETF DR (D),LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,62.85,62.85,62.85,62.85,0.15936254980079909,,0,USD
+LU2093217771,Amundi US Treasury Bond 1-3Y UCITS ETF -Acc Monthly Hedged MXN- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,351.3,351.3,351.3,351.3,-0.15631661219269896,,0,MXN
+LU2098887180,Amundi Index Solutions - USD Flo Rate Corp Bd ESG UCITS ETF,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,1810.2,1810.2,1810.2,1810.2,0.022101889711575368,,0,MXN
+LU2099288503,Amundi Global Government Bond UCITS ETF-USD- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,7.583,7.583,7.583,7.583,-0.5508196721311451,,0,USD
+LU2178481649,Xtrackers II ESG EUR Corporate Bond Short Duration UCITS ETF 1C,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,47.775,47.775,47.775,47.775,-0.13586956521740137,,0,EUR
+LU2181361846,Multi Units Luxembourg SICAV - Amundi Global Equity Quality Income S- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,129.12,129.12,129.12,129.12,0.17067494181535986,,0,EUR
+LU2182388152,Amundi Prime UK Mid and Small Cap UCITS ETF DR,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,25.67,25.67,25.67,25.67,0.2147179387078012,,0,GBP
+LU2196473016,Xtrackers S&P 500 Swap UCITS ETF,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,13.648,13.648,13.648,13.648,0.8274231678487004,,0,GBP
+LU2266995542,Multi Units Luxembourg SICAV - Amundi Core S&P 500 Swap S Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,205.15,205.15,205.15,205.15,0.8355861391005245,,0,USD
+LU2277591868,Amundi Core MSCI Emerging Markets -UCITS ETF DR- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,55.58,55.58,55.58,55.58,0.10806916426512098,,0,USD
+LU2339731064,Amundi Prime Euro Government Bond IE Acc,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,882.0,882.0,882.0,882.0,-0.4514672686230248,,0,EUR
+LU2343997487,Amundi Index Solutions SICAV - MSCI China ESG Selection UCITS ETF DR Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,32.095,32.095,32.095,32.095,-1.0939907550077164,,0,USD
+LU2345046655,Amundi MSCI Emerging Ex China ESG Selection -UCITS ETF DR- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,61.69,61.69,61.69,61.69,0.09735518416354887,,0,USD
+LU2355200523,Amundi Core Global Aggregate Bond -UCITS ETF DR Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,44.645,44.645,44.645,44.645,-0.40156162855549293,,0,GBP
+LU2355200796,Amundi Core Global Government Bond UCITS ETF GBP Hedged Dist,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,43.585,43.585,43.585,43.585,-0.4681434117378358,,0,GBP
+LU2368674045,Amundi Euro Aggregate Bond ESG U ETF DR Hedged Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,48.25,48.25,48.25,48.25,-0.38195519768762726,,0,GBP
+LU2368674714,Amundi Index Solutions - US Treasury Bond 0-1Y UCITS ETF,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,6277.0,6277.0,6277.0,6277.0,0.0,,0,MXN
+LU2382233182,Amundi Global Corporate Bond 1-5Y ESG ETF UCITS DR Hedged Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,55.69,55.69,55.69,55.69,-0.23289143676102214,,0,GBP
+LU2385068247,Xtrackers II SICAV - Xtrackers II ESG Global Government Bond UCITS ETF -2D - GBP Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,5.877,5.877,5.877,5.877,-0.457317073170734,,0,GBP
+LU2385068320,Xtrackers II SICAV - Xtrackers II ESG Global Government Bond UCITS ETF -3D - USD Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,6.011,6.011,6.011,6.011,-0.4636529226693092,,0,USD
+LU2391437253,Amundi Index Solutions - S&P 500 UCITS ETF,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,80.49,80.49,80.49,80.49,0.8141282565130155,,0,USD
+LU2418815390,Multi Units Luxembourg SICAV - Lyxor US 10Y Inflation Breakeven UCITS ETF -Monthly Hedged to GBP- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,121.8,121.8,121.8,121.8,0.21392134276780558,,0,GBP
+LU2468111484,Partners Group Direct Equity V (EUR) S.C.A. SICAV-RAIF,LUXSE,Finance,Investment Managers,1018.4,1046.6,1018.4,1046.6,2.769049489395123,94192953.39999999,0,EUR
+LU2469335298,Amundi MSCI Pacific Ex Japan SRI Climate Paris Aligned UCITS ETF DR Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,49.57,49.57,49.57,49.57,0.5068937550689375,,0,GBP
+LU2469335371,Amundi MSCI Emerging Markets SRI Climate Paris Aligned -UCITS ETF DR- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,57.63,57.63,57.63,57.63,0.1738223535546696,,0,GBP
+LU2470620928,Amundi Global Aggregate Bond 1-5Y ESG -I13HE- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,1067.6,1067.6,1067.6,1067.6,-0.2056459151243266,,0,EUR
+LU2523865728,Xtrackers II Eurozone Government Bond 7-10 UCITS ETF -1D Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,7.511,7.511,7.511,7.511,-0.5165562913907246,,0,GBP
+LU2523865991,Xtrackers II Eurozone Government Bond 7-10 UCITS ETF 2C Hedged- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,9.176,9.176,9.176,9.176,-0.5095955762767059,,0,USD
+LU2523866023,Xtrackers II Eurozone Government Bond UCITS ETF -2D Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,6.366,6.366,6.366,6.366,-0.4534792806880362,,0,GBP
+LU2523866296,Xtrackers II Germany Government Bond UCITS ETF -2D-GBP Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,5.848,5.848,5.848,5.848,-0.42567682615359026,,0,GBP
+LU2523866379,Xtrackers II Germany Government Bond UCITS ETF 2C-USD Hedged- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,6.986,6.986,6.986,6.986,-0.4275940706955566,,0,USD
+LU2573967036,Multi Units LU - Amundi MSCI Emerging Markets II,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,77.3,77.3,77.3,77.3,0.0906383529716343,,0,USD
+LU2606231335,Xtrackers II Eurozone Government Bond 3-5 UCITS ETF -2C - USD Hedged- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,9.889,9.889,9.889,9.889,-0.27228721258573035,,0,USD
+LU2606231418,Xtrackers II Eurozone Government Bond 3-5 UCITS ETF 2D GBP Hedged Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,8.899,8.899,8.899,8.899,-0.2577897332436837,,0,GBP
+LU2610432036,Xtrackers II US Treasuries UCITS ETF 2C - GBP Hedged- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,9.28,9.28,9.28,9.28,-0.6636694497966299,,0,GBP
+LU2621112452,Amundi Core USD Corporate Bond -DR- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.292,10.292,10.292,10.292,-0.7713073659853459,,0,GBP
 LU2643319515,Partners Group Secondary VIII (EUR) S.C.A. SICAV-RAIF,LUXSE,,,1132.6,1158.4,1132.6,1158.4,2.277944552357424,,0,EUR
-LU2668197069,Amundi Index Solutions - Amundi MSCI Japan ESG Broad Transition UCITS ETF GBP DIST,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,13.768,13.768,13.768,13.768,1.4591009579955814,,0,GBP
-LU2755521270,Xtrackers SICAV - Xtrackers MSCI Pacific ex Japan Screened UCITS ETF-1D- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,11.114,11.208,11.114,11.208,0.8457800971747294,,0,USD
-LU2780871237,Amundi Global Corporate Bond 1-5Y Highest Rated ESG Shs -UCITS ETF Hedge- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,20.665,20.665,20.665,20.665,-0.024189646831168636,,0,GBP
-LU2825557270,Alpha Ucits SICAV - Fair Oaks AAA CLO Fund Capitalisation -ETF H-,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.896,10.896,10.896,10.896,0.01835872957591948,,0,GBP
-LU2873560564,Amundi Core Stoxx Europe 600 -UCITS ETF HEDGED- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,26.51,27.235,26.51,27.235,0.9825732295142773,,0,USD
-LU2880762195,Sustainable Development Bank Bonds 5-10 Index Fund,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,100.42,100.42,100.02,100.02,-0.3983270264887529,,0,GBP
-LU2891727930,Amundi Euro Government Bond 25+Y UCITS ETF USD HEDGED Acc Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,9.121,9.121,9.121,9.121,0.07680491551458934,,0,USD
-LU2891728078,Amundi Index Solutions SICAV - Amundi Euro Government Bond 25+Y -UCITS ETF- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,8.876,8.876,8.876,8.876,0.06764374295377934,,0,GBP
-LU2898088500,Ossiam Serenity Euro UCITS ETF,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,105.16,105.18,105.16,105.18,0.01901863826550992,,0,EUR
-LU2924154193,AMUNDI INDEX SOLUTIONS SICAV - AMUNDI GLOBAL CORPORATE BOND -UCITS ETF (hedged)-GBP- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,984.8,984.8,983.4,983.4,-0.1421608448415899,,0,GBP
-LU2932780914,Amundi S&P Eurozone Climate Paris Aligned Ucits ETF Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,26.58,26.71,26.58,26.71,1.193407842394398,,0,EUR
-LU2977964027,Amundi Index Solution SICAV - Amundi Global Treasury Bond -Ucits ETF Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.132,10.132,10.132,10.132,-0.09859988168013989,,0,GBP
-LU2977996904,Amundi Index Solutions - Prime Glb Govt Bond UCITS ETF Hedge- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.156,10.156,10.14,10.14,-0.15754233950374175,,0,GBP
-LU2977997118,Amundi Index Solutions SICAV - Amundi Core EUR Corporate Bond UCITS ETF Hedged- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.552,10.556,10.552,10.556,0.13280212483399115,,0,USD
-LU2977997209,Amundi Index Solutions SICAV - Amundi Core EUR Corporate Bond UCITS ETF Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.376,10.38,10.376,10.38,0.13505691684353774,,0,GBP
-LU3003217554,Xtrackers II Eurozone Government Bond 1-3 UCITS ETF -2C - USD Hedged- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.154,10.162,10.154,10.162,0.07878668505023532,,0,USD
-LU3003217638,Xtrackers II Eurozone Government Bond 1-3 UCITS ETF -2D - GBP Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,7.646,7.652,7.646,7.652,0.07847240387130823,,0,GBP
-LU3003217711,Xtrackers II Eurozone Government Bond 5-7 UCITS ETF -2C USD Hedged- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.104,10.122,10.104,10.122,0.17814726840855785,,0,USD
-LU3003217984,Xtrackers II Eurozone Government Bond 5-7 UCITS ETF -1D GBP Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,7.64,7.654,7.64,7.654,0.1832460732984324,,0,GBP
-LU3003218107,Xtrackers II Australia Government Bond UCITS ETF -3C USD Hedged- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,6.017,6.017,6.008,6.008,-0.14957620076450623,,0,USD
-LU3003218362,Xtrackers II Australia Government Bond UCITS ETF -ID GBP Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,4.464,4.464,4.457,4.457,-0.15681003584230646,,0,GBP
-LU3003218792,Xtrackers II JAPAN GOVERNMENT BOND UCITS ETF -3C USD Hedged- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,8.567,8.571,8.567,8.571,0.0466907902416197,,0,USD
-LU3003218958,Xtrackers II JAPAN GOVERNMENT BOND UCITS ETF -2D GBP Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,6.465,6.468,6.465,6.468,0.04640371229698552,,0,GBP
-LU3019781460,Multi Units Luxembourg SICAV - Amundi Core UK Government Bond Capitalisation UCITS ETF Hedged,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.378,10.378,10.362,10.362,-0.0964134207481661,,0,USD
-LU3122198321,Amundi Core Gbp Corporate Bond UCITS ETF Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,5.0,5.0,5.0,5.0,-0.05996402158705004,,0,GBP
-LU3206575048,Multi Units Luxembourg SICAV - Amundi Core EUR High Yield Bond -UCITS ETF GBP Hedged- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,5.078,5.081,5.078,5.081,0.05907837731390534,,0,GBP
-LU3254330601,Amundi Index Solutions SICAV - Amundi Global ex-US Government Bond -UCITS ETF Hedged-USD- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,5.038,5.052,5.038,5.052,0.059417706476514655,,0,USD
-LU3307281595,Amundi USD Emerging Markets Government Bond hs -UCITS ETF GBP Hedged- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,4.85,4.8905,4.85,4.8905,0.835051546391766,,0,GBP
-LU3338795811,Amundi Singapore Straits Timess Shs -UCITS ETF- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,4.9915,4.9915,4.945,4.945,,,0,SGD
-LU3363374961,Xtrackers II Global Government Bond 0-5 UCITS ETF,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,26.03,26.03,26.01,26.01,-0.07683442182097415,,0,USD
-LU3363375000,Xtrackers II SICAV -Xtrackers II Global Government Bond 0-5 UCITS ETF -2D GBP Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,25.985,25.985,25.98,25.98,-0.019241870309790285,,0,GBP
-LU3370249040,Xtrackers SICAV - Xtrackers Bloomberg Commodity Swap UCITS ETF -3C Hedged- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,6.446,6.535,6.446,6.535,1.3807012100527525,,0,GBP
+LU2668197069,Amundi Index Solutions - Amundi MSCI Japan ESG Broad Transition UCITS ETF GBP DIST,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,14.1,14.1,14.1,14.1,0.27023183046508503,,0,GBP
+LU2755521270,Xtrackers SICAV - Xtrackers MSCI Pacific ex Japan Screened UCITS ETF-1D- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,11.366,11.366,11.366,11.366,0.7445488388583552,,0,USD
+LU2780871237,Amundi Global Corporate Bond 1-5Y Highest Rated ESG Shs -UCITS ETF Hedge- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,20.615,20.615,20.615,20.615,-0.2419549963706785,,0,GBP
+LU2825557270,Alpha Ucits SICAV - Fair Oaks AAA CLO Fund Capitalisation -ETF H-,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.894,10.894,10.894,10.894,0.0,,0,GBP
+LU2873560564,Amundi Core Stoxx Europe 600 -UCITS ETF HEDGED- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,27.455,27.455,27.455,27.455,0.7892804698972096,,0,USD
+LU2880762195,Sustainable Development Bank Bonds 5-10 Index Fund,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,99.27,99.27,99.27,99.27,-0.720072007200719,,0,GBP
+LU2891727930,Amundi Euro Government Bond 25+Y UCITS ETF USD HEDGED Acc Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,9.047,9.047,9.047,9.047,-1.0932546190007613,,0,USD
+LU2891728078,Amundi Index Solutions SICAV - Amundi Euro Government Bond 25+Y -UCITS ETF- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,8.805,8.805,8.805,8.805,-1.1007525553184403,,0,GBP
+LU2898088500,Ossiam Serenity Euro UCITS ETF,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,105.2,105.2,105.2,105.2,0.0,,0,EUR
+LU2924154193,AMUNDI INDEX SOLUTIONS SICAV - AMUNDI GLOBAL CORPORATE BOND -UCITS ETF (hedged)-GBP- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,980.3,980.3,980.3,980.3,-0.5074596569572719,,0,GBP
+LU2932780914,Amundi S&P Eurozone Climate Paris Aligned Ucits ETF Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,26.935,26.935,26.935,26.935,0.861261935967049,,0,EUR
+LU2977964027,Amundi Index Solution SICAV - Amundi Global Treasury Bond -Ucits ETF Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.102,10.102,10.102,10.102,-0.33543804262035243,,0,GBP
+LU2977996904,Amundi Index Solutions - Prime Glb Govt Bond UCITS ETF Hedge- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.094,10.094,10.094,10.094,-0.4929022082018997,,0,GBP
+LU2977997118,Amundi Index Solutions SICAV - Amundi Core EUR Corporate Bond UCITS ETF Hedged- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.542,10.542,10.542,10.542,-0.24602573807721234,,0,USD
+LU2977997209,Amundi Index Solutions SICAV - Amundi Core EUR Corporate Bond UCITS ETF Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.368,10.368,10.368,10.368,-0.23094688221708173,,0,GBP
+LU3003217554,Xtrackers II Eurozone Government Bond 1-3 UCITS ETF -2C - USD Hedged- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.154,10.154,10.154,10.154,-0.11804052724769284,,0,USD
+LU3003217638,Xtrackers II Eurozone Government Bond 1-3 UCITS ETF -2D - GBP Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,7.647,7.647,7.647,7.647,-0.11755485893416213,,0,GBP
+LU3003217711,Xtrackers II Eurozone Government Bond 5-7 UCITS ETF -2C USD Hedged- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.1,10.1,10.1,10.1,-0.39447731755424975,,0,USD
+LU3003217984,Xtrackers II Eurozone Government Bond 5-7 UCITS ETF -1D GBP Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,7.637,7.637,7.637,7.637,-0.40427751695358094,,0,GBP
+LU3003218107,Xtrackers II Australia Government Bond UCITS ETF -3C USD Hedged- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,6.009,6.009,6.009,6.009,0.033294489761955516,,0,USD
+LU3003218362,Xtrackers II Australia Government Bond UCITS ETF -ID GBP Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,4.4585,4.4585,4.4585,4.4585,0.03365492483733581,,0,GBP
+LU3003218792,Xtrackers II JAPAN GOVERNMENT BOND UCITS ETF -3C USD Hedged- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,8.563,8.563,8.563,8.563,-0.0466907902416197,,0,USD
+LU3003218958,Xtrackers II JAPAN GOVERNMENT BOND UCITS ETF -2D GBP Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,6.463,6.463,6.463,6.463,-0.04639653572533427,,0,GBP
+LU3019781460,Multi Units Luxembourg SICAV - Amundi Core UK Government Bond Capitalisation UCITS ETF Hedged,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,10.31,10.31,10.31,10.31,-0.5018336228527273,,0,USD
+LU3122198321,Amundi Core Gbp Corporate Bond UCITS ETF Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,4.982,4.982,4.982,4.982,-0.3599999999999959,,0,GBP
+LU3206575048,Multi Units Luxembourg SICAV - Amundi Core EUR High Yield Bond -UCITS ETF GBP Hedged- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,5.091,5.091,5.091,5.091,0.07863180656576466,,0,GBP
+LU3254330601,Amundi Index Solutions SICAV - Amundi Global ex-US Government Bond -UCITS ETF Hedged-USD- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,5.037,5.037,5.037,5.037,-0.37579113924050883,,0,USD
+LU3307281595,Amundi USD Emerging Markets Government Bond hs -UCITS ETF GBP Hedged- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,4.8605,4.8605,4.8605,4.8605,-0.6032719836400744,,0,GBP
+LU3363374961,Xtrackers II Global Government Bond 0-5 UCITS ETF,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,25.925,25.925,25.925,25.925,-0.1732768579129694,,0,USD
+LU3363375000,Xtrackers II SICAV -Xtrackers II Global Government Bond 0-5 UCITS ETF -2D GBP Hedged- Distribution,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,25.945,25.945,25.945,25.945,-0.1347190146266364,,0,GBP
+LU3370249040,Xtrackers SICAV - Xtrackers Bloomberg Commodity Swap UCITS ETF -3C Hedged- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,6.603,6.603,6.603,6.603,1.4441542479643479,,0,GBP
 LU3372001761,Janus Henderson Global AAA CLO Passive Core UCITS ETF Shs -GBP Hedged Acc- Capitalisation,LUXSE,,,10.0,10.0,10.0,10.0,,,0,GBP
-LU3375309740,Multi Units Luxembourg SICAV - Amundi Smart Overnight Return -UCITS ETF Hedged- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,5.024,5.024,5.024,5.024,0.0,,0,SGD
-LU3454368989,Amundi US TIPS Ultrashort UCITS ETF,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,4007.0,4008.5,4007.0,4008.5,0.03743448964312453,,0,MXN
-LU3469350816,Multi Units Luxembourg SICAV - Amundi MSCI Pacific Ex Japan. -UCITS ETF- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,4.7225,4.844,4.7225,4.844,0.864133263925041,,0,USD
-LXMPR,Luxempart S.A.,LUXSE,Finance,Financial Conglomerates,71.0,71.0,71.0,71.0,-0.6993006993006993,1442428029.0,1,EUR
-MHNDR,Mahindra & Mahindra Ltd. Sponsored GDR RegS,LUXSE,Consumer Durables,Motor Vehicles,37.2,38.0,37.2,38.0,2.1505376344085945,42223417747.07628,0,USD
-MTL,ArcelorMittal SA,LUXSE,Non-Energy Minerals,Steel,54.46,54.88,54.46,54.88,0.7712082262210828,40508038041.0,0,EUR
-ONEA,"Oneness Biotech Co., Ltd. Sponsored GDR 144A",LUXSE,Health Technology,Pharmaceuticals: Major,5.75,5.85,5.75,5.85,1.7391304347826024,504005484.54696983,0,USD
-ONES,"Oneness Biotech Co., Ltd. Sponsored GDR RegS",LUXSE,Health Technology,Pharmaceuticals: Major,5.75,5.85,5.75,5.85,1.7391304347826024,504005484.54696983,0,USD
-ORCL,CPI FIM S.A.,LUXSE,Finance,Real Estate Investment Trusts,0.74,0.74,0.71,0.71,-7.792207792207799,1012170803.0,7409,EUR
-ORIAL,Fiducial Real Estate SA,LUXSE,Finance,Real Estate Development,159.0,160.0,159.0,160.0,0.628930817610063,383826005.0,1,EUR
-OTPBK,OTP Bank Nyrt Sponsored GDR RegS,LUXSE,Finance,Major Banks,59.0,59.0,58.5,58.5,-0.847457627118644,28751275213.33348,0,USD
-PGRGS,Pegatron Corporation Sponsored GDR RegS,LUXSE,Electronic Technology,Computer Processing Hardware,12.8,13.0,12.8,13.0,1.5624999999999944,6253065508.112534,0,USD
-PHECA,PharmaEssentia Corp. Sponsored GDR 144A,LUXSE,Health Technology,Pharmaceuticals: Major,35.2,37.0,35.2,37.0,5.113636363636355,13253244766.644312,0,USD
-PHECR,PharmaEssentia Corp. Sponsored GDR RegS,LUXSE,Health Technology,Pharmaceuticals: Major,35.2,37.0,35.2,37.0,5.113636363636355,13253244766.644312,0,USD
-PNJA,Pan Jit International Inc. Sponsored GDR,LUXSE,Electronic Technology,Semiconductors,2.78,2.98,2.78,2.98,7.1942446043165535,969654470.8698891,0,USD
-PNJS,Pan Jit International Inc. Sponsored GDR RegS,LUXSE,Electronic Technology,Semiconductors,2.78,2.98,2.78,2.98,7.1942446043165535,969654470.8698891,0,USD
-PRO7,ProSiebenSat.1 Media SE,LUXSE,Consumer Services,Movies/Entertainment,2.6,2.6,2.57,2.57,-1.1538461538461635,589898584.0,0,EUR
-PSMCA,Powerchip Semiconductor Manufacturing Corp. Sponsored GDR 144A,LUXSE,Electronic Technology,Semiconductors,23.0,24.4,23.0,24.4,6.086956521739125,6589928918.97478,0,USD
-PSMCR,Powerchip Semiconductor Manufacturing Corp. Sponsored GDR RegS,LUXSE,Electronic Technology,Semiconductors,23.0,24.4,23.0,24.4,6.086956521739125,6589928918.97478,0,USD
-QUNCA,Quanta Computer Inc. Sponsored GDR 144A,LUXSE,Electronic Technology,Electronic Production Equipment,42.09,42.165,42.09,42.165,0.17818959372771617,31561254120.24355,0,USD
-QUNCP,Quanta Computer Inc. Sponsored GDR RegS,LUXSE,Electronic Technology,Electronic Production Equipment,42.0,42.2,42.0,42.2,0.476190476190483,31561254120.24355,0,USD
-REINI,Reinet Investments S.C.A.,LUXSE,Finance,Investment Managers,24.2,24.8,24.2,24.8,2.4793388429752126,4542970890.857833,0,EUR
-RELIN,Reliance Industries Ltd Sponsored GDR 144A,LUXSE,Energy Minerals,Oil Refining/Marketing,59.4,60.0,59.4,60.0,1.0101010101010124,183636618884.0467,0,USD
-ROLL,Rolinco N.V. -EUR E-,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,68.0,69.5,68.0,69.5,2.2058823529411766,3715054351.7999997,0,EUR
-RTKSM,Realtek Semiconductor Corp Sponsored GDR RegS,LUXSE,Electronic Technology,Semiconductors,91.5,91.5,89.5,89.5,-2.185792349726776,10778612646.608196,0,USD
-RTLL,RTL Group S.A.,LUXSE,Consumer Services,Broadcasting,28.8,28.8,28.8,28.8,0.0,4456592460.0,0,EUR
-SCFNS,Socfinasia S.A.,LUXSE,Process Industries,Agricultural Commodities/Milling,24.8,25.0,24.8,25.0,0.0,489856482.0,2255,EUR
-SEINV,Paisalo Digital Ltd. Sponsored GDR RegS,LUXSE,Finance,Finance/Rental/Leasing,3.1,3.18,3.1,3.18,2.5806451612903247,670555657.3440965,0,USD
+LU3375309740,Multi Units Luxembourg SICAV - Amundi Smart Overnight Return -UCITS ETF Hedged- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,5.025,5.025,5.025,5.025,0.0,,0,SGD
+LU3454368989,Amundi Index Solutions SICAV - Amundi US TIPS Ultrashort,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,4010.0,4010.0,4010.0,4010.0,0.012470382840753212,,0,MXN
+LU3469350816,Multi Units Luxembourg SICAV - Amundi MSCI Pacific Ex Japan. -UCITS ETF- Capitalisation,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,4.9125,4.9125,4.9125,4.9125,0.7588965234334925,,0,USD
+LXMPR,Luxempart S.A.,LUXSE,Finance,Financial Conglomerates,69.0,70.0,69.0,70.0,0.0,1412167301.0,51,EUR
+MHNDR,Mahindra & Mahindra Ltd. Sponsored GDR RegS,LUXSE,Consumer Durables,Motor Vehicles,36.8,36.8,36.8,36.8,-0.5405405405405482,42334394151.05815,0,USD
+MTL,ArcelorMittal SA,LUXSE,Non-Energy Minerals,Steel,55.86,55.86,55.86,55.86,-0.6049822064057,41846900303.0,0,EUR
+ONEA,"Oneness Biotech Co., Ltd. Sponsored GDR 144A",LUXSE,Health Technology,Pharmaceuticals: Major,5.7,5.7,5.7,5.7,-2.564102564102555,515591254.75589883,0,USD
+ONES,"Oneness Biotech Co., Ltd. Sponsored GDR RegS",LUXSE,Health Technology,Pharmaceuticals: Major,5.7,5.7,5.7,5.7,-2.564102564102555,515591254.75589883,0,USD
+ORCL,CPI FIM S.A.,LUXSE,Finance,Real Estate Investment Trusts,0.71,0.71,0.71,0.71,0.0,933300345.0,0,EUR
+ORIAL,Fiducial Real Estate SA,LUXSE,Finance,Real Estate Development,159.0,159.0,158.0,158.0,-0.628930817610063,386240005.0,1,EUR
+OTPBK,OTP Bank Nyrt Sponsored GDR RegS,LUXSE,Finance,Major Banks,58.5,58.5,58.5,58.5,-0.847457627118644,28794049478.321865,0,USD
+PGRGS,Pegatron Corporation Sponsored GDR RegS,LUXSE,Electronic Technology,Computer Processing Hardware,12.8,12.8,12.8,12.8,-1.538461538461533,6425196415.62925,0,USD
+PHECA,PharmaEssentia Corp. Sponsored GDR 144A,LUXSE,Health Technology,Pharmaceuticals: Major,37.4,37.4,37.4,37.4,-2.094240837696346,14535182561.271528,0,USD
+PHECR,PharmaEssentia Corp. Sponsored GDR RegS,LUXSE,Health Technology,Pharmaceuticals: Major,37.4,37.4,37.4,37.4,-2.094240837696346,14535182561.271528,0,USD
+PNJA,Pan Jit International Inc. Sponsored GDR,LUXSE,Electronic Technology,Semiconductors,3.08,3.08,3.08,3.08,-2.531645569620255,1103825377.7299182,0,USD
+PNJS,Pan Jit International Inc. Sponsored GDR RegS,LUXSE,Electronic Technology,Semiconductors,3.08,3.08,3.08,3.08,-2.531645569620255,1103825377.7299182,0,USD
+PRO7,ProSiebenSat.1 Media SE,LUXSE,Consumer Services,Movies/Entertainment,2.676,2.676,2.676,2.676,3.320463320463332,597158889.0,0,EUR
+PSMCA,Powerchip Semiconductor Manufacturing Corp. Sponsored GDR 144A,LUXSE,Electronic Technology,Semiconductors,24.0,24.0,24.0,24.0,-4.0,7257401315.014284,0,USD
+PSMCR,Powerchip Semiconductor Manufacturing Corp. Sponsored GDR RegS,LUXSE,Electronic Technology,Semiconductors,24.0,24.0,24.0,24.0,-4.0,7257401315.014284,0,USD
+QUNCA,Quanta Computer Inc. Sponsored GDR 144A,LUXSE,Electronic Technology,Electronic Production Equipment,41.45,41.45,41.45,41.45,-1.2625059552167557,31694967293.16077,0,USD
+QUNCP,Quanta Computer Inc. Sponsored GDR RegS,LUXSE,Electronic Technology,Electronic Production Equipment,41.4,41.4,41.4,41.4,-1.428571428571432,31694967293.16077,0,USD
+REINI,Reinet Investments S.C.A.,LUXSE,Finance,Investment Managers,25.0,25.0,25.0,25.0,0.0,4644281473.148421,0,EUR
+RELIN,Reliance Industries Ltd Sponsored GDR 144A,LUXSE,Energy Minerals,Oil Refining/Marketing,58.0,58.0,58.0,58.0,-2.0270270270270316,184548791608.217,0,USD
+ROLL,Rolinco N.V. -EUR E-,LUXSE,Miscellaneous,Investment Trusts/Mutual Funds,71.5,71.5,71.5,71.5,1.4184397163120568,3863044904.4,0,EUR
+RTKSM,Realtek Semiconductor Corp Sponsored GDR RegS,LUXSE,Electronic Technology,Semiconductors,88.5,88.5,88.5,88.5,0.0,10522634595.792286,0,USD
+RTLL,RTL Group S.A.,LUXSE,Consumer Services,Broadcasting,30.3,30.3,29.75,29.75,2.9411764705882404,4479804116.0,75,EUR
+SCFNS,Socfinasia S.A.,LUXSE,Process Industries,Agricultural Commodities/Milling,23.4,23.4,23.2,23.2,0.0,454586830.0,250,EUR
+SEINV,Paisalo Digital Ltd. Sponsored GDR RegS,LUXSE,Finance,Finance/Rental/Leasing,3.14,3.14,3.14,3.14,-0.6329113924050638,681331907.431518,0,USD
 SEO,Societe Electrique de l'Our Preference Registered Shs,LUXSE,Utilities,Electric Utilities,111.0,111.0,106.0,106.0,0.0,23006315.0,11,EUR
-SESGL,SES SA FDR (Class A),LUXSE,Communications,Specialty Telecommunications,4.188,4.462,4.188,4.462,-0.8884940026654828,1658503181.0,210,EUR
-SIAMS,Sino-American Silicon Products Inc. Sponsored GDR,LUXSE,Electronic Technology,Semiconductors,4.28,4.52,4.28,4.52,5.607476635514002,2512703216.265932,0,USD
-SMSDI,"Samsung SDI Co., Ltd Sponsored GDR 144A",LUXSE,Producer Manufacturing,Electrical Products,83.6,87.0,83.6,87.0,4.066985645933022,24003782386.42827,0,USD
-SOFAF,Socfinaf S.A.,LUXSE,Finance,Investment Managers,20.6,21.0,20.4,20.8,0.9708737864077635,367796495.0,6405,EUR
-STHPT,Southern Petrochemical Industries Corporation Limited Sponsored GDR 144A,LUXSE,Process Industries,Chemicals: Agricultural,3.26,3.26,3.22,3.22,-1.2269938650306624,120888758.04487309,0,USD
-SYNEX,Synnex Technology International Corp. Sponsored GDR RegS,LUXSE,Distribution Services,Electronics Distributors,8.8,8.95,8.8,8.95,1.7045454545454382,3353478014.555657,0,USD
-TAICA,TCC Group Holdings Co Ltd. GDR 144A,LUXSE,Non-Energy Minerals,Construction Materials,3.8,3.88,3.8,3.88,2.105263157894739,5224532546.061209,0,USD
-TAICS,TCC Group Holdings Co Ltd. GDR Reg S,LUXSE,Non-Energy Minerals,Construction Materials,3.8,3.88,3.8,3.88,2.105263157894739,5224532546.061209,0,USD
-TNGHS,Tung Ho Steel Enterprise Corp. Sponsored GDR 144A,LUXSE,Non-Energy Minerals,Steel,24.8,24.8,24.8,24.8,0.0,1658213673.5613835,0,USD
-TSCSA,"TS Financial Holding Co., Ltd. GDR",LUXSE,Finance,Financial Conglomerates,16.8,16.9,16.8,16.9,0.5952380952380826,24134613447.20727,0,USD
-TSCSS,"TS Financial Holding Co., Ltd. Sponsored GDR",LUXSE,Finance,Financial Conglomerates,16.8,16.9,16.8,16.9,0.5952380952380826,24134613447.20727,0,USD
-TTSTE,Tata Steel Limited Sponsored GDR,LUXSE,Non-Energy Minerals,Steel,17.6,17.9,17.6,17.9,1.7045454545454382,20144059525.829357,0,USD
-ULC14,UltraTech Cement Limited Sponsored GDR 144A,LUXSE,Non-Energy Minerals,Construction Materials,135.0,139.0,135.0,139.0,2.9629629629629632,36346953144.04404,0,USD
-ULCL1,UltraTech Cement Limited Sponsored GDR RegS,LUXSE,Non-Energy Minerals,Construction Materials,135.0,139.0,135.0,139.0,2.9629629629629632,36346953144.04404,0,USD
-UNIMA,Unimicron Technology Corp. GDS,LUXSE,Electronic Technology,Electronic Components,19.56,21.575,19.56,21.575,10.301635991820044,28876905391.057854,0,USD
-UNIMS,Unimicron Technology Corp. Sponsored GDR,LUXSE,Electronic Technology,Electronic Components,19.56,21.575,19.56,21.575,10.301635991820044,28876905391.057854,0,USD
-UREEN,"United Renewable Energy Co., Ltd. Sponsored GDR RegS",LUXSE,Electronic Technology,Semiconductors,2.18,2.4,2.18,2.4,10.091743119266043,650968162.8498645,0,USD
-US0070261070,Aditya Birla Capital Ltd. Sponsored GDR,LUXSE,Finance,Multi-Line Insurance,4.42,4.62,4.42,4.62,4.524886877828059,11044206782.506882,0,USD
-US30733T1079,Far Eastern International Bank Sponsored GDR 144A,LUXSE,Finance,Major Banks,7.35,7.35,7.35,7.35,0.0,1656609598.506111,0,USD
-US30733T2069,Far Eastern International Bank Sponsored GDR RegS,LUXSE,Finance,Major Banks,7.35,7.35,7.35,7.35,0.0,1656609598.506111,0,USD
-US3595153012,"Fubon Financial Holding Co., Ltd. Sponsored GDR 144A",LUXSE,Finance,Multi-Line Insurance,42.4,42.8,42.4,42.8,0.943396226415091,54307659725.52829,0,USD
-US3595154002,"Fubon Financial Holding Co., Ltd. Sponsored GDR RegS",LUXSE,Finance,Multi-Line Insurance,42.4,42.8,42.4,42.8,0.943396226415091,54307659725.52829,0,USD
-US6990021015,"Parade Technologies, Ltd. Sponsored GDR 144A",LUXSE,Electronic Technology,Semiconductors,11.7,11.7,11.7,11.7,0.0,839944712.408891,0,USD
-US6990022005,"Parade Technologies, Ltd. Sponsored GDR RegS",LUXSE,Electronic Technology,Semiconductors,11.7,11.7,11.7,11.7,0.0,839944712.408891,0,USD
-USHMA,Usha Martin Limited Sponsored GDR RegS,LUXSE,Producer Manufacturing,Metal Fabrication,25.0,25.0,24.6,24.6,-1.5999999999999945,1391784213.2852056,0,USD
-VIATC,"VIA Technologies, Inc. Sponsored GDR",LUXSE,Electronic Technology,Semiconductors,6.95,7.45,6.95,7.45,7.194244604316546,684119824.9567398,0,USD
-VLCN,Velcan Holdings SA,LUXSE,Utilities,Electric Utilities,13.7,13.7,13.7,13.7,-1.438848920863317,73084407.0,1200,EUR
-WICOA,Wiwynn Corporation Sponsored GDR 144A,LUXSE,Technology Services,Data Processing Services,50.5,52.5,50.5,52.5,3.9603960396039604,25908125704.193794,0,USD
-WICOS,Wiwynn Corporation Sponsored GDR RegS,LUXSE,Technology Services,Data Processing Services,50.5,52.5,50.5,52.5,3.9603960396039604,25908125704.19379,0,USD
-WLSR1,Walsin Lihwa Corporation Sponsored GDR 144A,LUXSE,Producer Manufacturing,Electrical Products,8.75,9.2,8.75,9.2,5.142857142857134,3552708434.4670324,0,USD
-WLSRS,Walsin Lihwa Corporation Sponsored GDR RegS,LUXSE,Producer Manufacturing,Electrical Products,8.75,9.2,8.75,9.2,5.142857142857134,3552708434.4670324,0,USD
-WSTRA,Wistron Corporation Sponsored GDR 144A,LUXSE,Electronic Technology,Computer Processing Hardware,49.0,51.0,49.0,51.0,4.081632653061225,15123760897.152647,0,USD
-WSTRN,Wistron Corporation Sponsored GDR RegS,LUXSE,Electronic Technology,Computer Processing Hardware,49.0,51.0,49.0,51.0,4.081632653061225,15123760897.152647,0,USD
-WTMA,"WT Microelectronics Co., Ltd. Sponsored GDR",LUXSE,Distribution Services,Electronics Distributors,26.2,26.6,26.2,26.6,1.5267175572519165,6439305814.689438,0,USD
-WTMS,"WT Microelectronics Co., Ltd. Shs Sponsored Global Depositary Share Repr 5 Shs",LUXSE,Distribution Services,Electronics Distributors,26.2,26.6,26.2,26.6,1.5267175572519165,6439305814.689438,0,USD
-XS3183927816,BarBaEu 27,LUXSE,,,101.54,102.25,101.54,102.25,0.6992318298207542,,0,USD
-XS3237133247,Merrill Lynch B.V. 21-JUL-2033,LUXSE,,,95.55,95.55,95.5,95.5,-0.052328623757192216,,0,EUR
-YAGEA,Yageo Corporation Unsponsored GDR 144A,LUXSE,Electronic Technology,Electronic Production Equipment,52.0,56.5,52.0,56.5,8.653846153846153,19615011028.946655,0,USD
-YAGEO,Yageo Corporation Sponsored GDR,LUXSE,Electronic Technology,Electronic Production Equipment,52.0,56.5,52.0,56.5,8.653846153846153,19615011028.946655,0,USD
+SESGL,SES SA FDR (Class A),LUXSE,Communications,Specialty Telecommunications,4.55,4.692,4.55,4.692,4.872597228430934,1657029718.0,3700,EUR
+SIAMS,Sino-American Silicon Products Inc. Sponsored GDR,LUXSE,Electronic Technology,Semiconductors,4.5,4.5,4.5,4.5,-3.84615384615384,2761157581.096157,0,USD
+SMSDI,"Samsung SDI Co., Ltd Sponsored GDR 144A",LUXSE,Producer Manufacturing,Electrical Products,87.0,87.0,87.0,87.0,-1.8058690744920929,25490320463.102764,0,USD
+SOFAF,Socfinaf S.A.,LUXSE,Finance,Investment Managers,21.0,21.2,20.2,21.2,0.952380952380949,374938168.0,8891,EUR
+STHPT,Southern Petrochemical Industries Corporation Limited Sponsored GDR 144A,LUXSE,Process Industries,Chemicals: Agricultural,3.18,3.18,3.18,3.18,-1.8518518518518534,121078685.19770952,0,USD
+SYNEX,Synnex Technology International Corp. Sponsored GDR RegS,LUXSE,Distribution Services,Electronics Distributors,8.75,8.75,8.75,8.75,0.0,3367299511.0128694,0,USD
+TAICA,TCC Group Holdings Co Ltd. GDR 144A,LUXSE,Non-Energy Minerals,Construction Materials,3.8,3.8,3.8,3.8,-1.0416666666666676,5327775866.121334,0,USD
+TAICS,TCC Group Holdings Co Ltd. GDR Reg S,LUXSE,Non-Energy Minerals,Construction Materials,3.8,3.8,3.8,3.8,-1.0416666666666676,5327775866.121334,0,USD
+TNGHS,Tung Ho Steel Enterprise Corp. Sponsored GDR 144A,LUXSE,Non-Energy Minerals,Steel,25.4,25.4,25.4,25.4,-1.5503875968992331,1735526628.517285,0,USD
+TSCSA,"TS Financial Holding Co., Ltd. GDR",LUXSE,Finance,Financial Conglomerates,16.4,16.4,16.4,16.4,-1.796407185628747,24087442422.75039,0,USD
+TSCSS,"TS Financial Holding Co., Ltd. Sponsored GDR",LUXSE,Finance,Financial Conglomerates,16.4,16.4,16.4,16.4,-1.796407185628747,24087442422.75039,0,USD
+TTSTE,Tata Steel Limited Sponsored GDR,LUXSE,Non-Energy Minerals,Steel,17.3,17.3,17.3,17.3,-1.7045454545454586,20280048176.844467,0,USD
+ULC14,UltraTech Cement Limited Sponsored GDR 144A,LUXSE,Non-Energy Minerals,Construction Materials,134.0,134.0,134.0,134.0,-1.4705882352941175,37001754217.67446,0,USD
+ULCL1,UltraTech Cement Limited Sponsored GDR RegS,LUXSE,Non-Energy Minerals,Construction Materials,134.0,134.0,134.0,134.0,-1.4705882352941175,37001754217.67446,0,USD
+UNIMA,Unimicron Technology Corp. GDS,LUXSE,Electronic Technology,Electronic Components,23.005,23.005,23.005,23.005,-2.9938857263335477,35249655917.06471,0,USD
+UNIMS,Unimicron Technology Corp. Sponsored GDR,LUXSE,Electronic Technology,Electronic Components,23.005,23.005,23.005,23.005,-2.9938857263335477,35249655917.06471,0,USD
+UREEN,"United Renewable Energy Co., Ltd. Sponsored GDR RegS",LUXSE,Electronic Technology,Semiconductors,2.4,2.4,2.4,2.4,3.448275862068969,695935611.0676892,0,USD
+US0070261070,Aditya Birla Capital Ltd. Sponsored GDR,LUXSE,Finance,Multi-Line Insurance,4.44,4.44,4.44,4.44,-2.6315789473684044,11506028163.297617,0,USD
+US30733T1079,Far Eastern International Bank Sponsored GDR 144A,LUXSE,Finance,Major Banks,7.25,7.25,7.25,7.25,-1.3605442176870701,1665769896.2440102,0,USD
+US30733T2069,Far Eastern International Bank Sponsored GDR RegS,LUXSE,Finance,Major Banks,7.25,7.25,7.25,7.25,-1.3605442176870701,1665769896.2440102,0,USD
+US3595153012,"Fubon Financial Holding Co., Ltd. Sponsored GDR 144A",LUXSE,Finance,Multi-Line Insurance,41.8,41.8,41.8,41.8,-1.8779342723004795,55029439955.4417,0,USD
+US3595154002,"Fubon Financial Holding Co., Ltd. Sponsored GDR RegS",LUXSE,Finance,Multi-Line Insurance,41.8,41.8,41.8,41.8,-1.8779342723004795,55029439955.4417,0,USD
+US6990021015,"Parade Technologies, Ltd. Sponsored GDR 144A",LUXSE,Electronic Technology,Semiconductors,11.7,11.7,11.7,11.7,-0.847457627118656,852467717.6643727,0,USD
+US6990022005,"Parade Technologies, Ltd. Sponsored GDR RegS",LUXSE,Electronic Technology,Semiconductors,11.7,11.7,11.7,11.7,-0.847457627118656,852467717.6643727,0,USD
+USHMA,Usha Martin Limited Sponsored GDR RegS,LUXSE,Producer Manufacturing,Metal Fabrication,24.2,24.2,24.2,24.2,-1.62601626016261,1387520853.7877066,0,USD
+VIATC,"VIA Technologies, Inc. Sponsored GDR",LUXSE,Electronic Technology,Semiconductors,7.45,7.45,7.45,7.45,-1.3245033112582734,743994847.5741997,0,USD
+VLCN,Velcan Holdings SA,LUXSE,Utilities,Electric Utilities,14.0,14.0,14.0,14.0,2.1897810218978155,72032834.0,0,EUR
+WICOA,Wiwynn Corporation Sponsored GDR 144A,LUXSE,Technology Services,Data Processing Services,47.2,47.2,47.2,47.2,-6.53465346534653,26002393640.875767,0,USD
+WICOS,Wiwynn Corporation Sponsored GDR RegS,LUXSE,Technology Services,Data Processing Services,47.2,47.2,47.2,47.2,-6.53465346534653,26002393640.875767,0,USD
+WLSR1,Walsin Lihwa Corporation Sponsored GDR 144A,LUXSE,Producer Manufacturing,Electrical Products,9.05,9.05,9.05,9.05,-2.6881720430107525,3791561769.6280847,0,USD
+WLSRS,Walsin Lihwa Corporation Sponsored GDR RegS,LUXSE,Producer Manufacturing,Electrical Products,9.05,9.05,9.05,9.05,-2.6881720430107525,3791561769.6280847,0,USD
+WSTRA,Wistron Corporation Sponsored GDR 144A,LUXSE,Electronic Technology,Computer Processing Hardware,50.0,50.0,50.0,50.0,-0.9900990099009901,15741531234.951725,0,USD
+WSTRN,Wistron Corporation Sponsored GDR RegS,LUXSE,Electronic Technology,Computer Processing Hardware,50.0,50.0,50.0,50.0,-0.9900990099009901,15741531234.951725,0,USD
+WTMA,"WT Microelectronics Co., Ltd. Sponsored GDR",LUXSE,Distribution Services,Electronics Distributors,25.8,25.8,25.8,25.8,-2.272727272727265,6558040515.323828,0,USD
+WTMS,"WT Microelectronics Co., Ltd. Shs Sponsored Global Depositary Share Repr 5 Shs",LUXSE,Distribution Services,Electronics Distributors,25.8,25.8,25.8,25.8,-2.272727272727265,6558040515.323828,0,USD
+XS3183927816,BarBaEu 27,LUXSE,,,103.37,103.37,103.37,103.37,0.4372328021764505,,0,USD
+XS3237133247,Merrill Lynch B.V. 21-JUL-2033,LUXSE,,,92.47,92.47,92.47,92.47,-0.5378078950198989,,0,EUR
+YAGEA,Yageo Corporation Unsponsored GDR 144A,LUXSE,Electronic Technology,Electronic Production Equipment,56.5,56.5,56.5,56.5,-4.23728813559322,22280595557.519714,0,USD
+YAGEO,Yageo Corporation Sponsored GDR,LUXSE,Electronic Technology,Electronic Production Equipment,56.5,56.5,56.5,56.5,-4.23728813559322,22280595557.519714,0,USD
