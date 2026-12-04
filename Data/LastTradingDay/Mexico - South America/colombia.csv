@@ -1,11 +1,11 @@
 symbol,description,exchange,sector,industry,open,high,low,Close,Change%,MarketCap,Volume,Currency
-4BRZ,iShares MSCI Brazil UCITS ETF (DE),BVC,Miscellaneous,Investment Trusts/Mutual Funds,163940.0,163940.0,163940.0,163940.0,0.0,,0,COP
-AAPL,Apple Inc.,BVC,Electronic Technology,Telecommunications Equipment,1232560.0,1232560.0,1216680.0,1216680.0,0.0,1.7647298699557094e+16,0,COP
-AGUASACO,Aguas Andinas SA Class A,BVC,Utilities,Water Utilities,1135.0,1135.0,1135.0,1135.0,0.0,6531314495236.245,0,COP
-ALICORC1CO,Alicorp SAA,BVC,Consumer Non-Durables,Food: Major Diversified,13340.0,13340.0,13340.0,13340.0,0.0,7687169457049.24,0,COP
-AMZN,"Amazon.com, Inc.",BVC,Retail Trade,Internet Retail,902500.0,914460.0,902500.0,909000.0,-0.6557377049180327,9820499183695502.0,57,COP
-ANDINABCO,Embotelladora Andina S.A. Pfd B,BVC,Consumer Non-Durables,Beverages: Non-Alcoholic,16140.0,16140.0,16140.0,16140.0,0.0,13935074738115.83,0,COP
-ARACO,"Aclara Resources, Inc.",BVC,Non-Energy Minerals,Other Metals/Minerals,5910.0,5910.0,5910.0,5910.0,0.0,1386782762358.8235,0,COP
+4BRZ,iShares MSCI Brazil UCITS ETF (DE),BVC,Miscellaneous,Investment Trusts/Mutual Funds,163940.0,163940.0,163940.0,163940.0,0.0,,7,COP
+AAPL,Apple Inc.,BVC,Electronic Technology,Telecommunications Equipment,1216680.0,1216680.0,1216680.0,1216680.0,0.0,1.7810909154586572e+16,4,COP
+AGUASACO,Aguas Andinas SA Class A,BVC,Utilities,Water Utilities,1135.0,1135.0,1135.0,1135.0,0.0,6685550666730.512,0,COP
+ALICORC1CO,Alicorp SAA,BVC,Consumer Non-Durables,Food: Major Diversified,13340.0,13340.0,13340.0,13340.0,0.0,7876418550032.048,0,COP
+AMZN,"Amazon.com, Inc.",BVC,Retail Trade,Internet Retail,908060.0,908060.0,889000.0,889000.0,-2.2002200220022003,9887716464992934.0,51,COP
+ANDINABCO,Embotelladora Andina S.A. Pfd B,BVC,Consumer Non-Durables,Beverages: Non-Alcoholic,16140.0,16140.0,16140.0,16140.0,0.0,14436708226093.322,0,COP
+ARACO,"Aclara Resources, Inc.",BVC,Non-Energy Minerals,Other Metals/Minerals,5910.0,5910.0,5910.0,5910.0,0.0,1412957205789.753,0,COP
 ARKFCO,ARK Blockchain & Fintech Innovation ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,135920.0,135920.0,135920.0,135920.0,0.0,,0,COP
 ARKGCO,ARK Genomic Revolution ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,152060.0,152060.0,152060.0,152060.0,0.0,,0,COP
 ARKICO,ARK Artificial Intelligence & Robotics UCITS ETF AccumUSD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,34200.0,34200.0,34200.0,34200.0,0.0,,0,COP
@@ -14,120 +14,120 @@ ARKKUCO,ARK Innovation UCITS ETF Accum Shs USD,BVC,Miscellaneous,Investment Trus
 ARKQCO,ARK Autonomous Technology & Robotics ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,360420.0,360420.0,360420.0,360420.0,0.0,,0,COP
 ARKWCO,ARK Next Generation Technology ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,477520.0,477520.0,477520.0,477520.0,0.0,,0,COP
 ARKXCO,ARK Space & Defense Innovation ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,96560.0,96560.0,96560.0,96560.0,0.0,,0,COP
-BAC,Bank of America Corp,BVC,Finance,Major Banks,170000.0,170000.0,170000.0,170000.0,0.0,1157993549280276.8,0,COP
-BAPCO,Credicorp Ltd.,BVC,Finance,Major Banks,1271300.0,1271300.0,1271300.0,1271300.0,0.0,98105821944636.69,0,COP
-BBVACOL,Banco Bilbao Vizcaya Argentaria Colombia SA Class B,BVC,Finance,Major Banks,251.0,251.0,251.0,251.0,0.0,3658806109863.0,8300,COP
-BCICO,Banco de Credito e Inversiones,BVC,Finance,Major Banks,215420.0,215420.0,215420.0,215420.0,0.0,44987849688944.12,0,COP
-BHI,BAC Holding International Corp,BVC,Finance,Regional Banks,350.0,352.0,350.0,350.0,-0.2849002849002849,15170284441406.0,1775012,COP
-BMC,Bolsa Mercantil de Colombia SA,BVC,Finance,Investment Banks/Brokers,7000.0,7000.0,7000.0,7000.0,0.0,414393222809.0,200000,COP
-BOGOTA,Banco de Bogota SA,BVC,Finance,Major Banks,36140.0,36140.0,34500.0,34620.0,-4.628099173553719,12895613772583.0,18134,COP
-BRKB,Berkshire Hathaway Inc. Class B,BVC,Finance,Property/Casualty Insurance,2013000.0,2013000.0,1851100.0,1890020.0,-5.499,4236594899851211.0,18,COP
-BSANTANDCO,Banco Santander-Chile,BVC,Finance,Regional Banks,280.0,280.0,280.0,280.0,0.0,50352281009637.72,0,COP
-BVC,Bolsa de Valores de Colombia S.A.,BVC,Finance,Investment Banks/Brokers,16100.0,16100.0,16100.0,16100.0,1.385390428211587,960953898773.0,1062,COP
-BVNCO,Compania de Minas Buenaventura SAA Sponsored ADR,BVC,Non-Energy Minerals,Precious Metals,74140.0,74140.0,74140.0,74140.0,0.0,18651245936828.65,0,COP
-C,Citigroup Inc.,BVC,Finance,Major Banks,414500.0,414500.0,414500.0,414500.0,0.12077294685990338,682528420048442.9,52,COP
-CAPCO,CAP S.A.,BVC,Non-Energy Minerals,Steel,12740.0,12740.0,12740.0,12740.0,0.0,1779802819710.2078,0,COP
-CBU0,iShares USD Treasury Bond 7-10yr UCITS ETF USD (Acc) USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,525980.0,527600.0,525980.0,527600.0,-0.49038098830629956,,0,COP
-CBU7,iShares USD Treasury Bond 3-7yr UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,494000.0,494000.0,494000.0,494000.0,-0.7633587786259541,,38,COP
-CCUCO,Compania Cervecerias Unidas S.A.,BVC,Consumer Non-Durables,Beverages: Alcoholic,17220.0,17220.0,17220.0,17220.0,0.0,6270361396498.184,0,COP
-CELSIA,Celsia SA ESP,BVC,Utilities,Electric Utilities,3940.0,3945.0,3850.0,3880.0,-1.6476552598225602,4108814295044.0,318413,COP
+BAC,Bank of America Corp,BVC,Finance,Major Banks,170000.0,170000.0,170000.0,170000.0,0.0,1157918502650176.8,5,COP
+BAPCO,Credicorp Ltd.,BVC,Finance,Major Banks,1271300.0,1271300.0,1271300.0,1271300.0,0.0,98569358070671.38,0,COP
+BBVACOL,Banco Bilbao Vizcaya Argentaria Colombia SA Class B,BVC,Finance,Major Banks,251.0,251.0,251.0,251.0,0.0,3658806109863.0,7108,COP
+BCICO,Banco de Credito e Inversiones,BVC,Finance,Major Banks,215420.0,215420.0,215420.0,215420.0,0.0,46083090330415.055,0,COP
+BHI,BAC Holding International Corp,BVC,Finance,Regional Banks,351.0,351.0,350.0,350.0,0.0,15127064257812.0,355722,COP
+BMC,Bolsa Mercantil de Colombia SA,BVC,Finance,Investment Banks/Brokers,7000.0,7000.0,7000.0,7000.0,0.0,414393222809.0,0,COP
+BOGOTA,Banco de Bogota SA,BVC,Finance,Major Banks,34520.0,35700.0,34520.0,34880.0,0.4608294930875576,12334317084961.0,6071,COP
+BRKB,Berkshire Hathaway Inc. Class B,BVC,Finance,Property/Casualty Insurance,1890060.0,2099980.0,1890040.0,2030560.0,7.4359001492047705,4314434431812721.0,19,COP
+BSANTANDCO,Banco Santander-Chile,BVC,Finance,Regional Banks,280.0,280.0,280.0,280.0,0.0,51010795329340.2,0,COP
+BVC,Bolsa de Valores de Colombia S.A.,BVC,Finance,Investment Banks/Brokers,16100.0,16100.0,16100.0,16100.0,0.0,974266862106.0,407,COP
+BVNCO,Compania de Minas Buenaventura SAA Sponsored ADR,BVC,Non-Energy Minerals,Precious Metals,74140.0,74140.0,74140.0,74140.0,0.0,19110417729029.4,0,COP
+C,Citigroup Inc.,BVC,Finance,Major Banks,414500.0,414500.0,414500.0,414500.0,0.0,687933406522968.2,0,COP
+CAPCO,CAP S.A.,BVC,Non-Energy Minerals,Steel,12740.0,12740.0,12740.0,12740.0,0.0,1791491652436.357,0,COP
+CBU0,iShares USD Treasury Bond 7-10yr UCITS ETF USD (Acc) USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,527600.0,527600.0,527600.0,527600.0,0.0,,0,COP
+CBU7,iShares USD Treasury Bond 3-7yr UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,496660.0,496660.0,496660.0,496660.0,0.5384615384615384,,190,COP
+CCUCO,Compania Cervecerias Unidas S.A.,BVC,Consumer Non-Durables,Beverages: Alcoholic,17220.0,17220.0,17220.0,17220.0,0.0,6439142393402.151,0,COP
+CELSIA,Celsia SA ESP,BVC,Utilities,Electric Utilities,3880.0,3940.0,3875.0,3915.0,0.902061855670103,4041115200195.0,125302,COP
 CEMA,iShares MSCI EM Asia UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,936240.0,936240.0,936240.0,936240.0,0.0,,0,COP
-CEMARGOS,Cementos Argos SA,BVC,Non-Energy Minerals,Construction Materials,9800.0,9800.0,9300.0,9620.0,-1.7364657814096014,11952477391357.0,1028429,COP
-CENCOMALCO,Cencosud Shopping SA,BVC,Finance,Real Estate Development,7230.0,7230.0,7230.0,7230.0,0.0,12384688495063.754,0,COP
-CENCOSUDCO,Cencosud S.A.,BVC,Retail Trade,Specialty Stores,5840.0,5840.0,5840.0,5840.0,0.0,16292526628764.445,0,COP
+CEMARGOS,Cementos Argos SA,BVC,Non-Energy Minerals,Construction Materials,9590.0,9760.0,9450.0,9580.0,-0.10427528675703858,11708300120850.0,784603,COP
+CENCOMALCO,Cencosud Shopping SA,BVC,Finance,Real Estate Development,7230.0,7230.0,7230.0,7230.0,0.0,12735838036098.486,0,COP
+CENCOSUDCO,Cencosud S.A.,BVC,Retail Trade,Specialty Stores,5840.0,5840.0,5840.0,5840.0,0.0,16853187237109.703,0,COP
 CEUU,iShares Core MSCI EMU UCITS ETF AccumHedged USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,43040.0,43040.0,43040.0,43040.0,0.0,,0,COP
 CFMITNIPCO,Fondo Mutuo ETF IT NOW MSCI IPSA,BVC,Miscellaneous,Investment Trusts/Mutual Funds,16840.0,16840.0,16840.0,16840.0,0.0,,0,COP
-CHILECO,Banco de Chile,BVC,Finance,Major Banks,672.0,672.0,672.0,672.0,0.0,65260092816378.89,719,COP
-CIBEST,Grupo Cibest S.A.,BVC,Finance,Regional Banks,85400.0,85400.0,82100.0,84120.0,-2.186046511627907,75021981338501.0,93633,COP
+CHILECO,Banco de Chile,BVC,Finance,Major Banks,672.0,672.0,672.0,672.0,0.0,66083069123297.47,0,COP
+CIBEST,Grupo Cibest S.A.,BVC,Finance,Regional Banks,85000.0,85080.0,84140.0,85080.0,0.09411764705882353,73735863487549.0,42880,COP
 CIBRCO,First Trust Global Funds ICAV - First Trust Nasdaq cyber Security UCTIS ETF Accum A USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,221600.0,221600.0,221600.0,221600.0,0.0,,0,COP
-CMPCCO,Empresas CMPC S.A.,BVC,Process Industries,Pulp & Paper,3200.0,3200.0,3200.0,3200.0,0.0,8054714532871.973,0,COP
-COLBUNCO,Colbun SA,BVC,Utilities,Electric Utilities,525.0,525.0,525.0,525.0,0.0,9391937710771.713,0,COP
-CONCHATOCO,Vina Concha Y Toro S.A.,BVC,Consumer Non-Durables,Beverages: Alcoholic,3000.0,3000.0,3000.0,3000.0,0.0,2194015876744.4636,0,COP
-CONCONCRET,Constructora Conconcreto S.A.,BVC,Industrial Services,Engineering & Construction,468.0,468.0,468.0,468.0,1.2987012987012987,530831342285.0,31844,COP
-COPECCO,Empresas Copec S.A.,BVC,Energy Minerals,Oil Refining/Marketing,22300.0,22300.0,22300.0,22300.0,0.0,29406642451807.527,0,COP
+CMPCCO,Empresas CMPC S.A.,BVC,Process Industries,Pulp & Paper,3200.0,3200.0,3200.0,3200.0,0.0,8200706713780.918,0,COP
+COLBUNCO,Colbun SA,BVC,Utilities,Electric Utilities,525.0,525.0,525.0,525.0,0.0,9521351882531.215,0,COP
+CONCHATOCO,Vina Concha Y Toro S.A.,BVC,Consumer Non-Durables,Beverages: Alcoholic,3000.0,3000.0,3000.0,3000.0,0.0,2252677615886.523,0,COP
+CONCONCRET,Constructora Conconcreto S.A.,BVC,Industrial Services,Engineering & Construction,451.0,458.0,451.0,458.0,-2.1367521367521367,530831342285.0,53701,COP
+COPECCO,Empresas Copec S.A.,BVC,Energy Minerals,Oil Refining/Marketing,22300.0,22300.0,22300.0,22300.0,0.0,29984905331862.043,0,COP
 COPX,Global X Copper Miners ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,218240.0,218240.0,218240.0,218240.0,0.0,,0,COP
 CORFERIAS,Corporacion de Ferias y Exposiciones SA,BVC,Commercial Services,Miscellaneous Commercial Services,1800.0,1800.0,1800.0,1800.0,0.0,301305487061.0,0,COP
-CORFICOLCF,Corporacion Financiera Colombiana SA,BVC,Finance,Investment Banks/Brokers,16740.0,16740.0,16200.0,16520.0,-1.431980906921241,6121051328735.0,48762,COP
-CPACASC1CO,Cementos Pacasmayo SAA,BVC,Non-Energy Minerals,Construction Materials,7300.0,7300.0,7300.0,7300.0,0.0,3309234002007.7515,0,COP
-CSPX,iShares Core S&P 500 UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,2809000.0,2823000.0,2800080.0,2819000.0,1.039426523297491,,81,COP
-CVERDEC1CO,Sociedad Minera Cerro Verde SAA,BVC,Non-Energy Minerals,Other Metals/Minerals,181120.0,181120.0,181120.0,181120.0,0.0,62380221408304.5,0,COP
+CORFICOLCF,Corporacion Financiera Colombiana SA,BVC,Finance,Investment Banks/Brokers,16560.0,17240.0,16560.0,16940.0,3.5452322738386304,5986719773712.0,49751,COP
+CPACASC1CO,Cementos Pacasmayo SAA,BVC,Non-Energy Minerals,Construction Materials,7300.0,7300.0,7300.0,7300.0,0.0,3378632639247.4907,0,COP
+CSPX,iShares Core S&P 500 UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,2751900.0,2818940.0,2751900.0,2770000.0,-1.7382050372472508,,106,COP
+CVERDEC1CO,Sociedad Minera Cerro Verde SAA,BVC,Non-Energy Minerals,Other Metals/Minerals,181120.0,181120.0,181120.0,181120.0,0.0,66176664265017.67,0,COP
 D26ACO,iShares iBonds Dec 2026 Term USD Corp UCITS ETF Accum USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,410620.0,410620.0,410620.0,410620.0,0.0,,0,COP
 D28ACO,iShares iBonds Dec 2028 Term USD Corp UCITS ETF AccumUSD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,411940.0,411940.0,411940.0,411940.0,0.0,,0,COP
 DPYACO,iShares Developed Markets Property Yield UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,22160.0,22160.0,22160.0,22160.0,0.0,,0,COP
-ECLCO,Engie Energia Chile S.A.,BVC,Utilities,Electric Utilities,6860.0,6860.0,6860.0,6860.0,0.0,7352302109693.771,0,COP
-ECOPETROL,Ecopetrol SA,BVC,Energy Minerals,Integrated Oil,2360.0,2360.0,2280.0,2300.0,-2.748414376321353,97240984414062.0,23735739,COP
-EIMI,iShares Core MSCI EM IMI UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,177980.0,177980.0,175000.0,175980.0,2.972498537156232,,265,COP
+ECLCO,Engie Energia Chile S.A.,BVC,Utilities,Electric Utilities,6860.0,6860.0,6860.0,6860.0,0.0,7468170425823.668,0,COP
+ECOPETROL,Ecopetrol SA,BVC,Energy Minerals,Integrated Oil,2300.0,2300.0,2240.0,2240.0,-2.3965141612200433,94362815742188.0,9223281,COP
+EIMI,iShares Core MSCI EM IMI UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,177980.0,177980.0,175000.0,175980.0,0.0,,41,COP
 ELCONDOR,Construcciones el Condor SA,BVC,Industrial Services,Engineering & Construction,440.0,440.0,440.0,440.0,0.0,252720944824.0,0,COP
-EMCA,iShares JP Morgan USD EM Corp Bond UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,23400.0,23400.0,23400.0,23400.0,0.0855431993156544,,1606,COP
+EMCA,iShares JP Morgan USD EM Corp Bond UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,24000.0,24000.0,24000.0,24000.0,2.564102564102564,,420,COP
 EMGA,iShares J.P. Morgan EM Local Govt Bond UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,19280.0,19280.0,19280.0,19280.0,0.0,,0,COP
-ENELAMCO,Enel Americas S.A.,BVC,Utilities,Electric Utilities,277.0,277.0,277.0,277.0,0.0,29830305118183.65,200,COP
-ENELCHILCO,Enel Chile SA,BVC,Utilities,Electric Utilities,281.0,281.0,281.0,281.0,0.0,19904533884158.305,0,COP
-ENKA,Enka de Colombia S. A.,BVC,Process Industries,Textiles,19.0,19.4,19.0,19.4,-1.0204081632653206,230765006835.0,20689231,COP
-ENTELCO,Empresa Nacional de Telecomunicaciones S.A.,BVC,Communications,Wireless Telecommunications,18580.0,18580.0,18580.0,18580.0,0.0,5792536837448.616,0,COP
-EQAC,Invesco EQQQ Nasdaq-100 UCITS ETF Acc,BVC,Miscellaneous,Investment Trusts/Mutual Funds,1754800.0,1754800.0,1754800.0,1754800.0,7.000000000000001,,8,COP
-ETB,Empresa de Telecomunicaciones de Bogota SA ESP,BVC,Communications,Major Telecommunications,118.0,120.0,116.0,116.0,0.0,411864173828.0,819996,COP
-EXITO,Almacenes Exito SA,BVC,Retail Trade,Food Retail,4690.0,4690.0,4470.0,4570.0,-2.7659574468085104,6099962585449.0,874665,COP
-F,Ford Motor Company,BVC,Consumer Durables,Motor Vehicles,40700.0,40700.0,40700.0,40700.0,-5.436802973977695,158485143311418.7,2500,COP
-FABRICATO,Fabricato S.A.,BVC,Process Industries,Textiles,5.19,5.19,5.19,5.19,2.165354330708668,47757589862.0,1000000,COP
-FALABELLCO,Falabella S.A.,BVC,Retail Trade,Department Stores,22500.0,22500.0,22500.0,22500.0,-3.0172413793103448,56878721966911.766,0,COP
-FERREYC1CO,Ferreycorp S.A.A.,BVC,Distribution Services,Wholesale Distributors,4445.0,4445.0,4445.0,4445.0,0.0,4056871457312.4575,0,COP
+ENELAMCO,Enel Americas S.A.,BVC,Utilities,Electric Utilities,277.0,277.0,277.0,277.0,0.0,30058839742822.438,0,COP
+ENELCHILCO,Enel Chile SA,BVC,Utilities,Electric Utilities,281.0,281.0,281.0,281.0,0.0,20443362910225.266,0,COP
+ENKA,Enka de Colombia S. A.,BVC,Process Industries,Textiles,19.0,19.4,19.0,19.4,0.0,228410252931.0,2774208,COP
+ENTELCO,Empresa Nacional de Telecomunicaciones S.A.,BVC,Communications,Wireless Telecommunications,18580.0,18580.0,18580.0,18580.0,0.0,6057727067617.692,0,COP
+EQAC,Invesco EQQQ Nasdaq-100 UCITS ETF Acc,BVC,Miscellaneous,Investment Trusts/Mutual Funds,1670000.0,1670000.0,1670000.0,1670000.0,-4.832459539548666,,5,COP
+ETB,Empresa de Telecomunicaciones de Bogota SA ESP,BVC,Communications,Major Telecommunications,120.0,120.0,113.0,120.0,2.564102564102564,415414727051.0,595083,COP
+EXITO,Almacenes Exito SA,BVC,Retail Trade,Food Retail,4560.0,4600.0,4560.0,4590.0,0.437636761487965,5931240216064.0,71015,COP
+F,Ford Motor Company,BVC,Consumer Durables,Motor Vehicles,40700.0,40700.0,40700.0,40700.0,0.0,159728697872791.53,7,COP
+FABRICATO,Fabricato S.A.,BVC,Process Industries,Textiles,5.19,5.19,5.19,5.19,0.0,47757589862.0,0,COP
+FALABELLCO,Falabella S.A.,BVC,Retail Trade,Department Stores,22500.0,22500.0,22500.0,22500.0,0.0,58293849413372.34,20,COP
+FERREYC1CO,Ferreycorp S.A.A.,BVC,Distribution Services,Wholesale Distributors,4445.0,4445.0,4445.0,4445.0,0.0,4238534749812.6494,0,COP
 FJANCO,First Trust Global Funds ICAV - First Trust Vest U.S. Equity Buffer Ucits ETF - January Accum A USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,101540.0,101540.0,101540.0,101540.0,0.0,,0,COP
 FJULCO,First Trust Global Funds ICAV - First Trust Vest U.S. Equity BUffer UCITS ETF - July Accum A USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,99900.0,99900.0,99900.0,99900.0,0.0,,0,COP
 FLOA,iShares USD Floating Rate Bond UCITS ETF USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,23360.0,23360.0,23360.0,23360.0,0.0,,0,COP
 FOCTCO,First Trust Vest U.S. Equity Buffer UCITS ETF Accum Shs A USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,103560.0,103560.0,103560.0,103560.0,0.0,,0,COP
-GDXCO,VanEck Gold Miners ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,287200.0,289000.0,287200.0,288300.0,4.943214909726266,,137,COP
-GE,GE Aerospace,BVC,Electronic Technology,Aerospace & Defense,911000.0,1170000.0,911000.0,1169000.0,1.652173913043478,1209129038051903.2,37,COP
-GEB,GRUPO ENERGIA BOGOTA S.A. E.S.P,BVC,Utilities,Gas Distributors,2745.0,2745.0,2605.0,2635.0,-2.4074074074074074,24789177246094.0,1500016,COP
-GEHC,GE Healthcare Technologies Inc.,BVC,Health Technology,Medical Specialties,290840.0,290840.0,290840.0,290840.0,0.0,130353374910034.61,0,COP
-GEV,GE Vernova Inc.,BVC,Producer Manufacturing,Electrical Products,2713620.0,2713620.0,2713620.0,2713620.0,0.0,750327446086505.2,0,COP
+GDXCO,VanEck Gold Miners ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,290120.0,290500.0,290120.0,290480.0,0.7561567811307666,,88,COP
+GE,GE Aerospace,BVC,Electronic Technology,Aerospace & Defense,911000.0,1170000.0,911000.0,1169000.0,0.0,1239803260438162.5,0,COP
+GEB,GRUPO ENERGIA BOGOTA S.A. E.S.P,BVC,Utilities,Gas Distributors,2655.0,2715.0,2650.0,2715.0,3.0360531309297913,24192400756836.0,507978,COP
+GEHC,GE Healthcare Technologies Inc.,BVC,Health Technology,Medical Specialties,290840.0,290840.0,290840.0,290840.0,0.0,132158456996466.44,0,COP
+GEV,GE Vernova Inc.,BVC,Producer Manufacturing,Electrical Products,2713620.0,2713620.0,2713620.0,2713620.0,0.0,786913914858657.2,0,COP
 GNOVCO,First Trust Global Funds ICAV - First Trust Vest U.S. Equity Moderate Buffer UCITS ETF - November Accum A USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,127920.0,127920.0,127920.0,127920.0,0.0,,0,COP
-GOAUCO,U.S. Global GO GOLD and Precious Metal Miners ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,142940.0,143160.0,141860.0,142500.0,3.9690646432219463,,1325,COP
-GOOGL,Alphabet Inc. Class A,BVC,Technology Services,Internet Software/Services,1016400.0,1024000.0,1016400.0,1020160.0,0.21218074656188607,1.2274182313913496e+16,108,COP
+GOAUCO,U.S. Global GO GOLD and Precious Metal Miners ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,143720.0,144280.0,143500.0,143600.0,0.7719298245614036,,1355,COP
+GOOGL,Alphabet Inc. Class A,BVC,Technology Services,Internet Software/Services,1028560.0,1032920.0,985000.0,1006000.0,-1.3880175658720202,1.2521657345614842e+16,274,COP
 GRDUCO,First Trust Global Funds ICAV - First Trust Nasdaq Clean Edge Smart Grid Infrastructure UCITS ETF Accum A USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,189760.0,189760.0,189760.0,189760.0,0.0,,0,COP
-GRUBOLIVAR,Grupo Bolivar SA,BVC,Finance,Major Banks,71180.0,71900.0,70940.0,71080.0,-0.14048890137679124,5630813612213.0,6463,COP
-GRUPOARGOS,Grupo Argos S.A.,BVC,Non-Energy Minerals,Construction Materials,18480.0,19240.0,18480.0,19100.0,2.13903743315508,11721584210205.0,481308,COP
-GRUPOAVAL,Grupo Aval Acciones y Valores SA,BVC,Finance,Major Banks,658.0,658.0,658.0,658.0,0.9202453987730062,15191952784180.0,10516,COP
-GRUPOSURA,Grupo de Inversiones Suramericana S.A.,BVC,Finance,Multi-Line Insurance,82400.0,82400.0,79680.0,82000.0,0.6134969325153374,22832818406677.0,80332,COP
-GXTESCOL,TES Colombia Local GBI-EM ID ETF,BVC,,,59600.0,59600.0,59600.0,59600.0,0.42122999157540014,,0,COP
-HCOLSEL,Fondo Bursatil Horizons Colombia Select de S&P,BVC,Miscellaneous,Investment Trusts/Mutual Funds,26350.0,26350.0,26340.0,26340.0,2.4504084014002334,,0,COP
-HIVECO,HIVE Digital Technologies Ltd,BVC,Technology Services,Data Processing Services,5300.0,5400.0,5300.0,5400.0,4.651162790697675,1533644641611.7646,7793,COP
+GRUBOLIVAR,Grupo Bolivar SA,BVC,Finance,Major Banks,71100.0,72600.0,71100.0,72320.0,1.7158931082981717,5624485077667.0,1151,COP
+GRUPOARGOS,Grupo Argos S.A.,BVC,Non-Energy Minerals,Construction Materials,19660.0,19660.0,18920.0,19020.0,-0.7306889352818371,11823866858521.0,119064,COP
+GRUPOAVAL,Grupo Aval Acciones y Valores SA,BVC,Finance,Major Banks,688.0,688.0,688.0,688.0,4.5592705167173255,15191952784180.0,13060,COP
+GRUPOSURA,Grupo de Inversiones Suramericana S.A.,BVC,Finance,Multi-Line Insurance,83980.0,85000.0,81680.0,85000.0,2.4096385542168677,23013583265686.0,85699,COP
+GXTESCOL,TES Colombia Local GBI-EM ID ETF,BVC,,,59000.0,59000.0,59000.0,59000.0,-1.006711409395973,,177,COP
+HCOLSEL,Fondo Bursatil Horizons Colombia Select de S&P,BVC,Miscellaneous,Investment Trusts/Mutual Funds,26340.0,26340.0,26340.0,26340.0,0.0,,100,COP
+HIVECO,HIVE Digital Technologies Ltd,BVC,Technology Services,Data Processing Services,5100.0,5100.0,4920.0,4920.0,-8.88888888888889,1494056360607.7742,11928,COP
 I500CO,iShares S&P 500 Swap UCITS ETF AccumUSD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,43040.0,43040.0,43040.0,43040.0,0.0,,0,COP
-IAMCO,Inversiones Aguas Metropolitanas S.A.,BVC,Utilities,Water Utilities,3025.0,3025.0,3025.0,3025.0,0.0,3086937716262.9756,0,COP
-IAUP,iShares Gold Producers UCITS ETF USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,135300.0,135300.0,135300.0,135300.0,6.535433070866143,,600,COP
-IB01,iShares $ Treasury Bond 0-1yr UCITS ETF USD (Accumulating),BVC,Miscellaneous,Investment Trusts/Mutual Funds,428400.0,437820.0,428400.0,435000.0,1.5453569260936553,,96,COP
-IBIT,iShares Bitcoin Trust ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,114000.0,114000.0,102000.0,106220.0,-9.630763995235665,,27753,COP
+IAMCO,Inversiones Aguas Metropolitanas S.A.,BVC,Utilities,Water Utilities,3025.0,3025.0,3025.0,3025.0,0.0,3126861047320.3604,0,COP
+IAUP,iShares Gold Producers UCITS ETF USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,135300.0,135300.0,135300.0,135300.0,0.0,,0,COP
+IB01,iShares $ Treasury Bond 0-1yr UCITS ETF USD (Accumulating),BVC,Miscellaneous,Investment Trusts/Mutual Funds,432400.0,433040.0,430000.0,430000.0,-1.1494252873563218,,1171,COP
+IBIT,iShares Bitcoin Trust ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,103620.0,103620.0,95020.0,96580.0,-9.07550367162493,,11848,COP
 IBTA,iShares USD Treasury Bond 1-3yr UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,20960.0,20960.0,20960.0,20960.0,0.0,,0,COP
-ICHN,iShares MSCI China UCITS ETF AccumUSD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,17780.0,17780.0,17780.0,17780.0,-0.336322869955157,,439,COP
-ICOLCAP,Fondo BursAtil iShares COLCAP,BVC,Miscellaneous,Investment Trusts/Mutual Funds,23006.0,23006.0,22780.0,22865.0,-3.1861966761935006,,516870,COP
+ICHN,iShares MSCI China UCITS ETF AccumUSD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,17760.0,17760.0,17760.0,17760.0,-0.11248593925759282,,352,COP
+ICOLCAP,Fondo BursAtil iShares COLCAP,BVC,Miscellaneous,Investment Trusts/Mutual Funds,23000.0,23091.0,22919.0,23000.5,0.8771737461897765,,427933,COP
 ID27CO,Ishares Ibonds Dec 2027 Term USD Corp Ucits ETF AccumUSD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,414600.0,414600.0,414600.0,414600.0,0.0,,0,COP
 ID29CO,iShares iBonds Dec 2029 Term USD Corp UCITS ETF AccumUSD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,396840.0,396840.0,396840.0,396840.0,0.0,,0,COP
 ID30CO,Ishares Ibonds Dec 2030 Term USD Corp Ucits ETF AccumUSD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,395440.0,395440.0,395440.0,395440.0,0.0,,0,COP
 IDSE,iShares MSCI Europe SRI UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,516460.0,516460.0,516460.0,516460.0,0.0,,0,COP
 IDTP,iShares USD TIPS UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,885820.0,885820.0,885820.0,885820.0,0.0,,0,COP
-IFSCO,Intercorp Financial Services Inc.,BVC,Finance,Regional Banks,179500.0,179500.0,179500.0,179500.0,0.0,19654072501730.105,0,COP
+IFSCO,Intercorp Financial Services Inc.,BVC,Finance,Regional Banks,179500.0,179500.0,179500.0,179500.0,0.0,19585314159010.6,0,COP
 IHYA,iShares USD High Yield Corp Bond UCITS ETF Acc,BVC,Miscellaneous,Investment Trusts/Mutual Funds,25680.0,25680.0,25680.0,25680.0,0.0,,0,COP
-IJPA,iShares Core MSCI Japan IMI UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,274000.0,274000.0,274000.0,274000.0,-0.18214936247723132,,0,COP
-INRA,iShares Global Clean Energy Transition UCITS ETF Accum Shs USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,76580.0,76580.0,76580.0,76580.0,0.0,,30,COP
-INRETC1CO,InRetail Peru Corp.,BVC,Retail Trade,Food Retail,132840.0,132840.0,132840.0,132840.0,0.0,14539721989619.377,0,COP
+IJPA,iShares Core MSCI Japan IMI UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,274000.0,274000.0,274000.0,274000.0,0.0,,0,COP
+INRA,iShares Global Clean Energy Transition UCITS ETF Accum Shs USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,76580.0,76580.0,76580.0,76580.0,0.0,,13,COP
+INRETC1CO,InRetail Peru Corp.,BVC,Retail Trade,Food Retail,132840.0,132840.0,132840.0,132840.0,0.0,14986320144876.328,0,COP
 IPCHBC1CO,Inversiones Portuarias Chancay SAA Preffered Registered Shs B,BVC,Finance,Financial Conglomerates,103.0,103.0,103.0,103.0,0.0,,0,COP
-ISA,Interconexion Electrica SA ESP,BVC,Utilities,Electric Utilities,26000.0,26000.0,25000.0,25580.0,-0.8527131782945736,28578091845703.0,255417,COP
-ISAC,iShares V PLC - iShares MSCI All Country World UCITS ETF Accum.Shs USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,444960.0,444960.0,350000.0,350000.0,-19.33625259276331,,268,COP
-ITAUCLCO,Banco Itau Chile,BVC,Finance,Major Banks,80220.0,80220.0,80220.0,80220.0,0.0,16710357442724.48,0,COP
-IUES,iShares S&P 500 Energy Sector UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,37000.0,37000.0,36560.0,36560.0,0.0,,25,COP
-IUFS,iShares S&P 500 Financials Sector UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,58200.0,59000.0,58000.0,58000.0,-1.5280135823429541,,772,COP
-IUHC,iShares S&P 500 Health Care Sector UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,51300.0,51300.0,51300.0,51300.0,0.0,,12,COP
-IUIT,iShares S&P 500 Information Technology Sector UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,162780.0,162780.0,155200.0,155380.0,-2.1536523929471034,,1378,COP
-IWVL,iShares Edge MSCI World Value Factor UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,261000.0,261000.0,261000.0,261000.0,0.3383053975088421,,41,COP
+ISA,Interconexion Electrica SA ESP,BVC,Utilities,Electric Utilities,25940.0,26680.0,25000.0,25520.0,-1.6191210485736314,28733166762695.0,394637,COP
+ISAC,iShares V PLC - iShares MSCI All Country World UCITS ETF Accum.Shs USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,421500.0,421500.0,410120.0,410120.0,17.177142857142858,,106,COP
+ITAUCLCO,Banco Itau Chile,BVC,Finance,Major Banks,80220.0,80220.0,80220.0,80220.0,0.0,17197398175180.268,0,COP
+IUES,iShares S&P 500 Energy Sector UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,45000.0,45000.0,43000.0,43000.0,17.61487964989059,,542,COP
+IUFS,iShares S&P 500 Financials Sector UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,58000.0,58000.0,58000.0,58000.0,0.0,,32,COP
+IUHC,iShares S&P 500 Health Care Sector UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,51300.0,51300.0,51300.0,51300.0,0.0,,38,COP
+IUIT,iShares S&P 500 Information Technology Sector UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,162780.0,162780.0,155200.0,155380.0,0.0,,77,COP
+IWVL,iShares Edge MSCI World Value Factor UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,261000.0,261000.0,261000.0,261000.0,0.0,,36,COP
 JEIACO,Jpm Us Equity Premium Income Active Ucits Etf Accum Shs USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,98920.0,98920.0,98920.0,98920.0,0.0,,0,COP
 JEPICO,US Equity Premium Income Active UCITS ETF USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,85400.0,85400.0,85400.0,85400.0,0.0,,0,COP
 JEPQCO,JPMORGAN ETFS (IRELAND) ICAV - NASDAQ Equity Premium Income Active Ucits ETF USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,86420.0,86420.0,86420.0,86420.0,0.0,,0,COP
 JEQACO,JPMORGAN ETFS (IRELAND) ICAV - NASDAQ Equity Premium Income Active Ucits ETF Accum USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,107700.0,107700.0,107700.0,107700.0,0.0,,0,COP
-JETS,U.S. Global Jets ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,99900.0,99900.0,99900.0,99900.0,0.0,,0,COP
+JETS,U.S. Global Jets ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,99900.0,99900.0,99900.0,99900.0,0.0,,63,COP
 JMBACO,JPMorgan ETFs (Ireland) ICAV - JPM USD Emerging Markets Bond Active UCITS ETF Accum USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,406140.0,406140.0,406140.0,406140.0,0.0,,0,COP
-JNJ,Johnson & Johnson,BVC,Health Technology,Pharmaceuticals: Major,947220.0,947220.0,947220.0,947220.0,0.0,2228469627515571.0,0,COP
-JPEA,iShares J.P. Morgan USD EM Bond UCITS ETF Acc,BVC,Miscellaneous,Investment Trusts/Mutual Funds,22020.0,22020.0,22020.0,22020.0,-1.2556053811659191,,1001,COP
+JNJ,Johnson & Johnson,BVC,Health Technology,Pharmaceuticals: Major,947220.0,947220.0,947220.0,947220.0,0.0,2248921235303887.0,6,COP
+JPEA,iShares J.P. Morgan USD EM Bond UCITS ETF Acc,BVC,Miscellaneous,Investment Trusts/Mutual Funds,22240.0,22300.0,22240.0,22300.0,1.2715712988192553,,2272,COP
 JPHYCO,USD High Yield Bond Active UCITS ETF AccumUnhedged USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,38320.0,38320.0,38320.0,38320.0,0.0,,0,COP
-JPM,JPMorgan Chase & Co.,BVC,Finance,Major Banks,1126720.0,1126720.0,1126720.0,1126720.0,0.0,2987331153602076.0,0,COP
+JPM,JPMorgan Chase & Co.,BVC,Finance,Major Banks,1126720.0,1126720.0,1126720.0,1126720.0,0.0,3011348737116608.0,1,COP
 JPSACO,JPM USD Ultra-Short Income Active UCITS ETF Accum Shs USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,444580.0,444580.0,444580.0,444580.0,0.0,,0,COP
 JPSTCO,JPM USD Ultra-Short Income Active UCITS ETF USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,353540.0,353540.0,353540.0,353540.0,0.0,,0,COP
 JRAWCO,All Country Research Enhanced Index Equity Active UCITS ETF Accum USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,109560.0,109560.0,109560.0,109560.0,0.0,,0,COP
@@ -137,60 +137,60 @@ JREGCO,JPMorgan ETFs IE ICAV - Global REI Equity Active UCITS,BVC,Miscellaneous,
 JREJCO,JPMorgan ETFs (IE) ICAV - Japan Res. Enh. In. Eq. Active UCITS,BVC,Miscellaneous,Investment Trusts/Mutual Funds,140440.0,140440.0,140440.0,140440.0,0.0,,0,COP
 JREMCO,JPMorgan ETFs (IE) ICAV - Glb. EM REI Eq. Ind. Active,BVC,Miscellaneous,Investment Trusts/Mutual Funds,160780.0,160780.0,160780.0,160780.0,0.0,,0,COP
 JREUCO,US Research Enhanced Index Equity Active UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,254740.0,254740.0,254740.0,254740.0,0.0,,0,COP
-KOCO,Coca-Cola Company,BVC,Consumer Non-Durables,Beverages: Non-Alcoholic,334980.0,335000.0,334980.0,335000.0,0.0,1407868275256055.5,38,COP
+KOCO,Coca-Cola Company,BVC,Consumer Non-Durables,Beverages: Non-Alcoholic,335000.0,335000.0,335000.0,335000.0,0.0,1441821310038869.2,8,COP
 LIT,Global X Lithium & Battery Tech ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,196320.0,196320.0,196320.0,196320.0,0.0,,0,COP
-LQDA,iShares USD Corp Bond UCITS ETF Acc,BVC,Miscellaneous,Investment Trusts/Mutual Funds,21480.0,21480.0,21480.0,21480.0,0.2801120448179272,,953,COP
-LTMCO,LATAM Airlines Group SA,BVC,Transportation,Airlines,87.0,87.0,85.0,85.5,-0.5813953488372093,48624571880864.53,286362,COP
-MALLPLAZCO,Plaza SA,BVC,Finance,Real Estate Development,11860.0,11860.0,11860.0,11860.0,0.0,26582753517230.707,0,COP
-META,Meta Platforms Inc Class A,BVC,Technology Services,Internet Software/Services,2219840.0,2232240.0,2199100.0,2207200.0,-1.769501904795813,5716604020678201.0,41,COP
-MINEROS,Mineros SA,BVC,Non-Energy Minerals,Precious Metals,18320.0,18600.0,18020.0,18580.0,2.2002200220022003,5377289809570.0,149619,COP
-MSFTCO,Microsoft Corporation,BVC,Technology Services,Packaged Software,1635320.0,1655360.0,1625920.0,1625920.0,-0.7374847374847375,1.2245255059875432e+16,29,COP
+LQDA,iShares USD Corp Bond UCITS ETF Acc,BVC,Miscellaneous,Investment Trusts/Mutual Funds,21480.0,21480.0,21480.0,21480.0,0.0,,0,COP
+LTMCO,LATAM Airlines Group SA,BVC,Transportation,Airlines,85.5,85.5,85.5,85.5,0.0,49915157315279.46,179871,COP
+MALLPLAZCO,Plaza SA,BVC,Finance,Real Estate Development,11860.0,11860.0,11860.0,11860.0,0.0,27343411378091.87,0,COP
+META,Meta Platforms Inc Class A,BVC,Technology Services,Internet Software/Services,2271500.0,2271500.0,2200000.0,2200000.0,-0.32620514679231605,5668080737593640.0,23,COP
+MINEROS,Mineros SA,BVC,Non-Energy Minerals,Precious Metals,18300.0,18520.0,17920.0,18500.0,0.8724100327153763,5424614692383.0,33095,COP
+MSFTCO,Microsoft Corporation,BVC,Technology Services,Packaged Software,1612060.0,1612060.0,1585500.0,1585500.0,-2.485977169848455,1.2257418825010602e+16,48,COP
 MVOL,iShares Edge MSCI World Minimum Volatility UCITS ETF USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,277940.0,277940.0,277940.0,277940.0,0.0,,0,COP
 MXWOCO,Invesco MSCI World UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,525100.0,525100.0,525100.0,525100.0,0.0,,0,COP
-NKE,"NIKE, Inc. Class B",BVC,Consumer Non-Durables,Apparel/Footwear,119100.0,120040.0,118040.0,120040.0,-3.5823293172690764,182245854816609.0,552,COP
-NU,Nu Holdings Ltd. Class A,BVC,Finance,Regional Banks,43200.0,43400.0,42360.0,42600.0,-2.0689655172413794,209279164868512.12,40289,COP
-NUAMCO,NUAM S.A.,BVC,Miscellaneous,Miscellaneous,26500.0,26500.0,26500.0,26500.0,-0.15071590052750566,2367553276552.941,1009,COP
-NUTRESA,Grupo Nutresa S.A.,BVC,Consumer Non-Durables,Food: Specialty/Candy,318780.0,319000.0,318780.0,319000.0,0.0,143149264038086.0,225,COP
-NVDA,NVIDIA Corporation,BVC,Electronic Technology,Semiconductors,525000.0,536140.0,517000.0,531000.0,-0.18421745178390164,1.2652083146778548e+16,2817,COP
-OCCIDENTE,Banco de Occidente SA,BVC,Finance,Major Banks,18500.0,18500.0,18500.0,18500.0,-6.565656565656567,3086815045166.0,1000,COP
-PARAUCOCO,Parque Arauco S.A.,BVC,Finance,Real Estate Development,12860.0,12860.0,12860.0,12860.0,0.0,11544116729196.28,0,COP
-PAZRIO,Acerias Paz del Rio SA,BVC,Non-Energy Minerals,Steel,3.8,3.8,3.8,3.8,0.0,94508462877.0,131670,COP
-PBR,Petroleo Brasileiro SA Sponsored ADR,BVC,Energy Minerals,Integrated Oil,60000.0,60000.0,60000.0,60000.0,2.3541453428863868,353646037335615.25,0,COP
-PEI,Patrimonio Autonomo Estrategias Immobilarias,BVC,Miscellaneous,Investment Trusts/Mutual Funds,62020.0,62020.0,59600.0,59800.0,-3.579490486939697,2675679244000.0,34426,COP
-PFAVAL,Grupo Aval Acciones y Valores SA Pfd,BVC,Finance,Major Banks,609.0,609.0,599.0,602.0,0.16638935108153077,15191952784180.0,2061956,COP
-PFCEMARGOS,Cementos Argos SA Pfd Registered Shs,BVC,Non-Energy Minerals,Construction Materials,10800.0,10800.0,10800.0,10800.0,0.0,11952477391357.0,0,COP
-PFCIBEST,Grupo Cibest S.A. Non-Cum Perp Pfd Registered Shs,BVC,Finance,Regional Banks,71640.0,71660.0,69400.0,69440.0,-2.8811188811188813,75021981338501.0,871683,COP
-PFCORFICOL,Corporacion Financiera Colombiana SA Pref,BVC,Finance,Investment Banks/Brokers,16020.0,17000.0,15660.0,16000.0,-2.4390243902439024,6121051328735.0,8199,COP
-PFDAVIGRP,Davivienda Group SA Pfd Registered Shs,BVC,Finance,Regional Banks,33280.0,35280.0,33000.0,34480.0,-2.322946175637394,19336303666857.0,73551,COP
-PFDAVVNDA,Banco Davivienda SA Pfd,BVC,Finance,Major Banks,26720.0,28400.0,26720.0,28400.0,0.7092198581560284,13752305679977.0,6353,COP
-PFE,Pfizer Inc.,BVC,Health Technology,Pharmaceuticals: Major,98000.0,98000.0,98000.0,98000.0,-1.507537688442211,564265787408304.5,82,COP
-PFGRUPOARG,Grupo Argos SA Pfd,BVC,Non-Energy Minerals,Construction Materials,14860.0,14920.0,14400.0,14620.0,-1.8791946308724832,11721584210205.0,637958,COP
-PFGRUPSURA,Grupo de Inversiones Suramericana SA Pfd,BVC,Finance,Multi-Line Insurance,58240.0,58240.0,55640.0,57000.0,-0.9728978457261988,22832818406677.0,83814,COP
+NKE,"NIKE, Inc. Class B",BVC,Consumer Non-Durables,Apparel/Footwear,126980.0,126980.0,126980.0,126980.0,5.781406197934022,189311276939929.34,140,COP
+NU,Nu Holdings Ltd. Class A,BVC,Finance,Regional Banks,42800.0,42940.0,41760.0,41800.0,-1.8779342723004695,207903096286219.1,54229,COP
+NUAMCO,NUAM S.A.,BVC,Miscellaneous,Miscellaneous,26500.0,26500.0,26500.0,26500.0,0.0,2393199939297.788,1,COP
+NUTRESA,Grupo Nutresa S.A.,BVC,Consumer Non-Durables,Food: Specialty/Candy,315000.0,320000.0,315000.0,320000.0,0.3323509123973161,143122339411621.0,814,COP
+NVDA,NVIDIA Corporation,BVC,Electronic Technology,Semiconductors,515000.0,515000.0,482000.0,489000.0,-7.909604519774012,1.2822392849872792e+16,11343,COP
+OCCIDENTE,Banco de Occidente SA,BVC,Finance,Major Banks,18500.0,18500.0,18500.0,18500.0,0.0,2884145370483.0,0,COP
+PARAUCOCO,Parque Arauco S.A.,BVC,Finance,Real Estate Development,12860.0,12860.0,12860.0,12860.0,0.0,12053920490403.547,0,COP
+PAZRIO,Acerias Paz del Rio SA,BVC,Non-Energy Minerals,Steel,3.8,3.8,3.8,3.8,0.0,94508462877.0,0,COP
+PBR,Petroleo Brasileiro SA Sponsored ADR,BVC,Energy Minerals,Integrated Oil,58000.0,58000.0,57880.0,57880.0,-3.5333333333333337,352906729944548.44,226,COP
+PEI,Patrimonio Autonomo Estrategias Immobilarias,BVC,Miscellaneous,Investment Trusts/Mutual Funds,60300.0,60800.0,59700.0,59940.0,0.5704697986577181,2571275120000.0,21290,COP
+PFAVAL,Grupo Aval Acciones y Valores SA Pfd,BVC,Finance,Major Banks,603.0,603.0,600.0,600.0,-0.16638935108153077,15191952784180.0,833007,COP
+PFCEMARGOS,Cementos Argos SA Pfd Registered Shs,BVC,Non-Energy Minerals,Construction Materials,10780.0,10780.0,10780.0,10780.0,-0.1851851851851852,11708300120850.0,727,COP
+PFCIBEST,Grupo Cibest S.A. Non-Cum Perp Pfd Registered Shs,BVC,Finance,Regional Banks,69700.0,70920.0,69200.0,70000.0,0.4016064257028112,73735863487549.0,545183,COP
+PFCORFICOL,Corporacion Financiera Colombiana SA Pref,BVC,Finance,Investment Banks/Brokers,16500.0,16500.0,16460.0,16460.0,-0.9626955475330927,5986719773712.0,8175,COP
+PFDAVIGRP,Davivienda Group SA Pfd Registered Shs,BVC,Finance,Regional Banks,36500.0,36500.0,34580.0,34700.0,-5.655247417074497,20147004217196.0,32578,COP
+PFDAVVNDA,Banco Davivienda SA Pfd,BVC,Finance,Major Banks,27140.0,28400.0,27060.0,28320.0,0.3543586109142452,13762059088261.0,5979,COP
+PFE,Pfizer Inc.,BVC,Health Technology,Pharmaceuticals: Major,99600.0,101820.0,95040.0,95040.0,-3.0204081632653064,570388161918727.9,1614,COP
+PFGRUPOARG,Grupo Argos SA Pfd,BVC,Non-Energy Minerals,Construction Materials,14540.0,14760.0,14480.0,14480.0,-0.957592339261286,11823866858521.0,213329,COP
+PFGRUPSURA,Grupo de Inversiones Suramericana SA Pfd,BVC,Finance,Multi-Line Insurance,57980.0,59940.0,56520.0,59940.0,4.900245012250613,23013583265686.0,60750,COP
 POPULAR,Banco Popular SA Bogota,BVC,Finance,Regional Banks,135.0,135.0,135.0,135.0,0.0,1042919099121.0,0,COP
-PROMIGAS,Promigas SA ESP,BVC,Utilities,Gas Distributors,5750.0,5750.0,5510.0,5640.0,-1.0526315789473684,6468633728027.0,26603,COP
+PROMIGAS,Promigas SA ESP,BVC,Utilities,Gas Distributors,5600.0,5700.0,5600.0,5690.0,2.154398563734291,6321103485107.0,10804,COP
 PROTECCION,Administradora de Fondos de Pensiones y Cesantias Proteccion SA,BVC,Finance,Life/Health Insurance,85000.0,85000.0,85000.0,85000.0,0.0,2449093141556.0,0,COP
-QUINENCOCO,Quinenco S.A.,BVC,Finance,Major Banks,15580.0,15580.0,15580.0,15580.0,0.0,26140998063982.266,0,COP
-RBOT,iShares Automation & Robotics UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,65760.0,65760.0,65760.0,65760.0,1.1692307692307693,,0,COP
-RIPLEYCO,Ripley Corp S.A.,BVC,Retail Trade,Department Stores,1465.0,1465.0,1465.0,1465.0,0.0,2821613533255.796,0,COP
-SCCOCO,Southern Copper Corporation,BVC,Non-Energy Minerals,Other Metals/Minerals,509500.0,509500.0,509500.0,509500.0,0.0,444745948830449.8,0,COP
-SDHA,iShares USD Short Duration High Yield Corp Bond UCITS ETF USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,24940.0,24980.0,24940.0,24980.0,-0.5573248407643312,,0,COP
-SDIA,iShares USD Short Duration Corp Bond UCITS ETF Unhedged USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,22080.0,22080.0,22080.0,22080.0,0.0,,0,COP
+QUINENCOCO,Quinenco S.A.,BVC,Finance,Major Banks,15580.0,15580.0,15580.0,15580.0,0.0,26476186434555.316,0,COP
+RBOT,iShares Automation & Robotics UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,65760.0,65760.0,65760.0,65760.0,0.0,,0,COP
+RIPLEYCO,Ripley Corp S.A.,BVC,Retail Trade,Department Stores,1465.0,1465.0,1465.0,1465.0,0.0,2877705643315.6074,0,COP
+SCCOCO,Southern Copper Corporation,BVC,Non-Energy Minerals,Other Metals/Minerals,509500.0,509500.0,509500.0,509500.0,0.0,459270837565371.06,0,COP
+SDHA,iShares USD Short Duration High Yield Corp Bond UCITS ETF USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,24980.0,24980.0,24980.0,24980.0,0.0,,2,COP
+SDIA,iShares USD Short Duration Corp Bond UCITS ETF Unhedged USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,22080.0,22080.0,22080.0,22080.0,0.0,,23,COP
 SDVYCO,First Trust Global Funds ICAV - First Trust Smid Rising Dividend Achievers Ucits ETF Accum A USD,BVC,Miscellaneous,Investment Trusts/Mutual Funds,88400.0,88400.0,88400.0,88400.0,0.0,,0,COP
-SGLD,Invesco Physical Gold ETC,BVC,Miscellaneous,Investment Trusts/Mutual Funds,1294000.0,1294000.0,1259000.0,1259000.0,3.2424187755235923,,12,COP
-SMHCO,VanEck Semiconductor ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,1619120.0,1669140.0,1619120.0,1669140.0,3.3523219814241485,,24,COP
-SMUCO,SMU SA,BVC,Retail Trade,Food Retail,338.0,338.0,338.0,338.0,0.0,1947495750771.2803,0,COP
+SGLD,Invesco Physical Gold ETC,BVC,Miscellaneous,Investment Trusts/Mutual Funds,1259000.0,1259000.0,1259000.0,1259000.0,0.0,,10,COP
+SMHCO,VanEck Semiconductor ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,1573840.0,1573840.0,1567020.0,1567020.0,-6.11812070886804,,15,COP
+SMUCO,SMU SA,BVC,Retail Trade,Food Retail,338.0,338.0,338.0,338.0,0.0,1992191845781.8516,0,COP
 SPMV,iShares Edge S&P 500 Minimum Volatility UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,416140.0,416140.0,416140.0,416140.0,0.0,,0,COP
-SPXS,Invesco S&P 500 UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,51580.0,51580.0,51580.0,51580.0,0.0,,1,COP
-SQMBCO,Sociedad Quimica y Minera de Chile SA Pfd Series B,BVC,Process Industries,Chemicals: Specialty,169800.0,169800.0,169800.0,169800.0,0.0,47338686289222.055,0,COP
-SUAS,iShares MSCI USA SRI UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,69440.0,69440.0,69440.0,69440.0,-2.1971830985915495,,0,COP
-TERPEL,Organizacion Terpel SA,BVC,Retail Trade,Specialty Stores,18300.0,18300.0,17820.0,17860.0,-2.083333333333333,3309183149414.0,33964,COP
-TEVAICOL,Fondo Bursatil BTG Pactual Teva Equity Colombia,BVC,Miscellaneous,Investment Trusts/Mutual Funds,24894.0,24894.0,24894.0,24894.0,0.0,,299,COP
-TIN,Titularizadora Colombiana S.A.,BVC,Finance,Finance/Rental/Leasing,13400.0,13460.0,13400.0,13460.0,-0.2962962962962963,,14336,COP
-TSLACO,"Tesla, Inc.",BVC,Consumer Durables,Motor Vehicles,1485000.0,1518380.0,1485000.0,1490000.0,1.0854816824966078,5807271725930796.0,102,COP
-UBER,"Uber Technologies, Inc.",BVC,Transportation,Other Transportation,224200.0,231000.0,224200.0,231000.0,-2.5316455696202533,467234303965397.94,113,COP
+SPXS,Invesco S&P 500 UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,51580.0,51580.0,51580.0,51580.0,0.0,,5,COP
+SQMBCO,Sociedad Quimica y Minera de Chile SA Pfd Series B,BVC,Process Industries,Chemicals: Specialty,169800.0,169800.0,169800.0,169800.0,0.0,47902733719442.1,9,COP
+SUAS,iShares MSCI USA SRI UCITS ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,69440.0,69440.0,69440.0,69440.0,0.0,,5,COP
+TERPEL,Organizacion Terpel SA,BVC,Retail Trade,Specialty Stores,17980.0,18680.0,17900.0,18400.0,2.3359288097886544,3262012775574.0,24585,COP
+TEVAICOL,Fondo Bursatil BTG Pactual Teva Equity Colombia,BVC,Miscellaneous,Investment Trusts/Mutual Funds,24894.0,24894.0,24894.0,24894.0,0.0,,0,COP
+TIN,Titularizadora Colombiana S.A.,BVC,Finance,Finance/Rental/Leasing,13100.0,13280.0,13100.0,13120.0,-2.0895522388059704,,18355,COP
+TSLACO,"Tesla, Inc.",BVC,Consumer Durables,Motor Vehicles,1450860.0,1450860.0,1359040.0,1361020.0,-8.656375838926174,5932768730530035.0,57,COP
+UBER,"Uber Technologies, Inc.",BVC,Transportation,Other Transportation,230500.0,233000.0,224100.0,224100.0,-2.987012987012987,471440326855123.6,188,COP
 URA,Global X Uranium ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,104320.0,104320.0,104320.0,104320.0,0.0,,0,COP
 VALSIMESA,Valores Simesa S.A.,BVC,Finance,Financial Conglomerates,9950.0,9950.0,9950.0,9950.0,0.0,157767171001.0,0,COP
-VAPORESCO,Compania Sud Americana de Vapores S.A.,BVC,Transportation,Marine Shipping,160.0,160.0,160.0,160.0,0.0,8570330336288.927,0,COP
+VAPORESCO,Compania Sud Americana de Vapores S.A.,BVC,Transportation,Marine Shipping,160.0,160.0,160.0,160.0,0.0,8646904113798.618,0,COP
 VILLAS,Banco Comercial AV Villas SA,BVC,Finance,Regional Banks,2200.0,2200.0,2200.0,2200.0,0.0,490544308472.0,0,COP
-VOLCABC1CO,Volcan Compania Minera S.A.A. Class B,BVC,Non-Energy Minerals,Other Metals/Minerals,665.0,665.0,665.0,665.0,0.0,4697150971679.793,0,COP
-VOO,Vanguard S&P 500 ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,2400000.0,2400000.0,2352120.0,2353000.0,0.04251700680272109,,39,COP
+VOLCABC1CO,Volcan Compania Minera S.A.A. Class B,BVC,Non-Energy Minerals,Other Metals/Minerals,665.0,665.0,665.0,665.0,0.0,4812789317622.402,0,COP
+VOO,Vanguard S&P 500 ETF,BVC,Miscellaneous,Investment Trusts/Mutual Funds,2420000.0,2420000.0,2302000.0,2302000.0,-2.1674458138546537,,57,COP
